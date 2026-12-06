@@ -1,0 +1,611 @@
+/* Focus, discovery and readable surfaces for the adventure workspace. */
+.adventure-app {
+  --muted: var(--color-secondary);
+}
+.adv-welcome p,
+.adv-path-heading p,
+.adv-rhythm-card > p,
+.adv-quest small,
+.adv-map-finish small,
+.adv-leaders-card li small,
+.adv-community-note p,
+.adv-quiet-empty p,
+.adv-duel-promo > p {
+  color: var(--color-secondary);
+}
+.adv-nav-link {
+  color: var(--color-secondary);
+}
+.adv-kicker,
+.adv-nav-caption,
+.adv-sidebar-level > small {
+  color: var(--color-text);
+}
+.adv-card-title h3,
+.adv-quest b,
+.adv-map-finish b {
+  color: var(--color-text);
+}
+.adv-milestone-strip small,
+.adv-week > div,
+.adv-goal-label,
+.adv-nimbus-note > p {
+  color: var(--color-text);
+}
+.adv-leaders-card li b,
+.adv-leaders-card li strong {
+  color: var(--color-text);
+}
+.adv-duel-promo .adv-primary {
+  background: var(--color-accent);
+  box-shadow: 0 3px 0 var(--color-accent);
+}
+.adv-text-button,
+.adv-quest button,
+.adv-community-note button,
+.adv-leaders-card .adv-text-button {
+  color: var(--color-text);
+}
+.adv-map-node.is-done > b,
+.adv-map-node.is-done > small {
+  color: var(--color-secondary);
+}
+.adv-map-node.is-current > b {
+  color: var(--color-text);
+}
+.adv-map-node.is-current > small {
+  color: var(--color-text);
+}
+.adv-map-node > b {
+  font-size: 13px;
+}
+.adv-map-node > small {
+  font-size: 11px;
+}
+.adv-track-hero {
+  box-shadow: 0 14px 35px -15px color-mix(in srgb, var(--color-accent) 50%, transparent);
+}
+.adv-track-hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background: linear-gradient(
+    110deg,
+    transparent 20%,
+    #ffffff12 45%,
+    transparent 70%
+  );
+  transform: translateX(-100%);
+  transition: transform 0.9s ease;
+}
+.adv-track-hero:hover::after {
+  transform: translateX(100%);
+}
+.adv-hero-mascot {
+  isolation: isolate;
+}
+.adv-hero-mascot > .adv-mascot-progress {
+  position: absolute;
+  width: 205px;
+  height: 205px;
+  top: -27px;
+  left: 50%;
+  transform: translateX(-50%) rotate(-90deg);
+  z-index: -1;
+}
+.adv-panel {
+  transition:
+    border-color 0.2s,
+    box-shadow 0.2s;
+}
+.adv-panel:hover {
+  border-color: var(--color-border);
+  box-shadow: 0 14px 35px -18px color-mix(in srgb, var(--color-accent) 16%, transparent);
+}
+
+/* Keep the next lesson easy to find, even in a long course. */
+.adv-map-wayfinder {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  justify-content: space-between;
+  margin: 13px 25px 0;
+  padding: 13px 15px;
+  background: linear-gradient(100deg, var(--color-accent-soft), var(--color-accent-soft));
+  border: 1px solid var(--color-border);
+  border-radius: 13px;
+}
+.adv-map-wayfinder > span {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  min-width: 0;
+}
+.adv-map-wayfinder > span > i {
+  width: 7px;
+  height: 7px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: var(--color-surface-muted);
+  box-shadow: 0 0 0 5px var(--color-accent-soft);
+}
+.adv-map-wayfinder > span > span {
+  font-size: 9px;
+  color: var(--color-text);
+  min-width: 0;
+}
+.adv-map-wayfinder b {
+  display: block;
+  margin-top: 3px;
+  color: var(--color-text);
+  font-size: 11px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+  max-width: 300px;
+}
+.adv-map-wayfinder > button {
+  flex-shrink: 0;
+  font-size: 10px;
+  color: var(--color-text);
+  border-radius: 7px;
+  padding: 7px 9px;
+  background: var(--color-accent-soft);
+  border: 1px solid var(--color-accent-soft);
+}
+.adv-map-node:focus-within .adv-skill-node {
+  outline: 3px solid var(--color-accent-soft);
+  outline-offset: 6px;
+}
+.adv-quiz-option {
+  color: var(--color-text);
+}
+.adv-quiz-option.is-selected {
+  color: var(--color-text);
+}
+.adv-quiz-option.is-selected .adv-option-number {
+  color: white;
+  background: var(--color-surface-muted);
+  border-color: var(--color-border);
+}
+.adv-quiz-steps {
+  display: flex;
+  gap: 5px;
+  height: 4px;
+  margin-top: 19px;
+}
+.adv-quiz-steps > span {
+  flex: 1;
+  border-radius: 99px;
+  background: var(--color-surface-muted);
+}
+.adv-quiz-steps > span.is-answered {
+  background: color-mix(in srgb, var(--color-accent) 100%, transparent);
+}
+.adv-quiz-steps > span.is-current {
+  background: var(--color-surface-muted);
+}
+.adv-quiz-hint {
+  color: var(--color-text);
+}
+
+/* Feed topics are taken from the currently loaded questions. */
+.adventure-app .adv-community-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  padding: 27px 30px;
+  border: 1px solid var(--color-border);
+  border-radius: 22px;
+  background: linear-gradient(110deg, var(--color-accent-soft), var(--color-accent-soft));
+}
+.adv-community-heading .eyebrow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  color: var(--color-text);
+  font-size: 9px;
+  letter-spacing: 1.5px;
+}
+.adv-community-heading h1 {
+  margin: 12px 0 8px;
+}
+.adventure-app .adv-community-heading p {
+  margin: 0;
+  color: var(--color-text);
+  line-height: 1.8;
+  max-width: 470px;
+  font-size: 12px;
+}
+.adv-community-illustration {
+  flex-shrink: 0;
+  position: relative;
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  width: 140px;
+  color: var(--color-text);
+}
+.adv-community-illustration > svg:first-child {
+  padding: 17px;
+  width: 76px;
+  height: 76px;
+  border-radius: 25px;
+  transform: rotate(-9deg);
+  background: var(--color-accent-soft);
+  border: 2px solid white;
+  box-shadow: 0 5px 0 var(--color-accent);
+}
+.adv-community-illustration > svg:nth-child(2) {
+  position: absolute;
+  right: 22px;
+  top: -8px;
+  color: #e7bf75;
+}
+.adv-community-illustration > span {
+  font-size: 9px;
+  color: var(--color-text);
+  margin-top: 3px;
+}
+.adv-community-topics {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 20px 0;
+}
+.adv-community-topics > button {
+  cursor: pointer;
+  padding: 7px 13px;
+  border: 1px solid var(--color-border);
+  border-radius: 99px;
+  background: #fff;
+  color: var(--color-text);
+  font-size: 11px;
+  transition:
+    background 0.15s,
+    border-color 0.15s,
+    transform 0.15s;
+}
+.adv-community-topics > button:hover {
+  transform: translateY(-1px);
+  border-color: var(--color-border);
+  background: var(--color-page);
+}
+.adv-community-topics > button.is-selected {
+  color: var(--color-text);
+  background: var(--color-accent-soft);
+  border-color: var(--color-border);
+}
+.adventure-app .discussion-question-title {
+  color: var(--color-text);
+  line-height: 1.5;
+}
+.adventure-app .discussion-card footer {
+  border-top: 1px solid var(--color-border);
+  padding-top: 19px;
+  margin-top: 20px;
+}
+.adventure-app .discussion-author b {
+  color: var(--color-text);
+}
+.adventure-app .discussion-counts {
+  color: var(--color-text);
+}
+.adv-filter-summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 10px;
+  color: var(--color-text);
+  margin: 20px 0;
+}
+.adv-filter-summary > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  font: inherit;
+  background: none;
+  border: 0;
+  color: var(--color-text);
+  cursor: pointer;
+}
+.adv-skeleton-card {
+  margin: 18px 0;
+  border: 1px solid var(--color-border);
+  border-radius: 19px;
+  background: #ffffffc9;
+  padding: 27px;
+}
+.adv-skeleton-card i {
+  display: block;
+  height: 12px;
+  width: 70%;
+  border-radius: 99px;
+  background: var(--color-surface-muted);
+  background-size: 200% 100%;
+  animation: adv-skeleton-sheen 1.7s ease-in-out infinite;
+}
+.adv-skeleton-card > i:first-child {
+  height: 17px;
+  width: 85%;
+  margin-bottom: 17px;
+}
+.adv-skeleton-card > i:nth-child(2) {
+  width: 37%;
+}
+.adv-skeleton-card > div {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 27px;
+}
+.adv-skeleton-card > div > i {
+  width: 20%;
+  height: 10px;
+}
+@keyframes adv-skeleton-sheen {
+  from {
+    background-position: 100% 0;
+  }
+  to {
+    background-position: -100% 0;
+  }
+}
+.adv-duel-steps {
+  list-style: none;
+  margin: 21px 0 26px;
+  padding: 0;
+  display: flex;
+  gap: 0;
+}
+.adv-duel-steps li {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  position: relative;
+  color: var(--color-text);
+}
+.adv-duel-steps li:not(:last-child)::after {
+  content: '';
+  height: 1px;
+  background: var(--color-surface-muted);
+  flex: 1;
+  margin: 0 12px;
+}
+.adv-duel-steps li > span {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 23px;
+  height: 23px;
+  border-radius: 50%;
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  font-size: 9px;
+}
+.adv-duel-steps b {
+  font-size: 10px;
+  white-space: nowrap;
+  font-weight: 600;
+}
+.adv-duel-steps .is-current {
+  color: var(--color-text);
+}
+.adv-duel-steps .is-current > span {
+  border-color: var(--color-border);
+  background: var(--color-surface-muted);
+  color: var(--color-text);
+  box-shadow: 0 0 0 3px var(--color-accent);
+}
+.adv-duel-steps .is-done {
+  color: var(--color-secondary);
+}
+.adv-duel-steps .is-done > span {
+  border-color: color-mix(in srgb, var(--color-border) 60%, transparent);
+  background: color-mix(in srgb, var(--color-accent-soft) 73%, transparent);
+  color: #7bbc9b;
+}
+
+/* A thumb-friendly dock leaves the full navigation available in the menu. */
+.adv-mobile-dock {
+  display: none;
+}
+@media (min-width: 1650px) {
+  .adv-hero-mascot > .adv-mascot-progress {
+    width: 235px;
+    height: 235px;
+    top: -30px;
+  }
+}
+@media (max-width: 1250px) {
+  .adv-hero-mascot > .adv-mascot-progress {
+    width: 170px;
+    height: 170px;
+    top: -20px;
+  }
+}
+@media (max-width: 900px) {
+  .adv-track-select {
+    max-width: 195px;
+  }
+  .adv-header-stats {
+    gap: 10px;
+  }
+}
+@media (max-width: 700px) {
+  .adv-header-stats {
+    margin-left: auto;
+  }
+  .adv-track-select {
+    max-width: none;
+  }
+  .adv-main {
+    padding-bottom: calc(108px + env(safe-area-inset-bottom, 0px));
+  }
+  .adv-mobile-dock {
+    display: flex;
+    justify-content: space-around;
+    align-items: stretch;
+    position: fixed;
+    z-index: 42;
+    bottom: calc(12px + env(safe-area-inset-bottom, 0px));
+    left: 50%;
+    transform: translateX(-50%);
+    width: min(420px, calc(100% - 28px));
+    border: 1px solid var(--color-border);
+    border-radius: 22px;
+    background: #ffffffed;
+    box-shadow:
+      0 10px 40px color-mix(in srgb, var(--color-accent) 14%, transparent),
+      0 1px 4px color-mix(in srgb, var(--color-accent) 3%, transparent);
+    backdrop-filter: blur(22px);
+    padding: 7px;
+  }
+  .adv-mobile-dock > button {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    min-width: 0;
+    min-height: 49px;
+    flex: 1;
+    padding: 6px 3px;
+    border-radius: 15px;
+    font-size: 9px;
+    color: var(--color-text);
+  }
+  .adv-mobile-dock > button > svg,
+  .adv-mobile-dock > button > span {
+    position: relative;
+    z-index: 1;
+  }
+  .adv-mobile-dock > button.is-active {
+    color: var(--color-accent);
+  }
+  .adv-dock-active {
+    position: absolute;
+    inset: 0;
+    background: var(--color-accent-soft);
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+  }
+  .adv-map-wayfinder {
+    margin-left: 20px;
+    margin-right: 20px;
+    padding: 12px;
+    gap: 10px;
+  }
+  .adv-map-wayfinder b {
+    max-width: 180px;
+    font-size: 10px;
+  }
+  .adv-map-wayfinder > button {
+    font-size: 9px;
+    gap: 5px;
+    padding: 7px;
+  }
+  .adv-map-wayfinder > button > svg {
+    width: 13px;
+  }
+  .adv-map-node > b {
+    font-size: 12px;
+  }
+  .adv-map-node > small {
+    font-size: 10px;
+  }
+  .adv-community-heading .adv-community-illustration {
+    display: none;
+  }
+  .adventure-app .adv-community-heading {
+    padding: 24px;
+  }
+}
+@media (max-width: 430px) {
+  .adv-map-wayfinder {
+    margin-left: 16px;
+    margin-right: 16px;
+    padding: 12px 10px;
+  }
+  .adv-map-wayfinder b {
+    max-width: 135px;
+  }
+  .adv-map-wayfinder > span {
+    gap: 8px;
+  }
+  .adv-map-wayfinder > button {
+    font-size: 8px;
+    padding: 7px 6px;
+  }
+  .adv-map-wayfinder > button > svg {
+    display: none;
+  }
+  .adv-duel-steps li {
+    gap: 5px;
+  }
+  .adv-duel-steps li:not(:last-child)::after {
+    margin: 0 5px;
+  }
+  .adv-duel-steps b {
+    font-size: 8px;
+    white-space: normal;
+  }
+  .adv-duel-steps li > span {
+    width: 20px;
+    height: 20px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .adv-track-hero::after {
+    display: none;
+  }
+  .adv-skeleton-card i {
+    animation: none;
+  }
+}
+/* Give longer lessons a calmer reading rhythm. */
+.adventure-app .lesson-section > p {
+  color: var(--color-secondary);
+  font-size: 14px;
+  line-height: 1.85;
+}
+.adventure-app .lesson-meta {
+  gap: 9px;
+  flex-wrap: wrap;
+}
+.adventure-app .lesson-meta > span {
+  padding: 6px 10px;
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-border);
+  border-radius: 8px;
+  color: var(--color-text);
+  font-size: 10px;
+}
+.adventure-app .term-row {
+  padding: 16px 18px;
+  border-radius: 12px;
+  border-color: var(--color-border);
+  background: var(--color-page);
+}
+.adventure-app .lesson-body .section-kicker {
+  color: var(--color-text);
+  letter-spacing: 1.5px;
+  font-size: 9px;
+}
+.adventure-app .lesson-body .lesson-section h2 {
+  color: var(--color-text);
+  margin-bottom: 16px;
+}
+@media (max-width: 700px) {
+  .adv-mobile-dock > button {
+    color: var(--color-text);
+  }
+  .adv-mobile-dock > button.is-active {
+    color: var(--color-accent);
+  }
+}

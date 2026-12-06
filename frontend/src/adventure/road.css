@@ -1,0 +1,267 @@
+/* A consistent-width asphalt route with roadside learning stops. */
+.adv-course-journey {
+  width: 100%;
+  min-width: 0;
+}
+.adv-journey-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+}
+.adv-journey-tools {
+  flex: 1;
+  min-width: 0;
+}
+.adv-course-journey .cp-road-controls {
+  padding: 0;
+  gap: 8px;
+}
+.adv-course-journey .adv-path-count {
+  flex-shrink: 0;
+  color: var(--color-secondary);
+  background: #fff;
+  border-color: var(--color-border);
+  padding: 8px 11px;
+  border-radius: 10px;
+  font-size: 11px;
+}
+.adv-course-journey .adv-path-count > svg {
+  color: var(--color-success);
+}
+.adv-course-journey .adv-path-count > b {
+  font-variant-numeric: tabular-nums;
+}
+.adv-journey-status {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 14px 24px;
+  margin: 18px 0;
+}
+.adv-course-journey .adv-map-legend {
+  padding: 0;
+  color: var(--color-secondary);
+  flex-wrap: wrap;
+}
+.adv-course-journey .adv-map-wayfinder {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: transparent;
+  gap: 14px;
+}
+.adv-course-journey .adv-map-wayfinder > span > span {
+  color: var(--color-secondary);
+}
+.adv-course-journey .adv-map-wayfinder b {
+  color: var(--color-text);
+  max-width: 220px;
+}
+.adv-course-journey .cp-road-surface {
+  margin: 0;
+}
+.adv-course-journey .adv-map-finish {
+  margin: 22px 0 0;
+  padding: 20px 0 0;
+  border: 0;
+  border-top: 1px solid var(--color-border);
+  border-radius: 0;
+  background: transparent;
+}
+@media (max-width: 700px) {
+  .adv-journey-toolbar {
+    align-items: flex-start;
+    gap: 12px;
+  }
+  .adv-journey-tools {
+    flex-basis: 100%;
+  }
+  .adv-course-journey .adv-path-count {
+    font-size: 10px;
+    padding: 6px 9px;
+  }
+  .adv-journey-status {
+    gap: 16px;
+    margin: 16px 0;
+  }
+  .adv-course-journey .adv-map-wayfinder {
+    flex-basis: 100%;
+  }
+  .adv-course-journey .adv-map-wayfinder b {
+    max-width: 170px;
+  }
+}
+.adventure-app .cp-road-surface {
+  container-type: inline-size;
+  background: color-mix(in srgb, var(--color-accent) 47%, transparent);
+  border: 0;
+  border-radius: 18px;
+  box-shadow: none;
+}
+.adventure-app .cp-cinematic-road {
+  overflow: clip;
+}
+.cp-road-character {
+  inset: auto;
+  left: 0;
+  z-index: 5;
+}
+.cp-road-environment,
+.cp-road-terrain {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+.cp-road-tree {
+  position: absolute;
+  pointer-events: none;
+  transform: translateX(-50%);
+}
+.cp-cinematic-road .adv-map-curve {
+  z-index: 1;
+}
+.adventure-app .cp-cinematic-road .adv-map-node {
+  width: 60px;
+  height: 60px;
+  transform: translate(-50%, -30px);
+  text-align: left;
+}
+.adventure-app .cp-cinematic-road .adv-skill-node,
+.adventure-app .cp-cinematic-road .adv-chest {
+  width: 58px;
+  height: 58px;
+  margin: 0;
+  flex-shrink: 0;
+}
+.cp-cinematic-road .adv-skill-node:disabled {
+  opacity: 1;
+  color: var(--color-secondary);
+  background: var(--color-surface-muted);
+  border-color: #fff;
+  box-shadow:
+    0 4px 0 color-mix(in srgb, var(--color-accent) 33%, transparent),
+    0 8px 18px #2541321a;
+}
+.cp-stop-info {
+  position: absolute;
+  top: 50%;
+  left: calc(100% + 22px);
+  transform: translateY(-50%);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  width: clamp(170px, 19vw, 224px);
+  padding: 13px 15px;
+  border: 1px solid color-mix(in srgb, var(--color-border) 27%, transparent);
+  border-radius: 13px;
+  background: #ffffffed;
+  box-shadow: 0 6px 20px #263f2912;
+}
+.has-label-left .cp-stop-info {
+  left: auto;
+  right: calc(100% + 22px);
+}
+.cp-stop-info::before {
+  content: '';
+  position: absolute;
+  width: 20px;
+  height: 2px;
+  right: 100%;
+  top: 50%;
+  background: color-mix(in srgb, var(--color-accent-soft) 13%, transparent);
+}
+.has-label-left .cp-stop-info::before {
+  right: auto;
+  left: 100%;
+}
+.cp-stop-number {
+  font-size: 9px;
+  letter-spacing: 1.3px;
+  font-weight: 800;
+  color: #6a7f72;
+}
+.cp-stop-info > b {
+  font-size: 13px;
+  color: #243b30;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.cp-stop-info > small {
+  font-size: 10px;
+  line-height: 1.6;
+  color: var(--color-secondary);
+}
+.is-current .cp-stop-info {
+  border-color: var(--color-border);
+  box-shadow: 0 5px 22px #458d2420;
+}
+.is-current .cp-stop-number {
+  color: var(--color-secondary);
+}
+.is-locked .cp-stop-info {
+  background: #f4f7f1ed;
+}
+.is-locked .cp-stop-info > b {
+  color: var(--color-secondary);
+}
+.adventure-app .cp-stop-info .adv-node-start {
+  margin: 3px 0 0;
+  font-size: 10px;
+  padding: 5px 8px;
+}
+.cp-cinematic-road .adv-chest:disabled {
+  opacity: 1;
+  background: #eeeede;
+  color: var(--color-secondary);
+  border-color: #fff;
+  box-shadow: 0 4px 0 #bdc2ae;
+}
+.cp-cinematic-road .adv-chest {
+  border-radius: 17px;
+  border: 3px solid #fff;
+}
+.cp-cinematic-road .adv-map-empty {
+  position: relative;
+  z-index: 5;
+  padding-top: 70px;
+}
+@container (max-width: 620px) {
+  .adventure-app .cp-cinematic-road .cp-stop-info {
+    position: absolute;
+    top: calc(100% + 14px);
+    left: 50%;
+    right: auto;
+    transform: translateX(-50%);
+    margin-top: 0;
+    width: 190px;
+    padding: 10px 12px;
+    align-items: center;
+    text-align: center;
+  }
+  .cp-stop-info::before {
+    width: 2px;
+    height: 13px;
+    top: -14px;
+    right: auto;
+    left: 50%;
+  }
+  .has-label-left .cp-stop-info::before {
+    left: 50%;
+    right: auto;
+  }
+  .cp-stop-info > b {
+    font-size: 12px;
+  }
+  .cp-stop-info > small {
+    font-size: 10px;
+  }
+}

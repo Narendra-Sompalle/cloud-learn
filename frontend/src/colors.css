@@ -1,0 +1,1168 @@
+/* Shared color roles. Component surfaces and text must not use the action color. */
+:root {
+  color-scheme: light;
+  --color-page: #f3f2f8;
+  --color-surface: #ffffff;
+  --color-surface-muted: #eff2f8;
+  --color-text: #1d1b2f;
+  --color-secondary: #788398;
+  --color-border: #e2e4ec;
+  --color-accent: #2e95df;
+  --color-highlight: #318fe3;
+  --color-highlight-soft: #e5f2fd;
+  --color-reward: #12b8d0;
+  --color-reward-soft: #d9f8fc;
+  --color-accent-hover: #1d78bd;
+  --color-accent-soft: #e8eef8;
+  --color-action: var(--color-accent);
+  --color-action-hover: var(--color-accent-hover);
+  --color-aqua: var(--color-surface-muted);
+  --color-success: #168b78;
+  --color-success-soft: #e2f7f1;
+  --color-warning: #a36b19;
+  --color-warning-soft: #fff3dc;
+  --color-danger: #b13d3d;
+}
+:root, .adventure-app, .admin-shell, .login-page {
+  --theme-page: var(--color-page);
+  --theme-nav: var(--color-surface);
+  --theme-nav-mid: var(--color-surface);
+  --theme-nav-end: var(--color-surface);
+  --theme-accent: var(--color-accent);
+  --theme-accent-end: var(--color-accent);
+  --theme-aqua: var(--color-surface-muted);
+  --theme-soft: var(--color-accent-soft);
+  --theme-border: var(--color-border);
+  --theme-ink: var(--color-text);
+  --cp-accent: var(--color-accent);
+  --cp-accent-end: var(--color-accent);
+  --cp-soft: var(--color-accent-soft);
+  --cp-border: var(--color-border);
+  --cp-ink: var(--color-text);
+  --cp-muted: var(--color-secondary);
+  --ink: var(--color-text);
+  --muted: var(--color-secondary);
+  --line: var(--color-border);
+  --wash: var(--color-surface-muted);
+  --green: var(--color-success);
+  --deep: var(--color-accent);
+}
+body, .adventure-app, .login-page, .admin-shell {
+  color: var(--color-text);
+  background: var(--color-page);
+}
+.adventure-app { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Arial, sans-serif; }
+.adventure-app.adv-lesson-reading > .adv-header { display: none; }
+.adventure-app :is(h1,h2,h3,h4), .adventure-app .adv-welcome h1 > span { color: var(--color-text); }
+.adventure-app :is(.adv-muted,.adv-date,.adv-page-intro p,.adv-welcome p,.cp-course-provider,.cp-course-grid-heading > span,.cp-course-mastery,.adv-stat-strip small,.adv-sidebar-level small) { color: var(--color-secondary); }
+.adventure-app .adv-header, .adventure-app .adv-sidebar {
+  background: var(--color-surface);
+  border-color: var(--color-border);
+  box-shadow: none;
+}
+.adventure-app .adv-header { border-bottom: 1px solid var(--color-border); }
+.adventure-app .adv-sidebar { border-right: 1px solid var(--color-border); }
+.adventure-app .adv-logo { color: var(--color-text); }
+.adventure-app .adv-logo > span:first-child { color: white; background: var(--color-text); box-shadow: none; }
+.adventure-app .adv-logo > span:last-child { color: var(--color-text); }
+.adventure-app .adv-nav-link { color: var(--color-secondary); border-radius: 8px; }
+.adventure-app .adv-nav-link:hover { color: var(--color-text); background: var(--color-surface-muted); }
+.adventure-app .adv-nav-link.is-active, .adventure-app .adv-nav-link.is-active:hover {
+  color: var(--color-accent);
+  background: var(--color-accent-soft);
+  box-shadow: none;
+}
+.adventure-app .adv-nav-link > svg { fill: none; }
+.adventure-app .adv-nav-link.is-active > svg { color: var(--color-accent); }
+.adventure-app :is(.adv-sidebar-level,.adv-stat-strip > span,.adv-leaders-card li.is-me) { border-color: var(--color-border); }
+.adventure-app :is(.adv-counter,.adv-gems,.adv-notification-button) { color: var(--color-secondary); }
+.adventure-app .cp-streak-badge { color: var(--color-warning); background: var(--color-warning-soft); border-color: #e9dec5; box-shadow: none; animation: none; }
+.adventure-app .cp-streak-badge > svg { color: var(--color-warning); fill: none; }
+.adventure-app :is(.adv-panel,.catalog-card,.coin-panel,.profile-card,.feature-card,.challenge-panel,.mock-mode-card,.exam-cert-card,.learner-profile-card,.settings-section,.journey-card,.cp-home-course,.adv-duel-promo,.adv-leaders-card,.adv-community-note,.adv-next-horizon,.adv-rhythm-card) {
+  color: var(--color-text);
+  background: var(--color-surface);
+  background-image: none;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  box-shadow: none;
+  backdrop-filter: none;
+}
+.adventure-app :is(.catalog-card,.cp-home-course):hover { border-color: #c8ced7; box-shadow: 0 4px 16px #242b3608; }
+.adventure-app .adv-page-intro { background: transparent; border: 0; border-radius: 0; box-shadow: none; padding: 0 0 22px; }
+.adventure-app .adv-page-intro.is-compact { padding: 0 0 22px; }
+.adventure-app .adv-track-hero, .adventure-app .cp-course-home .adv-track-hero {
+  color: var(--color-text);
+  background: var(--color-surface);
+  background-image: none;
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  box-shadow: none;
+}
+.adventure-app .adv-track-hero :is(h2,p,.adv-hero-progress,.adv-hero-progress b) { color: var(--color-text); }
+.adventure-app .adv-track-hero p { color: var(--color-secondary); }
+.adventure-app .adv-track-hero .adv-hero-badges > span { color: var(--color-secondary); background: var(--color-surface-muted); border: 1px solid var(--color-border); }
+.adventure-app :is(.adv-hero-mascot > span,.adv-mascot-label) { color: var(--color-secondary); background: var(--color-surface-muted); border-color: var(--color-border); }
+.adventure-app .adv-track-hero .cp-hero-studio { color: var(--color-secondary); }
+.adventure-app .adv-track-hero::after, .adventure-app .adv-hero-orbit, .adventure-app .adv-ambient { display: none; }
+.adventure-app .cp-course-cover { color: var(--color-text); background: var(--color-surface-muted); border-bottom: 1px solid var(--color-border); }
+.adventure-app .cp-course-cover > svg { display: none; }
+.adventure-app .cp-course-cover > :is(span,b,small) { color: var(--color-secondary); }
+.adventure-app .cp-course-cover > :is(span,b) { background: white; border: 1px solid var(--color-border); }
+.adventure-app :is(.adv-primary,.button.primary,.adv-hero-cta,.login-submit,.primary-button) {
+  color: white;
+  background: var(--color-accent);
+  background-image: none;
+  border: 1px solid var(--color-accent);
+  border-radius: 7px;
+  box-shadow: none;
+}
+.adventure-app :is(.adv-primary,.button.primary,.adv-hero-cta,.login-submit,.primary-button):hover { color: white; background: var(--color-accent-hover); border-color: var(--color-accent-hover); box-shadow: none; }
+.adventure-app :is(.card-button,.cp-enter-course,.adv-secondary,.button.subtle-button) {
+  color: var(--color-text);
+  background: var(--color-surface);
+  border: 1px solid #d4d9e0;
+  border-radius: 7px;
+  box-shadow: none;
+}
+.adventure-app :is(.card-button,.cp-enter-course,.adv-secondary,.button.subtle-button):hover { background: var(--color-surface-muted); }
+.adventure-app :is(.adv-text-button,.text-link,.link-button,.notification-mark-all,.notification-load-more) { color: var(--color-accent); }
+.adventure-app :is(.adv-progress,.progress-track), .adventure-app .adv-track-hero .adv-progress { background: #e8ebef; background-image: none; box-shadow: none; }
+.adventure-app :is(.adv-progress,.progress-track) > span, .adventure-app .adv-track-hero .adv-progress > span { background: var(--color-accent); background-image: none; box-shadow: none; }
+.adventure-app .progress-value { color: var(--color-secondary); }
+.adventure-app :is(.provider-tag,.provider-tag.azure,.provider-tag.aws,.provider-tag.gcp,.level-pill,.status-pill) { color: #535f6d; background: var(--color-surface-muted); border: 1px solid var(--color-border); }
+.adventure-app .provider-tag i { background: var(--color-secondary); }
+.adventure-app .provider-mark { background: var(--color-surface-muted); }
+.adventure-app .catalog-card::before { background: var(--color-border); }
+.adventure-app .catalog-card > p, .adventure-app .catalog-facts { color: var(--color-secondary); }
+.adventure-app .catalog-credential-codes code { color: var(--color-text); border-color: var(--color-border); background: var(--color-surface-muted); }
+.adventure-app :is(.adv-stat-strip,.adv-sidebar-level) { color: var(--color-text); }
+.adventure-app .adv-stat-strip small { color: var(--color-secondary); }
+.adventure-app :is(.adv-strip-icon,.adv-small-icon,.adv-duel-orbs > span,.adv-community-note > span) { color: var(--color-secondary); background: var(--color-surface-muted); border-color: var(--color-border); box-shadow: none; }
+.adventure-app :is(.adv-strip-icon.emerald,.adv-small-icon.emerald) { color: var(--color-success); background: var(--color-success-soft); }
+.adventure-app :is(.adv-small-icon.amber,.adv-strip-icon.amber) { color: var(--color-warning); background: var(--color-warning-soft); }
+.adventure-app .adv-duel-orbs i { color: var(--color-secondary); }
+.adventure-app .adv-leaders-card li.is-me { background: var(--color-surface-muted); border: 0; }
+.adventure-app .adv-leaders-card li :is(b,strong) { color: var(--color-text); }
+.adventure-app .adv-leaders-card li small { color: var(--color-secondary); }
+.adventure-app .catalog-tools { background: white; border: 1px solid var(--color-border); border-radius: 10px; }
+.adventure-app .search-field { border: 1px solid #d4d9e0; background: white; border-radius: 7px; }
+.adventure-app .search-field input { border: 0 !important; background: transparent; box-shadow: none; }
+.adventure-app .select-field { border: 0; background: transparent; }
+.adventure-app :is(input,select,textarea):not([type='checkbox']):not([type='radio']):not([type='range']):not([type='color']):not([type='file']) { color: var(--color-text); background-color: white; border-color: #d4d9e0; border-style: solid; border-width: 1px; border-radius: 7px; box-shadow: none; }
+.adventure-app :is(input,select,textarea,button,a):focus-visible { outline: 2px solid var(--color-accent); outline-offset: 3px; }
+.login-submit,.admin-primary,.admin-form > button { color: white; background: var(--color-accent); border-color: var(--color-accent); box-shadow: none; }
+.login-glow-one,.login-glow-two { display: none; }
+.admin-sidebar { background: var(--color-text); }
+
+/* Shared blue, violet and cyan learning accents. */
+.adventure-app :is(.adv-progress,.progress-track) > span,
+.adventure-app .adv-track-hero .adv-progress > span { background: var(--color-highlight); }
+.adventure-app .cp-streak-badge { color: var(--color-highlight); background: var(--color-highlight-soft); border-color: transparent; }
+.adventure-app .cp-streak-badge > svg { color: var(--color-highlight); }
+.adventure-app .adv-gems { color: var(--color-text); background: var(--color-reward-soft); border-radius: 20px; padding: 6px 10px; }
+.adventure-app .adv-gems > svg { color: #0e7490; }
+.adventure-app .adv-progress.emerald > span { background: var(--color-highlight); }
+.adventure-app .adv-leaders-card li.is-me { background: var(--color-highlight-soft); }
+.adventure-app .adv-strip-icon.emerald { color: var(--color-highlight); background: var(--color-highlight-soft); }
+.adventure-app .adv-strip-icon.amber { color: #0e7490; background: var(--color-reward-soft); }
+.adventure-app .adv-duel-orbs > span:last-child { color: #0e7490; background: var(--color-reward-soft); }
+.adventure-app .adv-community-note > span { color: #0e7490; background: var(--color-reward-soft); }
+.adventure-app .adv-welcome h1 { font-size: clamp(26px,2.4vw,34px); font-weight: 650; }
+.adventure-app :is(.adv-track-hero h2,.catalog-card h2) { font-weight: 650; }
+.adventure-app :is(.adv-kicker,.adv-nav-caption) { letter-spacing: .08em; }
+.adventure-app :is(.adv-track-hero p,.catalog-card > p,.cp-course-details p) { font-size: 14px; line-height: 1.7; }
+.adventure-app .cp-course-cover { min-height: 82px; gap: 12px; padding: 16px 20px; }
+.adventure-app .adv-right-rail .adv-primary { color: var(--color-text); background: white; border-color: #cbd5e1; }
+.adventure-app .adv-right-rail .adv-primary:hover { background: var(--color-surface-muted); }
+.adventure-app :is(.adv-notification-button,.challenge-notification-button) { color: var(--color-secondary); background: var(--color-surface-muted); border-color: var(--color-border); box-shadow: none; }
+.adventure-app .is-current .adv-skill-node { color: white; background: var(--color-accent); border-color: var(--color-accent); box-shadow: 0 3px 8px #0f172a18; }
+.adventure-app .is-done .adv-skill-node { color: white; background: var(--color-highlight); border-color: var(--color-highlight); box-shadow: 0 3px 8px #db277718; }
+.adventure-app .adv-map-node.is-done > b { color: var(--color-text); }
+.adventure-app .adv-nav-link.is-active .adv-nav-dot { background: var(--color-accent); }
+
+/* XP amounts use the same lightning symbol throughout learner pages. */
+.adventure-app .cp-xp-icon { color: var(--color-accent); }
+
+/* Brighter, more rewarding course-home palette inspired by SoloLearn. */
+.adventure-app .adv-header {
+  box-shadow: 0 3px 18px #14264a08;
+}
+.adventure-app :is(.adv-panel,.catalog-card,.coin-panel,.profile-card,.feature-card,.challenge-panel,.mock-mode-card,.exam-cert-card,.learner-profile-card,.settings-section,.journey-card,.cp-home-course,.adv-duel-promo,.adv-leaders-card,.adv-community-note,.adv-next-horizon,.adv-rhythm-card) {
+  border-radius: 15px;
+  box-shadow: 0 5px 20px #14264a08;
+}
+.adventure-app .adv-nav-link.is-active,
+.adventure-app .adv-nav-link.is-active:hover {
+  background: linear-gradient(100deg, var(--color-highlight-soft), #f7edf7);
+}
+.adventure-app .adv-nav-link.is-active > svg,
+.adventure-app .adv-nav-link.is-active .adv-nav-dot {
+  color: var(--color-highlight);
+  background-color: var(--color-highlight);
+}
+
+/* Carry the course-hub look through the whole learning workspace. */
+.adventure-app {
+  background: var(--color-page);
+}
+.adventure-app .adv-header {
+  height: 78px;
+  padding-inline: 28px;
+  background: var(--color-surface);
+  box-shadow: 0 3px 18px #14264a08;
+}
+.adventure-app .adv-logo {
+  font-size: 23px;
+}
+.adventure-app .adv-sidebar {
+  top: 78px;
+  padding: 27px 17px 18px;
+  background: var(--color-surface);
+}
+.adventure-app .adv-nav-caption,
+.adventure-app .adv-kicker {
+  color: var(--color-secondary);
+}
+.adventure-app .adv-nav-link {
+  min-height: 46px;
+  border-radius: 10px;
+  font-weight: 650;
+}
+.adventure-app .adv-nav-link.is-active,
+.adventure-app .adv-nav-link.is-active:hover {
+  color: var(--color-text);
+  background: var(--color-highlight-soft);
+  box-shadow: none;
+}
+.adventure-app .adv-nav-link.is-active > svg {
+  color: var(--color-highlight);
+  fill: none;
+}
+.adventure-app .adv-main {
+  padding-top: 30px;
+  background: var(--color-page);
+}
+.adventure-app .adv-welcome {
+  margin-bottom: 30px;
+}
+.adventure-app .adv-welcome h1 {
+  font-size: clamp(28px, 2.5vw, 36px);
+  font-weight: 750;
+  letter-spacing: -1.25px;
+}
+.adventure-app .adv-welcome p {
+  font-size: 14px;
+}
+.adventure-app .adv-date {
+  border-radius: 10px;
+  background: var(--color-surface);
+}
+.adventure-app .adv-panel,
+.adventure-app .cp-home-course {
+  border-radius: 17px;
+  box-shadow: 0 7px 22px #14264a0a;
+}
+.adventure-app .cp-home-course:hover,
+.adventure-app .adv-panel:hover {
+  border-color: #c8d5e7;
+  box-shadow: 0 12px 28px #14264a12;
+}
+.adventure-app .cp-course-cover {
+  background: linear-gradient(150deg, #edf2fa, #f7f9fc);
+}
+.adventure-app .cp-enter-course {
+  min-height: 43px;
+  font-weight: 700;
+}
+.adventure-app .adv-strip-icon.violet {
+  color: #405b92;
+  background: #e8eef9;
+}
+.adventure-app .adv-study-cta {
+  color: #8c174f;
+  background: #ffe8f3;
+  border-color: #ffd2e7;
+  box-shadow: 0 3px 0 #d82178;
+}
+.adventure-app .adv-study-cta:hover:not(:disabled) {
+  background: #fff;
+}
+.adventure-app :is(.adv-right-rail .adv-duel-promo,.adv-right-rail .adv-leaders-card) {
+  border-radius: 18px;
+}
+.adventure-app .adv-leaders-card li.is-me {
+  background: var(--color-highlight-soft);
+  border-radius: 11px;
+}
+@media (max-width: 700px) {
+  .adventure-app .adv-header {
+    height: 72px;
+  }
+  .adventure-app .adv-sidebar {
+    top: 72px;
+  }
+  .adventure-app .adv-main {
+    padding-top: 22px;
+  }
+}
+
+/* SoloLearn-inspired course library: horizontal nav, soft canvas, clear progress. */
+.adventure-app .adv-header {
+  position: sticky;
+  height: 78px;
+  gap: 28px;
+  padding: 0 clamp(20px, 3vw, 40px);
+  background: #fff;
+  border-bottom: 1px solid #e5e6ed;
+  box-shadow: none;
+}
+.adventure-app .adv-menu-toggle {
+  display: inline-flex;
+  color: var(--color-secondary);
+}
+.adventure-app .adv-logo {
+  min-width: max-content;
+  color: var(--color-text);
+  font-size: 26px;
+}
+.adventure-app .adv-logo > span:first-child {
+  width: 42px;
+  height: 42px;
+  border-radius: 14px;
+  background: var(--color-accent);
+  color: #fff;
+}
+.adventure-app .adv-primary-nav {
+  display: flex;
+  flex: 1 1 auto;
+  align-items: center;
+  align-self: stretch;
+  min-width: 0;
+  gap: clamp(8px, 1.4vw, 24px);
+  margin-left: 0;
+  overflow-x: auto;
+  scrollbar-width: none;
+}
+.adventure-app .adv-primary-nav::-webkit-scrollbar {
+  display: none;
+}
+.adventure-app .adv-primary-nav-link {
+  position: relative;
+  flex: 0 0 auto;
+  height: 100%;
+  color: #3e4658;
+  font-size: 16px;
+  font-weight: 650;
+  white-space: nowrap;
+}
+.adventure-app .adv-primary-nav-link:hover,
+.adventure-app .adv-primary-nav-link.is-active {
+  color: var(--color-text);
+}
+.adventure-app .adv-primary-nav-link.is-active::after {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  height: 3px;
+  border-radius: 4px 4px 0 0;
+  background: var(--color-accent);
+  content: '';
+}
+.adventure-app .adv-header-stats {
+  position: relative;
+  gap: 14px;
+}
+.adventure-app .adv-account-menu {
+  position: absolute;
+  z-index: 100;
+  top: calc(100% + 13px);
+  right: 0;
+  display: grid;
+  width: 190px;
+  gap: 4px;
+  padding: 8px;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 14px 35px #1d1b2f20;
+}
+.adventure-app .adv-account-menu > :is(button, a) {
+  justify-content: flex-start;
+  gap: 10px;
+  padding: 11px 12px;
+  border-radius: 9px;
+  color: var(--color-text);
+  font-size: 13px;
+}
+.adventure-app .adv-account-menu > a {
+  display: flex;
+  align-items: center;
+  text-decoration: none;
+}
+.adventure-app .adv-account-menu > :is(button, a):hover {
+  background: var(--color-surface-muted);
+}
+.adventure-app .adv-account-plan {
+  padding: 7px 10px 10px;
+  margin-bottom: 3px;
+  border-bottom: 1px solid var(--color-border);
+}
+.adventure-app .account-plan-badge {
+  display: inline-flex;
+  align-items: center;
+  border: 1px solid #dce3ec;
+  border-radius: 999px;
+  padding: 4px 9px;
+  background: #f2f5f9;
+  color: #46556c;
+  line-height: 1.2;
+  font-size: 11px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+.adventure-app .account-plan-badge.is-premium {
+  border-color: #c6ddef;
+  background: #e8f5ff;
+  color: #145486;
+}
+.adventure-app .own-profile-labels {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+}
+.adventure-app .own-profile-labels .own-profile-level {
+  margin: 0;
+}
+.cp-studio-dialog .cp-studio-ai {
+  padding: 16px;
+  margin: 14px 0;
+  border: 1px solid var(--color-border);
+  border-radius: 12px;
+  background: var(--color-surface-muted);
+}
+.cp-studio-dialog .cp-studio-ai h3 {
+  margin: 0 0 6px;
+  font-size: 16px;
+}
+.cp-studio-dialog .cp-studio-ai p {
+  margin: 6px 0 10px;
+  font-size: 13px;
+}
+.adventure-app .adv-header .cp-streak-badge {
+  color: #c32872;
+  background: #fff0f7;
+  border: 0;
+  box-shadow: none;
+}
+.adventure-app .adv-header .adv-gems {
+  color: #117eaa;
+  background: #e4f9fd;
+}
+.adventure-app .adv-sidebar {
+  top: 78px;
+  z-index: 45;
+  width: 275px;
+  padding: 24px 18px;
+  border-right: 1px solid var(--color-border);
+  background: #fff;
+  box-shadow: 14px 14px 35px #20243a16;
+  transform: translateX(-105%);
+  visibility: hidden;
+  transition: transform .22s ease;
+}
+.adventure-app .adv-sidebar.is-open {
+  transform: translateX(0);
+  visibility: visible;
+}
+.adventure-app .adv-nav-backdrop {
+  display: block;
+  position: fixed;
+  z-index: 44;
+  inset: 78px 0 0;
+  width: 100%;
+  height: calc(100dvh - 78px);
+  border: 0;
+  background: #1d1b2f45;
+  backdrop-filter: blur(3px);
+}
+.adventure-app .adv-main {
+  width: 100%;
+  margin-left: 0;
+  padding: 43px clamp(24px, 4.25vw, 80px) 80px;
+  background:
+    radial-gradient(ellipse at 12% 17%, #e7e8f8a8, transparent 34%),
+    radial-gradient(ellipse at 88% 69%, #f5eafa8c, transparent 34%),
+    var(--color-page);
+}
+.adventure-app .cp-sololearn-dashboard {
+  width: 100%;
+  max-width: 1760px;
+  margin: 0 auto;
+}
+.adventure-app .adv-welcome {
+  margin: 0 0 34px;
+}
+.adventure-app .adv-welcome .adv-kicker {
+  display: none;
+}
+.adventure-app .adv-welcome h1 {
+  margin: 0 0 7px;
+  color: var(--color-text);
+  font-size: clamp(30px, 3vw, 40px);
+  font-weight: 760;
+  letter-spacing: -1.2px;
+}
+.adventure-app .adv-welcome p {
+  color: var(--color-secondary);
+  font-size: 15px;
+}
+.adventure-app .cp-my-courses-heading {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+.adventure-app .cp-my-courses-heading h2,
+.adventure-app .cp-discovery-heading h2,
+.adventure-app .cp-explore-tracks h2 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(25px, 2.3vw, 34px);
+  font-weight: 750;
+  letter-spacing: -.8px;
+}
+.adventure-app .cp-course-tabs {
+  display: inline-flex;
+  gap: 5px;
+  padding: 5px;
+  border-radius: 17px;
+  background: #e9edf5;
+}
+.adventure-app .cp-course-tabs > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  min-height: 43px;
+  padding: 0 20px;
+  border: 0;
+  border-radius: 13px;
+  color: #64738b;
+  background: transparent;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+.adventure-app .cp-course-tabs > button > span {
+  min-width: 24px;
+  padding: 1px 7px;
+  border-radius: 20px;
+  color: #8795a9;
+  background: #dfe5ee;
+  font-size: 12px;
+}
+.adventure-app .cp-course-tabs > button.is-active {
+  color: var(--color-text);
+  background: #fff;
+  box-shadow: 0 2px 8px #28334b12;
+}
+.adventure-app .cp-course-tabs > button.is-active > span {
+  color: #5d61ee;
+  background: #e8e8ff;
+}
+.adventure-app .cp-featured-course {
+  margin-bottom: 18px;
+  padding: clamp(24px, 3vw, 43px);
+  border: 1px solid #eaebf0;
+  border-radius: 27px;
+  background: #fff;
+  box-shadow: 0 12px 32px #26294508;
+}
+.adventure-app .cp-featured-course-top {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.adventure-app .cp-course-icon {
+  display: grid;
+  flex: 0 0 62px;
+  width: 62px;
+  height: 62px;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: #eaf2ff;
+}
+.adventure-app .cp-featured-course .cp-course-icon {
+  flex-basis: 78px;
+  width: 78px;
+  height: 78px;
+}
+.adventure-app .cp-course-icon > img {
+  width: 100%;
+  height: 100%;
+  padding: 3px;
+  border-radius: inherit;
+  object-fit: contain;
+}
+.adventure-app .cp-course-monogram {
+  color: #fff;
+  font-size: 23px;
+  font-weight: 800;
+}
+.adventure-app .cp-featured-course .cp-course-monogram {
+  color: #fff;
+  font-size: 26px;
+}
+.adventure-app .cp-featured-copy {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+}
+.adventure-app .cp-featured-copy > span {
+  color: var(--color-accent);
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.2px;
+}
+.adventure-app .cp-featured-copy h3 {
+  margin: 0;
+  color: var(--color-text);
+  font-size: clamp(20px, 2vw, 27px);
+  font-weight: 750;
+  letter-spacing: -.5px;
+}
+.adventure-app .cp-featured-copy small {
+  color: var(--color-secondary);
+  font-size: 13px;
+}
+.adventure-app .cp-resume-course {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-width: 178px;
+  min-height: 58px;
+  margin-left: auto;
+  padding: 0 24px;
+  border-radius: 17px;
+  color: #fff;
+  background: #2c96df;
+  font-size: 16px;
+  font-weight: 750;
+}
+.adventure-app .cp-resume-course:hover {
+  background: #187fc5;
+}
+.adventure-app .cp-featured-progress-copy {
+  display: flex;
+  align-items: baseline;
+  gap: 13px;
+  margin: 35px 0 18px;
+}
+.adventure-app .cp-featured-progress-copy > strong {
+  color: var(--color-text);
+  font-size: 43px;
+  line-height: 1;
+}
+.adventure-app .cp-featured-progress-copy > span {
+  color: #9aa4b4;
+  font-size: 17px;
+  font-weight: 650;
+}
+.adventure-app .cp-featured-progress-copy > small {
+  margin-left: auto;
+  color: var(--color-secondary);
+  font-size: 13px;
+}
+.adventure-app .cp-featured-course .adv-progress {
+  height: 10px;
+  background: #f0f2f5;
+}
+.adventure-app .cp-featured-course .adv-progress > span {
+  background: #2c96df;
+}
+.adventure-app .cp-course-list {
+  display: grid;
+  gap: 15px;
+}
+.adventure-app .cp-course-row {
+  display: flex;
+  width: 100%;
+  min-height: 124px;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 28px;
+  border: 1px solid #eaebf0;
+  border-radius: 22px;
+  background: #fff;
+  color: var(--color-text);
+  text-align: left;
+  box-shadow: 0 7px 22px #26294506;
+}
+.adventure-app .cp-course-row:hover {
+  border-color: #cbdff2;
+  box-shadow: 0 10px 28px #287db314;
+}
+.adventure-app .cp-course-row-copy {
+  display: grid;
+  gap: 5px;
+  flex: 1;
+  min-width: 0;
+}
+.adventure-app .cp-course-row-copy > b {
+  overflow: hidden;
+  color: var(--color-text);
+  font-size: 19px;
+  font-weight: 730;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.adventure-app .cp-course-row-copy > small {
+  color: #9aa4b4;
+  font-size: 15px;
+  font-weight: 600;
+}
+.adventure-app .cp-course-row-progress {
+  width: clamp(70px, 9vw, 120px);
+}
+.adventure-app .cp-course-row-progress .adv-progress {
+  height: 9px;
+  background: #f0f2f5;
+}
+.adventure-app .cp-course-row-progress .adv-progress > span {
+  background: #2c96df;
+}
+.adventure-app .cp-course-row-pct {
+  min-width: 38px;
+  color: var(--color-text);
+  font-size: 15px;
+}
+.adventure-app .cp-course-row-arrow {
+  color: #a0a9b7;
+}
+.adventure-app .cp-complete-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #168b78;
+  font-size: 13px;
+  font-weight: 700;
+}
+.adventure-app .cp-course-empty {
+  display: grid;
+  justify-items: center;
+  gap: 9px;
+  padding: 48px 20px;
+  border: 1px dashed #d5dbe5;
+  border-radius: 22px;
+  color: var(--color-secondary);
+  background: #ffffffb8;
+  text-align: center;
+}
+.adventure-app .cp-course-empty > b {
+  color: var(--color-text);
+}
+.adventure-app .cp-recommendations {
+  margin-top: 76px;
+}
+.adventure-app .cp-discovery-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 18px;
+  margin-bottom: 24px;
+}
+.adventure-app .cp-discovery-heading .adv-kicker,
+.adventure-app .cp-explore-tracks .adv-kicker {
+  display: flex;
+  margin-bottom: 9px;
+  color: var(--color-accent);
+  letter-spacing: .8px;
+}
+.adventure-app .cp-discovery-heading > button,
+.adventure-app .cp-explore-tracks > button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 11px 16px;
+  border: 1px solid #dce2eb;
+  border-radius: 12px;
+  color: var(--color-text);
+  background: #fff;
+  font: inherit;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.adventure-app .cp-recommendation-list {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+}
+.adventure-app .cp-recommendation-card {
+  display: grid;
+  grid-template-columns: 58px minmax(0, 1fr) 18px;
+  align-items: start;
+  gap: 16px;
+  min-height: 190px;
+  padding: 24px;
+  border: 1px solid #e6e7ee;
+  border-radius: 25px;
+  color: var(--color-text);
+  background: #fff;
+  text-align: left;
+  box-shadow: 0 8px 24px #26294508;
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.adventure-app .cp-recommendation-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 30px #26294512;
+}
+.adventure-app .cp-recommendation-icon {
+  display: grid;
+  width: 58px;
+  height: 58px;
+  place-items: center;
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(140deg, #3d8ee8, #8a50df 55%, #ed3b91);
+}
+.adventure-app .cp-recommendation-copy {
+  display: grid;
+  gap: 10px;
+  min-width: 0;
+}
+.adventure-app .cp-recommendation-copy > small {
+  color: var(--color-accent);
+  font-size: 11px;
+  font-weight: 750;
+  letter-spacing: .5px;
+  text-transform: uppercase;
+}
+.adventure-app .cp-recommendation-copy > b {
+  color: var(--color-text);
+  font-size: 18px;
+  line-height: 1.35;
+}
+.adventure-app .cp-recommendation-copy > span {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--color-secondary);
+  font-size: 13px;
+  line-height: 1.6;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 3;
+}
+.adventure-app .cp-recommendation-arrow {
+  margin-top: 4px;
+  color: #a6afbc;
+}
+.adventure-app .cp-explore-tracks {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  margin-top: 78px;
+  padding: 32px 36px;
+  border: 1px solid #e1e5ee;
+  border-radius: 24px;
+  background: linear-gradient(110deg, #f9fbff, #eff6fd);
+}
+.adventure-app .cp-explore-tracks p {
+  margin: 8px 0 0;
+  color: var(--color-secondary);
+}
+.adventure-app .cp-explore-tracks > button {
+  color: #fff;
+  border-color: var(--color-accent);
+  background: var(--color-accent);
+}
+.adventure-app .learn-explore-catalog {
+  width: 100%;
+  max-width: none;
+  margin: 42px 0 0;
+  padding-top: 4px;
+  scroll-margin-top: 96px;
+}
+.adventure-app .learn-explore-catalog.has-recommendations {
+  margin-top: 64px;
+}
+.adventure-app .learn-explore-catalog.is-first-section {
+  margin-top: 0;
+}
+.adventure-app .learn-explore-catalog .adv-page-intro h1 {
+  font-size: clamp(29px, 2.5vw, 38px);
+  font-weight: 760;
+}
+.adventure-app .learn-explore-catalog .catalog-card {
+  width: 100%;
+  max-width: none;
+  min-height: 380px;
+  aspect-ratio: auto;
+}
+@media (max-width: 900px) {
+  .adventure-app .adv-header { gap: 14px; }
+  .adventure-app .adv-primary-nav { gap: 12px; }
+  .adventure-app .adv-primary-nav-link { font-size: 13px; }
+  .adventure-app .adv-header .adv-streak { display: none; }
+  .adventure-app .cp-recommendation-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 700px) {
+  .adventure-app .adv-header { height: auto; min-height: 110px; flex-wrap: wrap; gap: 0 10px; padding: 8px 15px 0; }
+  .adventure-app .adv-logo { order: 1; }
+  .adventure-app .adv-header-stats { order: 2; margin-left: auto; }
+  .adventure-app .adv-primary-nav { order: 3; flex: 0 0 100%; width: 100%; height: 42px; gap: 20px; }
+  .adventure-app .adv-primary-nav-link { font-size: 12px; }
+  .adventure-app .adv-menu-toggle { display: none; }
+  .adventure-app .adv-main { padding: 27px 18px 54px; }
+  .adventure-app .cp-featured-course { padding: 23px; border-radius: 22px; }
+  .adventure-app .cp-featured-course-top { flex-wrap: wrap; gap: 13px; }
+  .adventure-app .cp-resume-course { min-width: 130px; min-height: 47px; margin-left: auto; padding: 0 14px; font-size: 13px; }
+  .adventure-app .cp-featured-progress-copy { margin-top: 27px; }
+  .adventure-app .cp-featured-progress-copy > small { flex-basis: 100%; margin-left: 0; }
+  .adventure-app .cp-course-row { min-height: 95px; gap: 13px; padding: 15px; border-radius: 17px; }
+  .adventure-app .cp-course-row .cp-course-icon { flex-basis: 48px; width: 48px; height: 48px; }
+  .adventure-app .cp-course-row-copy > b { font-size: 15px; }
+  .adventure-app .cp-course-row-copy > small { font-size: 12px; }
+  .adventure-app .cp-course-row-progress { display: none; }
+  .adventure-app .cp-course-row-pct { min-width: 30px; font-size: 13px; }
+  .adventure-app .cp-recommendation-list { grid-template-columns: 1fr; gap: 13px; }
+  .adventure-app .cp-recommendations,
+  .adventure-app .cp-explore-tracks { margin-top: 48px; }
+  .adventure-app .cp-explore-tracks { align-items: flex-start; flex-direction: column; padding: 24px; }
+}
+@media (max-width: 430px) {
+  .adventure-app .adv-header { gap: 8px; }
+  .adventure-app .adv-logo { font-size: 20px; }
+  .adventure-app .adv-header-stats { gap: 6px; }
+  .adventure-app .adv-header .adv-gems { padding: 5px 7px; }
+  .adventure-app .cp-my-courses-heading { align-items: flex-start; flex-direction: column; }
+  .adventure-app .cp-course-tabs { width: 100%; }
+  .adventure-app .cp-course-tabs > button { flex: 1; justify-content: center; padding: 0 9px; }
+  .adventure-app .cp-featured-course-top > .cp-course-icon { flex-basis: 55px; width: 55px; height: 55px; }
+  .adventure-app .cp-featured-copy { flex: 1 1 calc(100% - 70px); }
+  .adventure-app .cp-resume-course { width: 100%; margin: 5px 0 0; }
+  .adventure-app .cp-featured-progress-copy > strong { font-size: 35px; }
+  .adventure-app .cp-featured-progress-copy > span { font-size: 13px; }
+  .adventure-app .cp-course-row-arrow { display: none; }
+  .adventure-app .cp-discovery-heading { align-items: flex-start; }
+  .adventure-app .cp-discovery-heading > button { padding: 9px 10px; font-size: 12px; }
+}
+
+/* Keep the practice-test filters aligned to the page and certification cards
+   at a readable, consistent width even when only one exam is available. */
+.adventure-app .adv-page-practice { max-width: 1640px; }
+.adventure-app .adv-page-practice .adv-page-intro { margin-bottom: 18px; }
+.adventure-app .adv-page-practice .mock-exam-picker { width: 100%; }
+.adventure-app .adv-page-practice .exam-picker-toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 18px;
+  width: 100%;
+  margin: 0 0 20px;
+  padding: 12px;
+}
+.adventure-app .adv-page-practice .exam-provider-tabs { flex: 0 0 auto; margin: 0; }
+.adventure-app .adv-page-practice .exam-provider-tabs button { min-width: 150px; }
+.adventure-app .adv-page-practice .mock-exam-search { flex: 1 1 360px; width: auto; max-width: 430px; }
+.adventure-app .adv-page-practice .exam-cert-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 420px));
+  justify-content: start;
+  gap: 18px;
+  margin-top: 0;
+}
+
+/* Learner recommendations follow the dashboard's leaderboard scan pattern. */
+.adventure-app .challenge-catalog-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 0;
+  overflow: hidden;
+  border: 1px solid var(--color-border);
+  border-radius: 14px;
+  background: var(--color-surface);
+}
+.adventure-app .challenge-catalog-grid > .challenge-catalog-person {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  grid-template-rows: auto;
+  align-items: center;
+  gap: 16px;
+  min-height: 78px;
+  padding: 12px 16px;
+  border: 0;
+  border-bottom: 1px solid #e7edf4;
+  border-radius: 0;
+  background: #fff;
+  box-shadow: none;
+}
+.adventure-app .challenge-catalog-grid > .challenge-catalog-person:last-child { border-bottom: 0; }
+.adventure-app .challenge-catalog-grid > .challenge-catalog-person:hover { transform: none; box-shadow: none; background: #f8fbfe; }
+.adventure-app .challenge-catalog-grid > .challenge-catalog-person.selected { border-color: #e7edf4; background: #eaf4fc; box-shadow: inset 3px 0 #2e95df; }
+.adventure-app .challenge-catalog-person .challenge-learner-avatar { width: 44px; height: 44px; border: 2px solid #fff; border-radius: 50%; box-shadow: 0 0 0 1px #dbe6f1; font-size: 14px; }
+.adventure-app .challenge-person-card-heading { gap: 12px; }
+.adventure-app .challenge-catalog-person-copy { gap: 2px; }
+.adventure-app .challenge-catalog-person-copy > b { font-size: 15px; }
+.adventure-app .challenge-person-presence { font-size: 11px; }
+.adventure-app .challenge-person-card-context { display: block; color: #718096; font-size: 11px; line-height: 1.4; }
+.adventure-app .challenge-person-card-context small { display: block; margin-top: 3px; }
+.adventure-app .challenge-person-card-footer { display: contents; padding: 0; border: 0; }
+.adventure-app .challenge-person-xp { justify-self: end; color: #647c9a; font-size: 16px; }
+.adventure-app .challenge-card-action { min-width: 112px; }
+
+@media (max-width: 760px) {
+  .adventure-app .adv-page-practice .exam-picker-toolbar { align-items: stretch; flex-direction: column; width: 100%; }
+  .adventure-app .adv-page-practice .mock-exam-search { flex: 1 1 auto; width: 100%; max-width: none; }
+  .adventure-app .challenge-catalog-grid > .challenge-catalog-person {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto;
+    gap: 12px;
+    min-height: 78px;
+    padding: 12px;
+  }
+  .adventure-app .challenge-person-card-heading { grid-column: 1; }
+  .adventure-app .challenge-person-card-footer { display: flex; grid-column: 2; grid-row: 1; flex-direction: column; align-items: flex-end; gap: 8px; }
+  .adventure-app .challenge-person-xp { justify-self: auto; }
+  .adventure-app .challenge-card-action { min-width: 100px; min-height: 38px; }
+}
+
+@media (max-width: 430px) {
+  .adventure-app .adv-page-practice .exam-cert-grid { grid-template-columns: minmax(0, 1fr); }
+  .adventure-app .challenge-catalog-person .challenge-learner-avatar { width: 40px; height: 40px; }
+  .adventure-app .challenge-catalog-person-copy > b { font-size: 14px; }
+  .adventure-app .challenge-card-action { min-width: 88px; padding-inline: 8px; }
+}
+
+/* The legacy desktop shell reserves a permanent sidebar column; the new top-nav layout does not. */
+@media (min-width: 701px) {
+  .adventure-app:not(.adv-sidebar-collapsed) .adv-main {
+    margin-left: 0;
+  }
+  .adventure-app:not(.adv-sidebar-collapsed) .adv-sidebar {
+    transform: translateX(-105%);
+    visibility: hidden;
+  }
+  .adventure-app:not(.adv-sidebar-collapsed) .adv-sidebar.is-open {
+    transform: translateX(0);
+    visibility: visible;
+  }
+}
+
+/* Larger, gently animated cards for the course catalog. */
+.adventure-app .learn-explore-catalog {
+  width: 100%;
+  max-width: none;
+}
+.adventure-app .learn-explore-catalog .catalog-grid {
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 360px), 360px));
+  justify-content: start;
+  gap: 22px;
+}
+.adventure-app .learn-explore-catalog .catalog-card {
+  width: 100%;
+  max-width: 360px;
+  min-height: 350px;
+  aspect-ratio: auto;
+  align-self: start;
+  justify-self: center;
+  padding: 20px 18px 16px;
+  border-radius: 32px;
+  background: #fff;
+  background-image: none;
+  animation: catalog-card-arrive 420ms cubic-bezier(.2,.75,.25,1) both;
+  transition: transform 260ms cubic-bezier(.2,.75,.25,1), box-shadow 260ms ease, border-color 260ms ease;
+}
+.adventure-app .learn-explore-catalog .catalog-card:hover,
+.adventure-app .learn-explore-catalog .catalog-card:focus-within {
+  z-index: 2;
+  transform: translateY(-9px) scale(1.03);
+  border-color: #c8ced7;
+  box-shadow: 0 22px 42px rgba(25, 35, 52, 0.18);
+}
+.adventure-app .learn-explore-catalog .catalog-card:nth-child(2) { animation-delay: 45ms; }
+.adventure-app .learn-explore-catalog .catalog-card:nth-child(3) { animation-delay: 90ms; }
+.adventure-app .learn-explore-catalog .catalog-card:nth-child(4) { animation-delay: 135ms; }
+.adventure-app .learn-explore-catalog .catalog-card:nth-child(5) { animation-delay: 180ms; }
+.adventure-app .learn-explore-catalog .catalog-card:nth-child(6) { animation-delay: 225ms; }
+.adventure-app .learn-explore-catalog .catalog-card-head { min-height: 60px; }
+.adventure-app .learn-explore-catalog .catalog-course-logo {
+  flex-basis: 56px;
+  width: 56px;
+  height: 56px;
+  padding: 3px;
+}
+.adventure-app .learn-explore-catalog .catalog-card h2 {
+  margin: 8px 0 6px;
+  color: #202433;
+  font-size: 20px;
+  line-height: 1.22;
+}
+.adventure-app .learn-explore-catalog .catalog-card > p {
+  margin-bottom: 10px;
+  color: #737b8b;
+  font-size: 13px;
+  line-height: 1.55;
+}
+.adventure-app .learn-explore-catalog .catalog-card-footer { gap: 8px; }
+.adventure-app .learn-explore-catalog .catalog-study-time { font-size: 11px; }
+.adventure-app .learn-explore-catalog .catalog-progress-label,
+.adventure-app .learn-explore-catalog .catalog-progress-label b { font-size: 11px; }
+.adventure-app .learn-explore-catalog .catalog-card .card-button {
+  min-height: 42px;
+  border-radius: 7px;
+  font-size: 13px;
+  transition: transform 180ms ease, background-color 180ms ease, color 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+.adventure-app .learn-explore-catalog .catalog-card:hover .card-button,
+.adventure-app .learn-explore-catalog .catalog-card:focus-within .card-button {
+  transform: translateY(-1px);
+  border-color: #222;
+  background: #222;
+  color: #fff;
+  box-shadow: 0 5px 14px rgba(25, 35, 52, 0.16);
+}
+.adventure-app .learn-explore-catalog .catalog-course-logo { transition: transform 220ms ease; }
+.adventure-app .learn-explore-catalog .catalog-card:hover .catalog-course-logo {
+  transform: translateY(-4px) rotate(-3deg) scale(1.06);
+}
+@keyframes catalog-card-arrive {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@media (max-width: 700px) {
+  .adventure-app .learn-explore-catalog .catalog-grid { grid-template-columns: minmax(0, 360px); justify-content: start; gap: 16px; }
+  .adventure-app .learn-explore-catalog .catalog-card { min-height: 340px; padding: 18px 16px 15px; }
+  .adventure-app .learn-explore-catalog .catalog-card h2 { font-size: 18px; }
+  .adventure-app .learn-explore-catalog .catalog-card > p { font-size: 12px; }
+  .adventure-app .learn-explore-catalog .catalog-card .card-button { min-height: 40px; font-size: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .adventure-app .learn-explore-catalog .catalog-card,
+  .adventure-app .learn-explore-catalog .catalog-course-logo,
+  .adventure-app .learn-explore-catalog .catalog-card .card-button {
+    animation: none !important;
+    transition: none !important;
+  }
+}
+
+/* Keep the featured My Courses panel compact around its content. */
+.adventure-app .cp-my-courses-heading { margin-bottom: 18px; }
+.adventure-app .cp-featured-course { padding: 25px 28px 22px; }
+.adventure-app .cp-featured-course .cp-course-icon { flex-basis: 66px; width: 66px; height: 66px; }
+.adventure-app .cp-featured-course-top { gap: 16px; }
+.adventure-app .cp-resume-course { min-height: 50px; border-radius: 13px; }
+.adventure-app .cp-featured-progress-copy { margin: 22px 0 12px; }
+.adventure-app .cp-featured-progress-copy > strong { font-size: 36px; }
+.adventure-app .cp-featured-progress-copy > span { font-size: 15px; }
+.adventure-app .cp-featured-course .adv-progress { height: 8px; }
+@media (max-width: 700px) {
+  .adventure-app .cp-featured-course { padding: 20px; }
+  .adventure-app .cp-featured-progress-copy { margin: 18px 0 10px; }
+}

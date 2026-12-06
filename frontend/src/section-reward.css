@@ -1,0 +1,62 @@
+.section-reward-dialog{box-sizing:border-box;inset:0;width:100%;max-width:none;height:100dvh;max-height:none;margin:0;padding:20px 24px;overflow:auto;overscroll-behavior:contain;scrollbar-width:none;border:0;color:#202338;background:radial-gradient(ellipse at 50% 12%,#fff8df 0,transparent 34%),linear-gradient(145deg,#f9fcff,#f2f8ff 54%,#fffaf1)}
+.section-reward-dialog::-webkit-scrollbar{display:none}
+.section-reward-dialog::backdrop{background:#f5f9ff}
+.section-reward-dialog[open]{display:grid;place-items:center}
+.section-reward-dialog:focus{outline:none}
+.section-reward-content{position:relative;z-index:1;width:min(100%,760px);margin:auto}
+.reward-brandbar{display:flex;align-items:center;gap:10px;min-height:44px;padding:0 0 13px;border-bottom:1px solid #e2eaf3;color:#26354a}
+.reward-brandmark{display:grid;place-items:center;width:36px;height:36px;border-radius:12px;background:#278fdf;color:#fff;box-shadow:0 5px 14px #278fdf30}
+.reward-brandbar>strong{font-size:14px;font-weight:850;letter-spacing:-.025em}
+.reward-brand-caption{margin-left:auto;padding:6px 10px;border:1px solid #e4eaf2;border-radius:999px;background:#ffffffb8;color:#78879d;font-size:9px;font-weight:850;letter-spacing:.1em}
+.reward-steps{display:flex;align-items:center;justify-content:center;gap:12px;margin:18px auto 25px}
+.reward-steps>span{display:inline-flex;align-items:center;gap:6px;min-height:31px;padding:0 11px;border:1px solid #e0e8f1;border-radius:999px;background:#ffffffb8;color:#8793a5;font-size:11px;font-weight:750;white-space:nowrap}
+.reward-steps>span b{font-size:9px;font-weight:750;opacity:.75}
+.reward-steps>span.is-current{border-color:#abd9fa;background:#eaf6ff;color:#1687d5}
+.reward-steps>span.is-done{border-color:#b8e8d1;background:#effaf4;color:#15915e}
+.reward-steps>i{width:28px;height:1px;background:#d6e1ed}
+.reward-simple{display:grid;justify-items:center;width:100%;text-align:center;animation:reward-enter .32s ease-out both}
+.reward-success-icon{display:grid;place-items:center;width:53px;height:53px;margin-bottom:12px;border:1px solid #d9ebfb;border-radius:17px;background:#eaf6ff;color:#198cda;box-shadow:0 8px 18px #178bd713;animation:reward-check .45s cubic-bezier(.2,.8,.2,1) both}
+.reward-simple-label{color:#188bd8;font-size:10px;font-weight:850;letter-spacing:.14em}
+.reward-simple h1{margin:7px 0;color:#202338;font-size:clamp(28px,5vw,38px);line-height:1.1;letter-spacing:-.05em}
+.reward-simple>p{margin:0;color:#6d7d94;font-size:14px;line-height:1.5}
+.reward-simple>p strong{color:#2e3c52;font-weight:800}
+.reward-xp-card{position:relative;display:flex;align-items:center;justify-content:center;gap:19px;width:min(100%,430px);min-height:154px;margin:19px auto 14px;padding:24px 30px;overflow:hidden;border:1px solid #f3d98c;border-radius:24px;background:linear-gradient(120deg,#fff9e8,#fff2c9 52%,#ffe7a3);box-shadow:0 14px 34px #c394211a;animation:reward-card-in .5s cubic-bezier(.2,.8,.2,1) both}
+.reward-xp-card::after{position:absolute;inset:-40% auto -40% -50%;width:36%;content:"";background:linear-gradient(90deg,transparent,#ffffff91,transparent);transform:rotate(22deg);animation:reward-xp-shine 3.8s 0.6s ease-in-out infinite}
+.reward-xp-symbol{position:relative;z-index:1;display:grid;place-items:center;width:72px;height:72px;flex:none;border:4px solid #fff;border-radius:50%;background:linear-gradient(145deg,#ffdf79,#f3b52d);color:#986018;box-shadow:0 0 0 1px #edc458,0 8px 20px #bb842c2b;animation:reward-coin 2.8s ease-in-out infinite}
+.reward-xp-copy{position:relative;z-index:1;display:grid;gap:5px;text-align:left}
+.reward-xp-copy>span{color:#96702a;font-size:12px;font-weight:750}
+.reward-xp-copy>strong{color:#885916;font-size:42px;line-height:1;letter-spacing:-.055em}
+.reward-xp-copy>strong small{font-size:19px;letter-spacing:0}
+.reward-voucher-unlocked{display:flex;align-items:center;gap:11px;width:min(100%,430px);min-height:62px;margin:0 auto 16px;padding:10px 14px;border:1px solid #d4e6f8;border-radius:15px;background:#ffffffcf;box-shadow:0 7px 18px #1e5b8910;color:#168bd8;text-align:left;animation:reward-card-in .45s .1s both}
+.reward-voucher-icon{display:grid;place-items:center;width:38px;height:38px;flex:none;border-radius:12px;background:#e8f4ff;color:#178bd9}
+.reward-voucher-unlocked>span:nth-child(2){display:grid;gap:3px;flex:1;color:#29384e;font-size:12px}
+.reward-voucher-unlocked>span:nth-child(2) strong{font-weight:850}
+.reward-voucher-unlocked small{color:#718198;font-size:10px;font-weight:650}
+.reward-ready-dot{width:10px;height:10px;flex:none;border-radius:50%;background:#31b77d;box-shadow:0 0 0 4px #dff6eb}
+.section-reward-continue{display:inline-flex;align-items:center;justify-content:center;gap:10px;width:min(100%,340px);min-height:49px;padding:12px 18px;border:0;border-radius:12px;background:#258fdf;color:#fff;font-size:14px;font-weight:850;box-shadow:0 8px 18px #258fdf30;cursor:pointer;transition:transform .18s ease,background .18s ease,box-shadow .18s ease}
+.section-reward-continue:hover{transform:translateY(-2px);background:#167fc9;box-shadow:0 11px 22px #258fdf3c}
+.section-reward-continue:focus-visible,.section-reward-review:focus-visible,.reward-back-button:focus-visible{outline:3px solid #8ecbf3;outline-offset:3px}
+.section-reward-review{margin-top:9px;padding:5px 8px;border:0;border-radius:7px;background:transparent;color:#258fdf;font-size:12px;font-weight:750;cursor:pointer}
+.reward-simple-voucher{padding-bottom:4px}
+.reward-back-button{justify-self:start;display:inline-flex;align-items:center;gap:6px;margin:-7px 0 14px;padding:7px 10px;border:1px solid #e0e8f1;border-radius:9px;background:#ffffffc9;color:#586b83;font-size:11px;font-weight:750;cursor:pointer}
+.reward-back-button:hover{border-color:#a8d4f2;color:#1685d1}
+.reward-simple-voucher .reward-simple-label{margin-top:1px}
+.reward-level-badge{display:inline-flex;align-items:center;gap:8px;margin:11px auto 13px;padding:7px 12px;border:1px solid #d7e8f7;border-radius:999px;background:#ffffffd9;color:#218bd3;font-size:10px;font-weight:850;letter-spacing:.07em}
+.reward-level-badge i{width:4px;height:4px;border-radius:50%;background:#8aa1b7}
+.reward-simple-voucher .level-voucher-card.is-square{width:min(100%,350px);max-width:350px;margin:0 auto 11px}
+.reward-simple-voucher .level-voucher-card.is-square .scratch-voucher-wrap,.reward-simple-voucher .level-voucher-card.is-square .revealed-voucher-square{width:min(100%,350px)}
+.reward-profile-note{margin:0 auto 12px!important;font-size:11px!important}
+.reward-simple-voucher .section-reward-continue{margin-top:0}
+.section-reward-confetti{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.section-reward-confetti span{position:absolute;top:-18px;left:calc(var(--piece)*100%/18);width:7px;height:12px;border-radius:2px;background:#e4b447;opacity:0;animation:reward-confetti 1.7s calc(var(--piece)*.035s) ease-out both}
+.section-reward-confetti span:nth-child(3n){background:#aedafa}.section-reward-confetti span:nth-child(2n){border-radius:50%}
+@keyframes reward-enter{from{opacity:0;transform:translateY(7px)}to{opacity:1;transform:translateY(0)}}
+@keyframes reward-card-in{from{opacity:0;transform:translateY(10px) scale(.98)}to{opacity:1;transform:translateY(0) scale(1)}}
+@keyframes reward-check{from{opacity:0;transform:scale(.7) rotate(-12deg)}to{opacity:1;transform:scale(1) rotate(0)}}
+@keyframes reward-coin{0%,100%{transform:rotate(-7deg) translateY(0)}50%{transform:rotate(7deg) translateY(-3px)}}
+@keyframes reward-xp-shine{0%,60%,100%{left:-50%}78%{left:120%}}
+@keyframes reward-confetti{0%{opacity:0;transform:translateY(0) rotate(0)}18%{opacity:.75}100%{opacity:0;transform:translateY(80vh) rotate(360deg)}}
+@media(max-width:560px){.section-reward-dialog{padding:14px 16px}.section-reward-content{width:min(100%,430px)}.reward-brandbar{padding-bottom:10px}.reward-steps{margin:13px auto 20px}.reward-simple>p{font-size:13px}.reward-simple h1{font-size:30px}.reward-xp-card{justify-content:flex-start;min-height:128px;margin:17px auto 12px;padding:18px 22px}.reward-xp-symbol{width:62px;height:62px}.reward-xp-copy>strong{font-size:37px}.reward-simple-voucher .level-voucher-card.is-square{max-width:min(100%,340px)}.reward-simple-voucher .level-voucher-card.is-square .scratch-voucher-wrap,.reward-simple-voucher .level-voucher-card.is-square .revealed-voucher-square{width:min(100%,340px)}}
+@media(max-height:850px){.section-reward-dialog{padding-top:12px;padding-bottom:12px}.reward-back-button{margin-bottom:8px}.reward-simple-voucher h1{margin:5px 0}.reward-level-badge{margin:8px auto}.reward-simple-voucher .level-voucher-card.is-square{max-width:min(100%,36dvh)}.reward-simple-voucher .level-voucher-card.is-square .scratch-voucher-wrap,.reward-simple-voucher .level-voucher-card.is-square .revealed-voucher-square{width:min(100%,36dvh)}}
+@media(max-height:700px){.section-reward-dialog{padding-top:8px;padding-bottom:8px}.reward-brandbar{min-height:36px;padding-bottom:7px}.reward-brandmark{width:30px;height:30px}.reward-steps{margin:8px auto 10px}.reward-success-icon{width:40px;height:40px;margin-bottom:6px}.reward-xp-card{min-height:108px;margin:10px auto;padding:12px 18px}.reward-xp-symbol{width:52px;height:52px}.reward-xp-copy>strong{font-size:32px}.reward-level-badge{margin:6px auto}.reward-simple-voucher .level-voucher-card.is-square{max-width:min(100%,34dvh)}.reward-simple-voucher .level-voucher-card.is-square .scratch-voucher-wrap,.reward-simple-voucher .level-voucher-card.is-square .revealed-voucher-square{width:min(100%,34dvh)}}
+@media(prefers-reduced-motion:reduce){.reward-simple,.reward-xp-card,.reward-success-icon,.reward-voucher-unlocked,.reward-xp-symbol,.section-reward-confetti span{animation:none}.section-reward-continue{transition:none}.section-reward-confetti{display:none}}

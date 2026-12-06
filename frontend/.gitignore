@@ -1,0 +1,20 @@
+# Node.js dependencies
+node_modules/
+.npm/
+.pnp.*
+
+# Build output and test coverage
+dist/
+coverage/
+.vite/
+*.tsbuildinfo
+
+# Package manager logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Local onboarding samples
+/sample-content/azure-fundamentals-html/
+*.pdf

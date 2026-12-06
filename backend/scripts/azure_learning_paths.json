@@ -1,0 +1,74 @@
+[
+  {
+    "id": "azure-fundamentals", "provider": "Microsoft Azure", "name": "Azure Fundamentals", "level": "Beginner", "hours": 8,
+    "description": "Build a practical foundation in cloud concepts, core Azure services, and the security and governance tools used to manage Azure resources.",
+    "topics": [
+      {"id":"az-cloud-concepts","title":"Cloud concepts and Azure architecture","duration":"150 minutes","summary":"Compare cloud deployment and service models, explain consumption pricing, and identify the main parts of Azure's global infrastructure.","example":"A company can place a public web app in an Azure region close to its customers while keeping a regulated database in a separately governed environment.","docs":"https://learn.microsoft.com/en-us/training/modules/describe-cloud-compute/"},
+      {"id":"az-core-services","title":"Azure compute, networking, and storage","duration":"180 minutes","summary":"Choose suitable Azure compute, networking, and storage services for common application needs.","example":"A virtual machine runs a legacy workload, a virtual network controls its connectivity, and a storage account keeps durable application files.","docs":"https://learn.microsoft.com/en-us/training/paths/azure-fundamentals-describe-azure-architecture-services/"},
+      {"id":"az-security-governance","title":"Azure identity, security, and governance","duration":"150 minutes","summary":"Understand Microsoft Entra ID, role-based access control, security posture, resource organization, and cost management.","example":"A team can grant a developer access to one resource group with a scoped role instead of giving broad subscription permissions.","docs":"https://learn.microsoft.com/en-us/training/paths/describe-azure-identity-access-security/"}
+    ]
+  },
+  {
+    "id": "azure-administrator", "provider": "Microsoft Azure", "name": "Azure Administrator", "level": "Associate", "hours": 24,
+    "description": "Learn to administer Azure identities, storage, compute, virtual networks, monitoring, and governance for production environments.",
+    "topics": [
+      {"id":"az-admin-identity","title":"Manage identities and access","duration":"180 minutes","summary":"Configure users, groups, subscriptions, role assignments, and managed identities with least privilege.","example":"Assign an application a managed identity and grant it read access to a storage container without storing a password.","docs":"https://learn.microsoft.com/en-us/training/paths/az-104-manage-identities-governance/"},
+      {"id":"az-admin-storage-compute","title":"Manage storage and compute resources","duration":"210 minutes","summary":"Provision and protect storage, virtual machines, containers, and application hosting resources.","example":"Use a storage lifecycle rule to move older blobs to a lower-cost tier while keeping active data readily available.","docs":"https://learn.microsoft.com/en-us/training/paths/az-104-deploy-manage-compute-resources/"},
+      {"id":"az-admin-network-monitor","title":"Configure networks, monitoring, and recovery","duration":"210 minutes","summary":"Connect Azure resources, monitor health and performance, and plan backup and recovery operations.","example":"An alert on sustained CPU usage can notify the operations team before a customer-facing service becomes unavailable.","docs":"https://learn.microsoft.com/en-us/training/paths/az-104-monitor-backup-resources/"}
+    ]
+  },
+  {
+    "id": "azure-solutions-architect", "provider": "Microsoft Azure", "name": "Azure Solutions Architect", "level": "Expert", "hours": 30,
+    "description": "Practice designing secure, resilient, high-performing Azure solutions across identity, networking, compute, data, and governance.",
+    "topics": [
+      {"id":"az-architect-design","title":"Design identity, governance, and security","duration":"210 minutes","summary":"Translate security and compliance requirements into identity, policy, and resource organization decisions.","example":"Apply an Azure Policy initiative at the management-group level so new subscriptions inherit required security settings.","docs":"https://learn.microsoft.com/en-us/training/paths/az-305-design-identity-governance-monitor-solutions/"},
+      {"id":"az-architect-infrastructure","title":"Design infrastructure and application platforms","duration":"240 minutes","summary":"Select compute, networking, storage, and integration patterns that meet availability and performance goals.","example":"Place stateless app instances across availability zones and use a managed database with zone redundancy.","docs":"https://learn.microsoft.com/en-us/training/paths/az-305-design-infrastructure-solutions/"},
+      {"id":"az-architect-continuity","title":"Design data, resilience, and continuity","duration":"210 minutes","summary":"Plan data platforms, backup, disaster recovery, and operational monitoring around recovery objectives.","example":"A workload with a short recovery-time objective can replicate critical data to a secondary region and rehearse failover.","docs":"https://learn.microsoft.com/en-us/training/paths/az-305-design-business-continuity-solutions/"}
+    ]
+  },
+  {
+    "id": "azure-data-engineer", "provider": "Microsoft Azure", "name": "Azure Data Engineering with Databricks", "level": "Intermediate", "hours": 26,
+    "description": "Develop data engineering foundations and learn to build governed, reliable data pipelines with Azure Databricks.",
+    "topics": [
+      {"id":"az-data-foundations","title":"Data engineering foundations","duration":"180 minutes","summary":"Distinguish analytical data workloads, batch and streaming ingestion, and common data storage patterns.","example":"A retail team can ingest daily sales in batches while processing inventory events as a stream for fresher reporting.","docs":"https://learn.microsoft.com/en-us/training/paths/azure-data-fundamentals-explore-data-concepts/"},
+      {"id":"az-databricks-lakehouse","title":"Build a lakehouse with Azure Databricks","duration":"240 minutes","summary":"Use lakehouse concepts, notebooks, and distributed processing to transform data at scale.","example":"A scheduled notebook can validate raw order records, standardize fields, and write curated tables for analytics.","docs":"https://learn.microsoft.com/en-us/azure/databricks/lakehouse/"},
+      {"id":"az-databricks-governance","title":"Orchestrate and govern data pipelines","duration":"210 minutes","summary":"Structure production pipelines with orchestration, data quality checks, access controls, and monitoring.","example":"A pipeline can stop publication when a required field is missing and surface the failure to its owner.","docs":"https://learn.microsoft.com/en-us/azure/databricks/data-governance/"}
+    ]
+  },
+  {
+    "id": "azure-data-fabric", "provider": "Microsoft Azure", "name": "Microsoft Fabric Data Engineering", "level": "Intermediate", "hours": 24,
+    "description": "Learn how Microsoft Fabric brings data engineering, analytics, and governance together for end-to-end data solutions.",
+    "topics": [
+      {"id":"fabric-data-foundations","title":"Data concepts and analytics foundations","duration":"180 minutes","summary":"Review relational and nonrelational data, analytical workloads, and the roles of warehouses and lakehouses.","example":"A product team can keep operational transactions in an application database and load analytical history into a lakehouse.","docs":"https://learn.microsoft.com/en-us/training/paths/azure-data-fundamentals-explore-data-concepts/"},
+      {"id":"fabric-lakehouse-pipelines","title":"Create Fabric lakehouses and data pipelines","duration":"240 minutes","summary":"Organize data in OneLake and build ingestion and transformation workflows with Fabric data engineering tools.","example":"A pipeline can copy source files into OneLake, then a Spark notebook can clean and combine them into Delta tables.","docs":"https://learn.microsoft.com/en-us/training/paths/get-started-fabric/"},
+      {"id":"fabric-governance-analytics","title":"Prepare governed data for analytics","duration":"210 minutes","summary":"Apply workspace access, data quality, lineage, and semantic modeling practices for trusted analytics.","example":"A shared semantic model gives multiple reports consistent definitions for revenue and active customers.","docs":"https://learn.microsoft.com/en-us/fabric/governance/governance-compliance-overview"}
+    ]
+  },
+  {
+    "id": "azure-ai-engineer", "provider": "Microsoft Azure", "name": "Azure AI and Agent Development", "level": "Intermediate", "hours": 28,
+    "description": "Build a foundation in AI workloads and progress to developing, evaluating, and operating AI applications and agents on Azure.",
+    "topics": [
+      {"id":"azure-ai-foundations","title":"AI workloads and responsible AI","duration":"180 minutes","summary":"Recognize machine learning, computer vision, language, and generative AI workloads and their responsible-use considerations.","example":"A document-processing service should measure extraction quality and provide a review path for uncertain results.","docs":"https://learn.microsoft.com/en-us/training/paths/get-started-with-artificial-intelligence-on-azure/"},
+      {"id":"azure-ai-apps","title":"Build AI applications with Azure services","duration":"240 minutes","summary":"Connect models and Azure AI services to application workflows while managing credentials, data, and evaluation.","example":"A support assistant can retrieve approved product guidance before drafting an answer for a customer.","docs":"https://learn.microsoft.com/en-us/azure/ai-services/"},
+      {"id":"azure-ai-agents","title":"Develop and evaluate AI agents","duration":"240 minutes","summary":"Design agents that use tools safely, test their behavior, and monitor quality and operational outcomes.","example":"An agent can look up an order through a read-only tool and ask a human before initiating a refund.","docs":"https://learn.microsoft.com/en-us/azure/ai-foundry/agents/overview"}
+    ]
+  },
+  {
+    "id": "azure-developer", "provider": "Microsoft Azure", "name": "Azure Cloud Application Developer", "level": "Associate", "hours": 24,
+    "description": "Learn to build, secure, deploy, and observe cloud applications and APIs with Azure developer services.",
+    "topics": [
+      {"id":"azure-dev-app-services","title":"Build and host Azure applications","duration":"210 minutes","summary":"Choose application hosting options and connect application components using managed Azure services.","example":"A web API can run on a managed app platform and read configuration from a protected service rather than a local file.","docs":"https://learn.microsoft.com/en-us/training/paths/create-azure-app-service-web-apps/"},
+      {"id":"azure-dev-containers","title":"Build APIs and containerized services","duration":"210 minutes","summary":"Package application components, expose APIs, and select suitable container or serverless hosting patterns.","example":"A containerized worker can process queued image jobs independently from the user-facing web application.","docs":"https://learn.microsoft.com/en-us/azure/container-apps/overview"},
+      {"id":"azure-dev-secure-delivery","title":"Secure, deploy, and monitor applications","duration":"210 minutes","summary":"Use identity, secret management, deployment automation, and telemetry throughout the application lifecycle.","example":"A deployment pipeline can use workload identity to publish an app without a long-lived cloud secret.","docs":"https://learn.microsoft.com/en-us/training/paths/az-204-develop-monitor-cloud-apps/"}
+    ]
+  },
+  {
+    "id": "azure-devops", "provider": "Microsoft Azure", "name": "Azure DevOps Engineering", "level": "Expert", "hours": 26,
+    "description": "Develop the skills to plan, deliver, secure, and monitor software through repeatable DevOps practices on Azure.",
+    "topics": [
+      {"id":"azure-devops-source","title":"Plan work and manage source control","duration":"180 minutes","summary":"Organize work, collaborate through version control, and protect changes with review and branching practices.","example":"A pull request can require a peer review and successful checks before code reaches the main branch.","docs":"https://learn.microsoft.com/en-us/training/paths/evolve-your-devops-practices/"},
+      {"id":"azure-devops-pipelines","title":"Automate build and release pipelines","duration":"240 minutes","summary":"Create repeatable CI/CD workflows that build, test, and deploy applications across environments.","example":"A pipeline can deploy to a test slot, run smoke checks, and swap production traffic only after approval.","docs":"https://learn.microsoft.com/en-us/training/paths/az-400-implement-ci-with-azure-pipelines-github/"},
+      {"id":"azure-devops-security-monitoring","title":"Secure delivery and improve reliability","duration":"210 minutes","summary":"Integrate security checks, infrastructure automation, observability, and feedback into delivery practices.","example":"A deployment can fail early when dependency scanning finds a critical issue and notify the owning team.","docs":"https://learn.microsoft.com/en-us/training/paths/az-400-implement-security-validate-code-bases/"}
+    ]
+  }
+]

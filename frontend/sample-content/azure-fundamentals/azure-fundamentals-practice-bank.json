@@ -1,0 +1,76 @@
+{
+  "title": "Azure Fundamentals Sample Practice Bank",
+  "version": 1,
+  "questions": [
+    {
+      "question_type": "single_choice",
+      "topic_title": "Cloud Concepts",
+      "prompt": "An organization pays for cloud resources while they are in use. Which cost approach is this most closely associated with?",
+      "concept": "Consumption-based pricing",
+      "difficulty": "easy",
+      "answer_key": "B",
+      "options": [
+        { "id": "choice-1", "choice_label": "A", "label": "Buying all capacity permanently in advance", "position": 0 },
+        { "id": "choice-2", "choice_label": "B", "label": "Paying based on measured resource use", "position": 1 },
+        { "id": "choice-3", "choice_label": "C", "label": "Paying only for physical datacenter space", "position": 2 },
+        { "id": "choice-4", "choice_label": "D", "label": "Avoiding all resource monitoring", "position": 3 }
+      ]
+    },
+    {
+      "question_type": "single_choice",
+      "topic_title": "Azure Architecture and Services",
+      "prompt": "A company needs to organize resources from several subscriptions under common governance. Which hierarchy feature is designed for this purpose?",
+      "concept": "Management groups",
+      "difficulty": "medium",
+      "answer_key": "C",
+      "options": [
+        { "id": "choice-1", "choice_label": "A", "label": "Availability sets", "position": 0 },
+        { "id": "choice-2", "choice_label": "B", "label": "Subnets", "position": 1 },
+        { "id": "choice-3", "choice_label": "C", "label": "Management groups", "position": 2 },
+        { "id": "choice-4", "choice_label": "D", "label": "Storage containers", "position": 3 }
+      ]
+    },
+    {
+      "question_type": "single_choice",
+      "topic_title": "Azure Compute and Networking",
+      "prompt": "A solution needs private IP connectivity between cloud resources. Which construct provides a virtual network boundary?",
+      "concept": "Virtual networking",
+      "difficulty": "easy",
+      "answer_key": "A",
+      "options": [
+        { "id": "choice-1", "choice_label": "A", "label": "Virtual network", "position": 0 },
+        { "id": "choice-2", "choice_label": "B", "label": "Resource tag", "position": 1 },
+        { "id": "choice-3", "choice_label": "C", "label": "Cost budget", "position": 2 },
+        { "id": "choice-4", "choice_label": "D", "label": "Management group", "position": 3 }
+      ]
+    },
+    {
+      "question_type": "single_choice",
+      "topic_title": "Azure Storage and Data Basics",
+      "prompt": "A team needs a managed relational database for structured records. Which database model best fits?",
+      "concept": "Relational data",
+      "difficulty": "easy",
+      "answer_key": "D",
+      "options": [
+        { "id": "choice-1", "choice_label": "A", "label": "Object storage", "position": 0 },
+        { "id": "choice-2", "choice_label": "B", "label": "Content delivery cache", "position": 1 },
+        { "id": "choice-3", "choice_label": "C", "label": "DNS records", "position": 2 },
+        { "id": "choice-4", "choice_label": "D", "label": "Relational database", "position": 3 }
+      ]
+    },
+    {
+      "question_type": "single_choice",
+      "topic_title": "Azure Management, Security, and Governance",
+      "prompt": "A team wants to prevent accidental deletion of an important resource. Which governance control can help?",
+      "concept": "Resource locks",
+      "difficulty": "medium",
+      "answer_key": "B",
+      "options": [
+        { "id": "choice-1", "choice_label": "A", "label": "DNS forwarding", "position": 0 },
+        { "id": "choice-2", "choice_label": "B", "label": "A resource lock", "position": 1 },
+        { "id": "choice-3", "choice_label": "C", "label": "A load balancer", "position": 2 },
+        { "id": "choice-4", "choice_label": "D", "label": "A storage tier", "position": 3 }
+      ]
+    }
+  ]
+}

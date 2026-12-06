@@ -1,0 +1,7 @@
+.public-hero{max-width:none;min-height:440px;padding:74px 24px 68px;display:flex;justify-content:center;background:linear-gradient(115deg,rgba(239,242,255,.58),rgba(255,255,255,.62) 72%)}
+.hero-copy{width:min(100%,980px);max-width:980px;text-align:center}
+.hero-copy h1{max-width:940px;margin:14px auto 20px;font-size:clamp(38px,5.1vw,66px);line-height:1.08;letter-spacing:-2.2px}
+.hero-copy>p{max-width:790px;margin:0 auto 28px;color:#222;line-height:1.7}
+.hero-cta{margin:0 auto}
+.hero-proof{justify-content:center;flex-wrap:wrap;color:#222}
+@media(max-width:560px){.public-hero{min-height:390px;padding:58px 20px 52px}.hero-copy h1{font-size:clamp(36px,10vw,48px);letter-spacing:-1.6px}.hero-copy>p{font-size:16px}}

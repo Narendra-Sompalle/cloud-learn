@@ -1,0 +1,108 @@
+%PDF-1.4
+%‚„œ”
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [5 0 R 7 0 R] /Count 2 >>
+endobj
+3 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+4 0 obj
+<< /Length 1673 >>
+stream
+BT
+/F1 20 Tf
+1 0 0 1 54 750 Tm (Azure Fundamentals: Cloud Concepts) Tj
+/F1 10 Tf
+1 0 0 1 54 718 Tm (Sample topic source for certificate onboarding) Tj
+/F1 13 Tf
+1 0 0 1 54 687 Tm (1. What cloud computing means) Tj
+/F1 10 Tf
+1 0 0 1 54 663 Tm (Cloud computing provides computing resources over a network when they are needed. Instead of) Tj
+1 0 0 1 54 648 Tm (buying every server in advance, an organization can provision services and adjust capacity) Tj
+1 0 0 1 54 633 Tm (as demand changes.) Tj
+/F1 10 Tf
+1 0 0 1 54 614 Tm (A cloud service can be created quickly, measured, and released when it is no longer needed.) Tj
+1 0 0 1 54 599 Tm (The provider operates the underlying cloud platform; the customer still manages the parts) Tj
+1 0 0 1 54 584 Tm (assigned to them.) Tj
+/F1 13 Tf
+1 0 0 1 54 558 Tm (2. Shared responsibility) Tj
+/F1 10 Tf
+1 0 0 1 54 534 Tm (Responsibility is shared between the cloud provider and the customer. The provider protects) Tj
+1 0 0 1 54 519 Tm (the physical datacenters and core infrastructure. The customer remains responsible for) Tj
+1 0 0 1 54 504 Tm (choices such as identities, access, data classification, and many configuration settings.) Tj
+/F1 10 Tf
+1 0 0 1 54 485 Tm (The exact split depends on the service model. With a virtual machine, the customer manages) Tj
+1 0 0 1 54 470 Tm (more of the operating system and software. With a managed application service, the provider) Tj
+1 0 0 1 54 455 Tm (manages more of the platform.) Tj
+/F1 10 Tf
+1 0 0 1 54 430 Tm (Study reminder: moving a workload to the cloud does not automatically make its data secure.) Tj
+1 0 0 1 54 415 Tm (Review access, configuration, and recovery needs.) Tj
+ET
+endstream
+endobj
+5 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 4 0 R >>
+endobj
+6 0 obj
+<< /Length 2135 >>
+stream
+BT
+/F1 20 Tf
+1 0 0 1 54 750 Tm (Cloud Concepts: Service and Deployment Models) Tj
+/F1 10 Tf
+1 0 0 1 54 718 Tm (Azure Fundamentals sample learning notes) Tj
+/F1 13 Tf
+1 0 0 1 54 687 Tm (3. Service models) Tj
+/F1 10 Tf
+1 0 0 1 54 663 Tm (Infrastructure as a Service \(IaaS\) provides fundamental computing resources such as virtual) Tj
+1 0 0 1 54 648 Tm (machines, storage, and networking. The customer has substantial control and also has more to) Tj
+1 0 0 1 54 633 Tm (manage.) Tj
+/F1 10 Tf
+1 0 0 1 54 614 Tm (Platform as a Service \(PaaS\) provides a managed environment for building or running) Tj
+1 0 0 1 54 599 Tm (applications. The provider manages more of the operating platform, while the customer) Tj
+1 0 0 1 54 584 Tm (manages application code and data.) Tj
+/F1 10 Tf
+1 0 0 1 54 565 Tm (Software as a Service \(SaaS\) provides a complete application. The provider operates the) Tj
+1 0 0 1 54 550 Tm (application platform; the customer manages their use of the software, users, and data.) Tj
+/F1 13 Tf
+1 0 0 1 54 524 Tm (4. Deployment models) Tj
+/F1 10 Tf
+1 0 0 1 54 500 Tm (A public cloud uses provider-operated resources shared across customers with logical) Tj
+1 0 0 1 54 485 Tm (isolation. A private cloud dedicates the environment to one organization. A hybrid approach) Tj
+1 0 0 1 54 470 Tm (connects cloud services with resources kept in another environment.) Tj
+/F1 13 Tf
+1 0 0 1 54 444 Tm (5. Choosing an approach) Tj
+/F1 10 Tf
+1 0 0 1 54 420 Tm (Compare control, operational effort, scale, connectivity, compliance, and cost. A managed) Tj
+1 0 0 1 54 405 Tm (service can reduce maintenance work. A virtual machine can offer more configuration control) Tj
+1 0 0 1 54 390 Tm (but requires more customer management.) Tj
+/F1 10 Tf
+1 0 0 1 54 365 Tm (Quick review: IaaS gives the customer more infrastructure control; PaaS manages more of the) Tj
+1 0 0 1 54 350 Tm (platform; SaaS provides a ready-to-use application.) Tj
+/F1 8 Tf
+1 0 0 1 54 323 Tm (This is original sample study material for practicing the Cloudpath upload workflow. It is) Tj
+1 0 0 1 54 310 Tm (not an official Microsoft document or exam content.) Tj
+ET
+endstream
+endobj
+7 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 3 0 R >> >> /Contents 6 0 R >>
+endobj
+xref
+0 8
+0000000000 65535 f 
+0000000015 00000 n 
+0000000064 00000 n 
+0000000127 00000 n 
+0000000197 00000 n 
+0000001922 00000 n 
+0000002048 00000 n 
+0000004235 00000 n 
+trailer
+<< /Size 8 /Root 1 0 R >>
+startxref
+4361
+%%EOF

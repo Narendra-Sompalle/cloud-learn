@@ -1,0 +1,42 @@
+import { StyleSheet, Text, View } from 'react-native'
+import { palette as p } from '@/theme/palette'
+import { courseProgress } from '@/domain/course-progress'
+import { pathProvider, pathTitle, type LearnerProgress } from '@/services/api'
+import type { CatalogPath } from '@/types/catalog'
+import { CourseMark } from './CourseMark'
+import { Explorer } from './Explorer'
+import { Float, Reveal, ProgressFill, MotionPressable as Pressable } from './Motion'
+import { Icon } from './Icon'
+import { LevelProgress } from './LevelProgress'
+import type { Wallet } from '@/services/learner'
+
+type Props = { paths: CatalogPath[]; progress: LearnerProgress; name?: string; wallet?: Wallet | null; onRewards?: () => void; onContinue: (path: CatalogPath) => void; onPath: (pathId: string) => void; onBrowse: () => void }
+export function LearningHome({ paths, progress, name, wallet, onRewards, onContinue, onPath, onBrowse }: Props) {
+  const states = paths.map(path => ({ path, ...courseProgress(path, progress) }))
+  const selected = states.find(item => item.path.id === progress.active_path_id && !item.completed && item.topics.length) ?? states.find(item => item.started && !item.completed && item.topics.length)
+  const current = selected?.path
+  const { topics = [], mastered = 0, percent = 0, nextIndex = -1, next } = selected ?? {}
+  const finished = states.find(item => item.started && item.completed)?.path
+  const otherCourses = states.filter(item => item.started && item.path.id !== current?.id).slice(0, 2)
+  const firstName = name?.trim().split(/\s+/)[0]
+  return <View style={s.wrap}>
+    <View style={s.greetingRow}><View style={s.grow}><Text style={s.eyebrow}>A LITTLE PROGRESS, EVERY DAY</Text><Text style={s.title}>{finished && !current ? 'Ready for your next chapter?' : firstName ? `Let’s learn, ${firstName}.` : 'Make room for a little learning.'}</Text></View></View>
+    {current && next ? <Reveal style={s.course}>
+      <View style={s.courseHeader}>
+        <View style={s.row}><CourseMark path={current} size={44}/><View style={s.grow}><Text style={s.provider}>{pathProvider(current)}</Text><Text style={s.courseTitle}>{pathTitle(current)}</Text></View></View>
+        <View style={s.courseProgress}><Text style={s.mastery}>{mastered} of {topics.length} lessons mastered</Text><Text style={s.mastery}>{percent}%</Text></View>
+        <View accessible accessibilityRole="progressbar" accessibilityLabel="Course mastery" accessibilityValue={{ min: 0, max: topics.length, now: mastered }} style={s.track}><ProgressFill fraction={percent / 100} color="#6FCEF7"/></View>
+      </View>
+      <View style={s.lessonBody}>
+        <View style={s.row}><Text style={s.nextLabel}>UP NEXT · LESSON {nextIndex + 1}</Text>{next.duration_minutes ? <View style={s.duration}><Text style={s.durationText}>{next.duration_minutes} min</Text></View> : null}</View>
+        <View style={[s.row, { marginTop: 8, marginBottom: 20 }]}><View style={s.grow}><Text style={s.lesson}>{next.title}</Text><Text style={s.detail}>Learn a concept. Put it into practice.</Text></View><View style={s.mascot} accessibilityElementsHidden importantForAccessibility="no-hide-descendants"><Float><Explorer size={54}/></Float></View></View>
+        <Pressable accessibilityRole="button" accessibilityLabel="Continue learning" onPress={() => onContinue(current)} style={({ pressed }) => [s.primary, pressed && s.pressed]}><Icon name="book" size={19} color="#FFFFFF"/><Text style={s.primaryText}>Continue learning</Text><Text style={s.primaryArrow}>→</Text></Pressable>
+      </View>
+    </Reveal> : <Reveal style={s.welcome}><View style={s.row}><View style={s.grow}><Text style={s.welcomeTitle}>{finished ? 'Keep your curiosity going' : 'Your first lesson is waiting'}</Text><Text style={s.detail}>Find a course that fits your next goal. We’ll guide you one lesson at a time.</Text></View><View accessibilityElementsHidden importantForAccessibility="no-hide-descendants"><Float><Explorer size={70}/></Float></View></View><Pressable accessibilityRole="button" onPress={onBrowse} style={s.primary}><Text style={s.primaryText}>{finished ? 'Find my next course' : 'Find my course'}  →</Text></Pressable>{finished ? <Pressable accessibilityRole="button" onPress={() => onPath(finished.id)} style={s.textButton}><Text style={s.link}>View course completion</Text></Pressable> : null}</Reveal>}
+    {wallet && onRewards ? <LevelProgress wallet={wallet} onRewards={onRewards}/> : null}
+    {otherCourses.length ? <View><View style={s.sectionHeader}><Text style={s.sectionTitle}>Your other courses</Text><Pressable accessibilityRole="button" onPress={onBrowse} style={s.textButton}><Text style={s.link}>See all ›</Text></Pressable></View><View style={s.otherGroup}>{otherCourses.map(item => <Pressable key={item.path.id} accessibilityRole="button" onPress={() => onPath(item.path.id)} style={({ pressed }) => [s.otherCourse, pressed && { backgroundColor: p.primarySoft }]}><CourseMark path={item.path} size={42}/><View style={s.grow}><Text style={s.otherTitle}>{pathTitle(item.path)}</Text><Text style={s.detail}>{item.completed ? 'Completed · ready to review' : `${item.percent}% mastered`}</Text></View><Text style={s.chevron}>›</Text></Pressable>)}</View></View> : null}
+  </View>
+}
+const s = StyleSheet.create({
+  wrap: { gap: 20, paddingTop: 24 }, grow: { flex: 1, minWidth: 0 }, row: { flexDirection: 'row', alignItems: 'center', gap: 12 }, greetingRow: { flexDirection: 'row', alignItems: 'center', gap: 12 }, eyebrow: { color: p.muted, fontSize: 9, fontWeight: '700', letterSpacing: 1.1, marginBottom: 8 }, title: { fontSize: 26, lineHeight: 33, fontWeight: '700', letterSpacing: -.7, color: p.ink }, course: { borderRadius: 24, backgroundColor: p.surface, overflow: 'hidden', borderWidth: 1, borderColor: '#E0E8F1', shadowColor: '#203B65', shadowOffset: { width: 0, height: 6 }, shadowOpacity: .06, shadowRadius: 14, elevation: 2 }, courseHeader: { backgroundColor: '#203B60', padding: 18 }, provider: { color: '#B7CFE9', fontSize: 10, lineHeight: 15, marginBottom: 3 }, courseTitle: { color: '#FFFFFF', fontWeight: '600', fontSize: 17, lineHeight: 23 }, pathButton: { width: 44, height: 44, borderRadius: 14, backgroundColor: '#FFFFFF12', alignItems: 'center', justifyContent: 'center' }, pathArrow: { color: '#D1E6FC', fontSize: 23 }, courseProgress: { flexDirection: 'row', justifyContent: 'space-between', gap: 10, marginTop: 22, marginBottom: 9 }, mastery: { color: '#C3D7EE', fontSize: 10, lineHeight: 16, fontWeight: '500' }, track: { height: 5, backgroundColor: '#FFFFFF20', borderRadius: 6, overflow: 'hidden' }, fill: { height: '100%', backgroundColor: '#6FCEF7', borderRadius: 6 }, lessonBody: { padding: 18 }, nextLabel: { color: '#65829F', fontSize: 9, fontWeight: '700', letterSpacing: .8, flex: 1 }, duration: { backgroundColor: '#F1F5FA', paddingHorizontal: 8, paddingVertical: 5, borderRadius: 7 }, durationText: { color: '#738297', fontSize: 10 }, lesson: { color: p.ink, fontSize: 21, lineHeight: 28, fontWeight: '700', letterSpacing: -.3 }, detail: { color: p.muted, fontSize: 12, lineHeight: 19, marginTop: 4 }, mascot: { width: 58, alignItems: 'center' }, primary: { flexDirection: 'row', backgroundColor: p.primary, borderBottomWidth: 3, borderColor: p.primaryDark, minHeight: 52, paddingHorizontal: 16, paddingVertical: 12, borderRadius: 14, alignItems: 'center', justifyContent: 'center', gap: 10 }, primaryText: { color: '#FFFFFF', fontSize: 14, fontWeight: '700', textAlign: 'center' }, primaryArrow: { color: '#FFFFFF', fontSize: 19, marginLeft: 'auto' }, pressed: { opacity: .8, transform: [{ scale: .99 }] }, welcome: { backgroundColor: '#EDF6FF', padding: 20, borderRadius: 24, gap: 22 }, welcomeTitle: { color: p.ink, fontSize: 21, fontWeight: '700', lineHeight: 28 }, sectionTitle: { color: p.ink, fontSize: 17, fontWeight: '700', letterSpacing: -.2 }, link: { color: '#2585C8', fontSize: 12, fontWeight: '600' }, sectionHeader: { flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 12, marginBottom: 8 }, textButton: { minHeight: 44, justifyContent: 'center', alignItems: 'center' }, otherGroup: { borderRadius: 18, borderWidth: 1, borderColor: p.border, backgroundColor: p.surface, overflow: 'hidden' }, otherCourse: { flexDirection: 'row', alignItems: 'center', gap: 12, padding: 15 }, otherTitle: { color: p.ink, fontSize: 14, lineHeight: 20, fontWeight: '600' }, chevron: { fontSize: 23, color: '#92A2B7' },
+})

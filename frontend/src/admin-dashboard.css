@@ -1,0 +1,34 @@
+.admin-welcome { background: linear-gradient(115deg,#163751,#216e9e); color: #fff; }
+.admin-welcome span { color: #d8eaff; }
+.admin-welcome p { color: #e3f0fb; }
+.admin-welcome h1 { color: #fff; }
+.admin-welcome-refresh { display: inline-flex; align-items: center; gap: 8px; padding: 10px 13px; border: 1px solid #ffffff55; border-radius: 8px; background: #ffffff16; color: #fff; font: inherit; font-size: 12px; font-weight: 650; cursor: pointer; }
+.admin-welcome-refresh:hover { background: #ffffff25; }
+.admin-welcome-refresh:disabled { opacity: .6; cursor: wait; }
+.admin-dashboard-metrics { grid-template-columns: repeat(4,minmax(0,1fr)); }
+.admin-dashboard-metrics article { min-width: 0; min-height: 90px; align-content: space-between; }
+.admin-dashboard-metrics span { color: #53667c; font-weight: 600; }
+.admin-dashboard-metrics b { color: #152b42; font-size: 27px; }
+.admin-catalog-overview { padding: 21px 23px; }
+.admin-catalog-overview-heading { display: flex; align-items: center; justify-content: space-between; gap: 14px; margin-bottom: 17px; }
+.admin-catalog-overview-heading h2 { margin: 0; color: #20364d; font-size: 17px; }
+.admin-catalog-overview-heading p { margin: 5px 0 0; color: #66778c; font-size: 12px; }
+.admin-catalog-overview-heading>button,.admin-catalog-view-more { display: inline-flex; align-items: center; gap: 7px; border: 0; background: transparent; color: #237fb9; font: inherit; font-size: 11px; font-weight: 700; cursor: pointer; }
+.admin-catalog-overview-heading>button:hover,.admin-catalog-view-more:hover { color: #155b88; text-decoration: underline; }
+.admin-catalog-overview-heading>button svg,.admin-catalog-view-more svg { order: 1; }
+.admin-catalog-overview-grid { display: grid; grid-template-columns: minmax(220px,.7fr) minmax(0,1.3fr); gap: 14px; }
+.admin-catalog-provider-group,.admin-catalog-roadmap-group { min-width: 0; padding: 15px; border: 1px solid #e4eaf1; border-radius: 10px; background: #fbfcfe; }
+.admin-catalog-group-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 11px; }
+.admin-catalog-group-heading>b { color: #344a60; font-size: 12px; }
+.admin-catalog-group-heading>span { display: grid; min-width: 24px; height: 24px; place-items: center; padding: 0 5px; border-radius: 20px; background: #eaf2fa; color: #526c84; font-size: 10px; font-weight: 700; }
+.admin-catalog-overview .admin-list { gap: 7px; }
+.admin-catalog-overview .admin-list span { border: 1px solid #e1e9f1; background: #fff; color: #40566c; font-size: 11px; }
+.admin-catalog-roadmap-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 8px; }
+.admin-catalog-roadmap-list>div { display: grid; min-width: 0; gap: 4px; padding: 9px 10px; border: 1px solid #e8edf3; border-radius: 8px; background: #fff; }
+.admin-catalog-roadmap-list b { overflow: hidden; color: #344b62; font-size: 10px; text-overflow: ellipsis; white-space: nowrap; }
+.admin-catalog-roadmap-list small { overflow: hidden; color: #6d7e92; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.admin-catalog-roadmap-group>p,.admin-catalog-provider-group>p { margin: 8px 0; color: #66778c; font-size: 11px; }
+.admin-catalog-view-more { margin-top: 11px; }
+@media(max-width:1050px) { .admin-dashboard-metrics { grid-template-columns: repeat(3,minmax(0,1fr)); } }
+@media(max-width:760px) { .admin-dashboard-metrics { grid-template-columns: repeat(2,minmax(0,1fr)); } .admin-catalog-overview-grid { grid-template-columns: 1fr; } }
+@media(max-width:520px) { .admin-welcome { align-items: flex-start; flex-direction: column; gap: 15px; } .admin-catalog-overview-heading { align-items: flex-start; flex-direction: column; } .admin-catalog-roadmap-list { grid-template-columns: 1fr; } }

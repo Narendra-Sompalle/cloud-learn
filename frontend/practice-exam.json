@@ -1,0 +1,1455 @@
+{
+    "exam": "Microsoft Azure Fundamentals (AZ-900)",
+    "total_questions": 207,
+    "questions": [
+        {
+            "question_number": 2,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 4 ---\n20019535C3F31C49C9E768B2921390F7\nCorrec",
+            "explanation": "B\nox 1: Yes\nTraditionally, IT expenses have been considered a Capital Expenditure (CapEx). Today, with the move to\nthe cloud and the pay-as-you-go model, organizations have the ability to stretch their budgets and are\nshifting their IT CapEx costs to Operating Expenditures (OpEx) instead. This flexi"
+        },
+        {
+            "question_number": 3,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Cloud Concepts\nExplanation\nExplanation/Reference:\nExplanation:\nWhen you are implementing a Software as a Service (SaaS) solution, you are responsible for configuring\nhttp",
+            "explanation": "When you are implementing a Software as a Service (SaaS) solution, you are responsible for configuring\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 6 ---\n20019535C3F31C49C9E768B2921390F7\nthe SaaS solution.  Everything else is managed by th e cloud provider."
+        },
+        {
+            "question_number": 4,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "A",
+            "content_preview": "You have an on-premises network that contains several servers. \nYou plan to migrate all the servers to Azure. \nYou need to recommend a solution to ensure that some of the servers are available if a single Azure data\ncenter goes offline for an extended period. \nWhat should you include in the recomme",
+            "explanation": "Fault tolerance is the ability of a system to continue to function in the event of a failure of some of its\ncomponents.\nIn this question, you could have servers that are replicated across datacenters.\nAvailability zones expand the level of control you have to maintain the availability of the applica"
+        },
+        {
+            "question_number": 5,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 7 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe Cloud Concepts\nExplanation\nExplanation/Refe",
+            "explanation": "A private cloud is hosted in your datacenter. Therefore, you cannot close your datacenter if you are using a\nprivate cloud.\nA public cloud is hosted externally, for example, in Microsoft Azure. An organization that hosts its\ninfrastructure in a public cloud can close its data center.\nPublic cloud is"
+        },
+        {
+            "question_number": 6,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "DE",
+            "content_preview": "What are two characteristics of the public cloud? Each correct answer presents a complete solution.\nNOTE: Each correct selection is worth one point. \nA. dedicated hardware \nB. unsecured connections \nC. limited storage \nD. metered pricing \nE. self-service management \nCorrect Answer: DE\nSection: Desc",
+            "explanation": "With the public cloud, you get pay-as-you-go pricing \u2013 you pay only for what you use, no CapEx costs.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 8 ---\n20019535C3F31C49C9E768B2921390F7\nWith the public cloud, you have self-service managem ent.  You are resp"
+        },
+        {
+            "question_number": 7,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Cloud Concepts\nExplanation\nExplanation/Reference:\nExplanation:\nWhen planning to migrate a public website to Azure, you must plan to pay monthly usage costs. This is\nbecau",
+            "explanation": "When planning to migrate a public website to Azure, you must plan to pay monthly usage costs. This is\nbecause Azure uses the pay-as-you-go model."
+        },
+        {
+            "question_number": 8,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "Azure App Service and Azure SQL databases are examples of Azure PaaS solutions. Therefore, this\nsolution does meet the goal."
+        },
+        {
+            "question_number": 9,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "Azure App Service is a PaaS (Platform as a Service) service.  However, Azure virtual machines are an IaaS\n(Infrastructure as a Service) service.  Therefore, this solution does not meet the goal."
+        },
+        {
+            "question_number": 10,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "Azure App Service is a PaaS (Platform as a Service) service.  However, Azure Storage accounts are an\nIaaS (Infrastructure as a Service) service.  Therefore, this solution does not meet the goal."
+        },
+        {
+            "question_number": 11,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "C",
+            "content_preview": "Your company hosts an accounting application named App1 that is used by all the customers of the\ncompany. \nApp1 has low usage during the first three weeks of each month and very high usage during the last week of\neach month. \nWhich benefit of Azure Cloud Services supports cost management for this t",
+            "explanation": "Elasticity in this case is the ability to provide additional compute resource when needed and reduce the\ncompute resource when not needed to reduce costs.  Autoscaling is an example of elasticity.\nElastic computing is the ability to quickly expand or decrease computer processing, memory and storage"
+        },
+        {
+            "question_number": 12,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "B",
+            "content_preview": "You plan to migrate a web application to Azure. The web application is accessed by external users. \nYou need to recommend a cloud deployment solution to minimize the amount of administrative effort used\nto manage the web application. \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/s",
+            "explanation": "Azure App Service is a platform-as-a-service (PaaS) offering that lets you create web and mobile apps for\nany platform or device and connect to data anywhere, in the cloud or on-premises. App Service includes the\nweb and mobile capabilities that were previously delivered separately as Azure Websites"
+        },
+        {
+            "question_number": 13,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nWhich cloud deployment solution is used for Azure virtual machines and Azure SQL databases? To\nanswer, select the appropriate options in the answer area. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/cours",
+            "explanation": "Box 1:\nAzure virtual machines are Infrastructure as a Service (IaaS).\nInfrastructure as a Service is the most flexible category of cloud services. It aims to give you complete\ncontrol over the hardware that runs your application (IT infrastructure servers and virtual machines (VMs),\nstorage, network"
+        },
+        {
+            "question_number": 14,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "D",
+            "content_preview": "You have an on-premises network that contains 100 servers. \nYou need to recommend a solution that provides additional resources to your users. The solution must\nminimize capital and operational expenditure costs. \nWhat should you include in the recommendation?\nA. a complete migration to the public",
+            "explanation": "A hybrid cloud is a combination of a private cloud and a public cloud.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 13 ---\n20019535C3F31C49C9E768B2921390F7\nCapital expenditure is the spending of money up-fron t for infrastructure such as new servers.\nWith a"
+        },
+        {
+            "question_number": 15,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nSection: Describe Cloud Concepts\nExplanation\nExplanation/Reference:\nExplanation:\nBox 1: No\nIt is not true that a com",
+            "explanation": "Box 1: No\nIt is not true that a company must always migrate from a private cloud model to implement a hybrid cloud. \nYou could start with a public cloud and then combine that with an on-premise infrastructure to implement a\nhybrid cloud.\nBox 2: Yes\nA company can extend the capacity of its internal n"
+        },
+        {
+            "question_number": 16,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "D",
+            "content_preview": "You plan to migrate several servers from an on-premises network to Azure. \nWhat is an advantage of using a public cloud service for the servers over an on-premises network?\nA. The public cloud is owned by the public, NOT a private corporation \nB. The public cloud is a crowd-sourcing solution that p",
+            "explanation": "The public cloud is a shared entity whereby multiple corporations each use a portion of the resources in the\ncloud.  The hardware resources (servers, infrastructure etc.) are managed by the cloud provider. Multiple\ncompanies create resources such as virtual machines and virtual networks on the hardw"
+        },
+        {
+            "question_number": 17,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 15 ---\n20019535C3F31C49C9E768B2921390F7\nSection: Describe Cloud Concepts\nExplanation\nExplanation/Ref",
+            "explanation": "Azure Site Recovery helps ensure business continuity by keeping business apps and workloads running\nduring outages. Site Recovery replicates workloads running on physical and virtual machines (VMs) from a\nprimary site to a secondary location.\nReference:\nhttps://docs.microsoft.com/en-us/azure/site-re"
+        },
+        {
+            "question_number": 18,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "C",
+            "content_preview": "In which type of cloud model are all the hardware resources owned by a third-party and shared between\nmultiple tenants? \nA. private \nB. hybrid \nC. public\nCorrect Answer: C\nSection: Describe Cloud Concepts\nExplanation\nExplanation/Reference:\nExplanation:\nMicrosoft Azure, Amazon Web Services and Googl",
+            "explanation": "Microsoft Azure, Amazon Web Services and Google Cloud are three examples of public cloud services.\nMicrosoft, Amazon and Google own the hardware.  The tenants are the customers who use the public cloud\nservices."
+        },
+        {
+            "question_number": 19,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 16 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe Cloud Concepts\nExplanation\nExplanation/Re",
+            "explanation": ""
+        },
+        {
+            "question_number": 20,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "A",
+            "content_preview": "You have 1,000 virtual machines hosted on the Hyper-V hosts in a data center.\nYou plan to migrate all the virtual machines to an Azure pay-as-you-go subscription.\nYou need to identify which expenditure model to use for the planned Azure solution.\nWhich expenditure model should you identify?\nA. oper",
+            "explanation": "O\nne of the major changes that you will face when you move from on-premises cloud to the public cloud is\nthe switch from capital expenditure (buying hardware) to operating expenditure (paying for service as you\nuse it). This switch also requires more careful management of your costs. The benefit of"
+        },
+        {
+            "question_number": 21,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "DRAG DROP\nMatch the Azure Cloud Services benefit to the correct description.\nInstructions: To answer, drag the appropriate benefit from the column on the left to its description on the\nright. Each benefit may be used once, more than once, or not at all.\nNOTE: Each correct match is worth one point.",
+            "explanation": "Box 1:\nFault tolerance is the ability of a service to remain available after a failure of one of the components of the\nservice.  For example, a service running on multiple servers can withstand the failure of one of the servers.\nBox 2:\nDisaster recovery is the recovery of a service after a failure."
+        },
+        {
+            "question_number": 22,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT \nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 19 ---\n20019535C3F31C49C9E768",
+            "explanation": "Box 1: No\nIt is not true that a company must always migrate from a private cloud model or must first have a private\ncloud to implement a hybrid cloud.  You could start with a public cloud and then combine that with an on-\npremise infrastructure to implement a hybrid cloud.\nBox 2: Yes\nA company can e"
+        },
+        {
+            "question_number": 23,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 20 ---\n20019535C3F31C49C9E768B2921390F7\nCorre",
+            "explanation": ""
+        },
+        {
+            "question_number": 24,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "AC",
+            "content_preview": "Your company has an on-premises network that contains multiple servers.\nThe company plans to reduce the following administrative responsibilities of network administrators:\nBacking up application data\nReplacing failed server hardware\nManaging physical server security\nUpdating server operating syste",
+            "explanation": "Azure virtual machines run on Hyper-V physical servers.  The physical servers are owned and managed by\nMicrosoft.  As an Azure customer, you have no access to the physical servers.  Microsoft manage the\nreplacement of failed server hardware and the security of the physical servers so you don\u2019t need"
+        },
+        {
+            "question_number": 25,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 22 ---\n20019535C3F31C49C9E768B",
+            "explanation": "One of the major changes that you will face when you move from on-premises cloud to the public cloud is\nthe switch from capital expenditure (buying hardware) to operating expenditure (paying for service as you\nuse it). \nBox 1: No\nWith the pay-as-go model, you pay for services as you use them.  This"
+        },
+        {
+            "question_number": 26,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "B",
+            "content_preview": "You plan to provision Infrastructure as a Service (IaaS) resources in Azure.\nWhich resource is an example of IaaS?\nA. an Azure web app\nB. an Azure virtual machine\nC. an Azure logic app\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 23 ---\n20019535C3F31C49C9E",
+            "explanation": "An Azure virtual machine is an example of Infrastructure as a Service (IaaS).\nAzure web app, Azure logic app and Azure SQL database are all examples of Platform as a Service (Paas).\nReferences:\nhttps://azure.microsoft.com/en-gb/overview/what-is-i\n aas/\nhttps://azure.microsoft.com/en-gb/overview/what"
+        },
+        {
+            "question_number": 27,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "A",
+            "content_preview": "To which cloud models can you deploy physical servers? \nA. private cloud and hybrid cloud only \nB. private cloud only \nC. private cloud, hybrid cloud and public cloud \nD. hybrid cloud only\nCorrect Answer: A\nSection: Describe Cloud Concepts\nExplanation\nExplanation/Reference:\nExplanation:\nA private c",
+            "explanation": "A private cloud is on-premises so you can deploy physical servers.\nA hybrid cloud is a mix of on-premise and public cloud resources. You can deploy physical servers on-\npremises.\nReference:\nhttps://azure.microsoft.com/en-gb/overview/what-is-h\n ybrid-cloud-computing/"
+        },
+        {
+            "question_number": 28,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "DRAG DROP\nMatch the cloud model to the correct advantage. \nInstructions: To answer, drag the appropriate cloud model from the column on the left to its advantage on\nthe right. Each cloud model may be used once, more than once, or not at all. \nNOTE: Each correct match is worth one point \nSelect and",
+            "explanation": "Box 1: Public Cloud\nWith a public cloud, there is no capital expenditure on server hardware etc.  You only pay for cloud\nresources that you use as you use them.\nBox 2: Private Cloud\nA private cloud exists on premises, so you have complete control over security.\nBox 3: Hybrid Cloud\nA hybrid cloud is"
+        },
+        {
+            "question_number": 29,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 25 ---\n20019535C3F31C49C9E768",
+            "explanation": "Box 1: No\nYou cannot add physical servers to the public cloud.  You can only deploy virtual servers in the public cloud.\n You can extend a private cloud by deploying virtual servers in a public cloud.  This would create a hybrid\ncloud.\nBox 2: Yes\nA hybrid cloud is a combination of a private cloud an"
+        },
+        {
+            "question_number": 30,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "A",
+            "content_preview": "You have 50 virtual machines hosted on-premises and 50 virtual machines hosted in Azure. The on-\npremises virtual machines and the Azure virtual machines connect to each other. \nWhich type of cloud model is this? \nA. hybrid \nB. private \nC. public\nCorrect Answer: A\nSection: Describe Cloud Concepts\nE",
+            "explanation": ""
+        },
+        {
+            "question_number": 31,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 26 ---\n20019535C3F31C49C9E768B2921390F7\nNOTE: Each correct selection is worth one point. \nHot Area:\nCorre",
+            "explanation": "Box 1: No\nA PaaS solution does not provide access to the operating system.  The Azure Web Apps service provides\nan environment for you to host your web applications.  Behind the scenes, the web apps are hosted on\nvirtual machines running IIS.  However, you have no direct access to the virtual machin"
+        },
+        {
+            "question_number": 32,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "Platform as a service (PaaS) is a complete development and deployment environment in the cloud. PaaS\nincludes infrastructure \u2014 servers, storage, and networking \u2014 but also middleware, development tools,\nbusiness intelligence (BI) services, database management systems, and more. PaaS is designed to\nsu"
+        },
+        {
+            "question_number": 33,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "C",
+            "content_preview": "Your company plans to deploy several custom applications to Azure. The applications will provide invoicing\nservices to the customers of the company. Each application will have several prerequisite applications and\nservices installed.\nYou need to recommend a cloud deployment solution for all the app",
+            "explanation": "Infrastructure as a service (IaaS) is an instant computing infrastructure, provisioned and managed over the\ninternet. The IaaS service provider manages the infrastructure, while you purchase, install, configure, and\nmanage your own software\nIncorrect Answers:\nA: Software as a service (SaaS) allows u"
+        },
+        {
+            "question_number": 34,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nSection: Describe Cloud Concepts\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n---",
+            "explanation": "Box 1: No\nBuilding a data center infrastructure is capital expenditure, not operation expenditure.\nBox 2: Yes\nOpEx is ongoing costs (costs of operations) such as staff salaries.\nBox 2: Yes\nOpEx is ongoing costs (costs of operations) such as leasing software.  If you purchased software as a one-\noff"
+        },
+        {
+            "question_number": 35,
+            "section": "Describe Cloud Concepts",
+            "correct_answer": "Section: Describe Cloud Concepts",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Cloud Concepts\nExplanation\nExplanation/Reference:\nExplanation:\nAzure Cosmos DB is an example of a platform as a service (PaaS) cloud database provider.\nReference:\nhttps:/",
+            "explanation": "Azure Cosmos DB is an example of a platform as a service (PaaS) cloud database provider.\nReference:\nhttps://docs.microsoft.com/en-us/azure/cosmos-db/dat\n abase-security\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 31 ---\n20019535C3F31C49C9E768B2921390F7"
+        },
+        {
+            "question_number": 36,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "H\nOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nSection: Describe Core Azure Services\nExplanation\nExplanation/Reference:\nExplanation:\nBox 1: No\nNorth America has s",
+            "explanation": "Box 1: No\nNorth America has several Azure regions, including West US, Central US, South Central US, East Us, and\nCanada East.\nBox 2: Yes\nA region is a set of datacenters deployed within a latency-defined perimeter and connected through a\ndedicated regional low-latency network.\nBox 3: No\nOutbound dat"
+        },
+        {
+            "question_number": 37,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "B",
+            "content_preview": "https://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 32 ---\n20019535C3F31C49C9E768B2921390F7\nNote: This question is part of a series of questions  that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goa",
+            "explanation": "This answer does not specify that the scale set will be configured across multiple data centers so this\nsolution does not meet the goal.\nAzure virtual machine scale sets let you create and manage a group of load balanced VMs. The number of\nVM instances can automatically increase or decrease in respo"
+        },
+        {
+            "question_number": 38,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 33 ---\n20019535C3F31C49C9E768B2921390F7\nCorre",
+            "explanation": "Availability zones expand the level of control you have to maintain the availability of the applications and\ndata on your VMs. Availability Zones are unique physical locations within an Azure region. Each zone is\nmade up of one or more datacenters equipped with independent power, cooling, and networ"
+        },
+        {
+            "question_number": 39,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nSection: Describe Core Azure Services\nExplanation\nExplanation/Reference:",
+            "explanation": ""
+        },
+        {
+            "question_number": 40,
+            "section": "",
+            "correct_answer": "A",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nAn Azure region contains one or more data centers that are connected by using a low-latency network. \nInstructions: Review the underlined text. If it makes the statement correct, select \u201cNo change is needed",
+            "explanation": "A region is a set of data centres deployed within a latency-defined perimeter and connected through a\ndedicated regional low-latency network.\nMicrosoft Azure currently has 55 regions worldwide.\nRegions are divided into Availability Zones. Availability Zones are physically separate locations within a"
+        },
+        {
+            "question_number": 41,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Core Azure Services\nExplanation\nExplanation/Reference:\nExplanation:\nAzure automatically routes traffic between subnets in a virtual network.  Therefore, all virtual machi",
+            "explanation": "Azure automatically routes traffic between subnets in a virtual network.  Therefore, all virtual machines in a\nvirtual network can connect to the other virtual machines in the same virtual network.  Even if the virtual\nmachines are on separate subnets within the virtual network, they can still commu"
+        },
+        {
+            "question_number": 42,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "H\nOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Core Azure Services\nExplanation\nExplanation/Reference:\nExplanation:\nA resource group is a logical container for Azure resources.  Resource groups make the management of",
+            "explanation": "A resource group is a logical container for Azure resources.  Resource groups make the management of\nAzure resources easier.\nWith a resource group, you can allow a user to manage all resources in the resource group, such as virtual\nmachines, websites, and subnets.  The permissions you apply to the r"
+        },
+        {
+            "question_number": 43,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": "Availability zones expand the level of control you have to maintain the availability of the applications and\ndata on your VMs. An Availability Zone is a physically separate zone, within an Azure region. There are\nthree Availability Zones per supported Azure region.\nEach Availability Zone has a disti"
+        },
+        {
+            "question_number": 44,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "A",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nOne of the benefits of Azure SQL Data Warehouse is that high availability is built into the platform. \nInstructions: Review the underlined text. If it makes the statement correct, select \u201cNo change is neede",
+            "explanation": "Azure Data Warehouse (now known as Azure Synapse Analytics) is a PaaS offering from Microsoft.  As\nwith all PaaS services from Microsoft, SQL Data Warehouse offers an availability SLA of 99.9%.  Microsoft\ncan offer 99.9% availability because it has high availability features built into the platform."
+        },
+        {
+            "question_number": 45,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": "By deploying the virtual machines to two or more regions, you are deploying the virtual machines to multiple\ndatacenters.  This will ensure that the services running on the virtual machines are available if a single data\ncenter fails.\nAzure operates in multiple datacenters around the world. These da"
+        },
+        {
+            "question_number": 46,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nSection: Describe Core Azure Services\nExplanation\nExplanation/Reference:\nhttps://www.mycleverly.com\nhttps://www.myclev",
+            "explanation": "B\nox 1: No\nA resource can interact with resources in other resource groups.\nBox 2: Yes\nDeleting the resource group will remove the resource group as well as all the resources in that resource\ngroup.  This can be useful for the management of resources.  For example, a virtual machine has several\ncomp"
+        },
+        {
+            "question_number": 47,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "AC",
+            "content_preview": "You plan to store 20 TB of data in Azure. The data will be accessed infrequently and visualized by using\nMicrosoft Power BI. \nYou need to recommend a storage solution for the data. \nWhich two solutions should you recommend? Each correct answer presents a complete solution. \nNOTE: Each correct selec",
+            "explanation": "You can use Power BI to analyze and visualize data stored in Azure Data Lake and Azure SQL Data\nWarehouse.\nAzure Data Lake includes all of the capabilities required to make it easy for developers, data scientists and\nanalysts to store data of any size and shape and at any speed, and do all types of"
+        },
+        {
+            "question_number": 48,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 40 ---\n20019535C3F31C49C9E768B2921390F7\nYou have an Azure environment that contains 10 web a pps. To which URL should you connect to manage\nall the Azure resources? To answer, select the appropriate opti",
+            "explanation": "The Azure portal is a web-based management interface where you can view and manage all your Azure\nresources in one unified hub, including web apps, databases, virtual machines, virtual networks, storage\nand Visual Studio team projects.\nThe URL of the Azure portal is https://portal.azure.com.\nReferen"
+        },
+        {
+            "question_number": 49,
+            "section": "",
+            "correct_answer": "D",
+            "content_preview": "You need to identify the type of failure for which an Azure Availability Zone can be used to protect access to\nAzure services. \nWhat should you identify?\nA. a physical server failure \nB. an Azure region failure \nC. a storage failure \nD. an Azure data center failure \nhttps://www.mycleverly.com\nhttps",
+            "explanation": "Availability zones expand the level of control you have to maintain the availability of the applications and\ndata on your VMs. An Availability Zone is a physically separate zone, within an Azure region. There are\nthree Availability Zones per supported Azure region.\nEach Availability Zone has a disti"
+        },
+        {
+            "question_number": 50,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nYou plan to extend your company\u2019s network to Azure. The network contains a VPN appliance that uses an\nIP address of 131.107.200.1. \nYou need to create an Azure resource that defines the VPN appliance in Azure. \nWhich Azure resource should you create? To answer, select the appropriate resour",
+            "explanation": "A Local Network Gateway is an object in Azure that represents your on-premise VPN device. A Virtual\nNetwork Gateway is the VPN object at the Azure end of the VPN.  A \u2018connection\u2019 is what connects the Local\nNetwork Gateway an the Virtual Network Gateway to bring up the VPN.\nThe local network gateway"
+        },
+        {
+            "question_number": 51,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": ""
+        },
+        {
+            "question_number": 52,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": "This answer does not specify that the scale set will be configured across multiple data centers so this\nsolution does not meet the goal.\nAzure virtual machine scale sets let you create and manage a group of load balanced VMs. The number of\nVM instances can automatically increase or decrease in respo"
+        },
+        {
+            "question_number": 53,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 44 ---\n20019535C3F31C49C9E768B2921390F7\nCorrec",
+            "explanation": "Box 1: No\nAn Azure AD tenant can have multiple subscriptions but an Azure subscription can only be associated with\none Azure AD tenant.\nBox 2: Yes\nBox 3: No\nIf your subscription expires, you lose access to all the other resources associated with the subscription.\nHowever, the Azure AD directory rema"
+        },
+        {
+            "question_number": 54,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "C",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nResource groups provide organizations with the ability to manage the compliance of Azure resources\nacross multiple subscriptions. \nInstructions: Review the underlined text. If it makes the statement correct",
+            "explanation": "Azure policies can be used to define requirements for resource properties during deployment and for\nalready existing resources. Azure Policy controls properties such as the types or locations of resources.\nAzure Policy is a service in Azure that you use to create, assign, and manage policies. These"
+        },
+        {
+            "question_number": 55,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "AD",
+            "content_preview": "Your company plans to migrate to Azure. The company has several departments. All the Azure resources\nused by each department will be managed by a department administrator. \nWhat are two possible techniques to segment Azure for the departments? Each correct answer presents a\ncomplete solution.\nNOTE:",
+            "explanation": "An Azure subscription is a container for Azure resources.  It is also a boundary for permissions to resources\nand for billing.  You are charged monthly for all resources in a subscription.  A single Azure tenant (Azure\nActive Directory) can contain multiple Azure subscriptions.  \nA resource group is"
+        },
+        {
+            "question_number": 56,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 47 ---\n20019535C3F31C49C9E76",
+            "explanation": "Box 1: Yes\nYou can use the same account to manage multiple subscriptions.  You can create an additional\nsubscription for your account in the Azure portal. You may want an additional subscription to avoid hitting\nsubscription limits, to create separate environments for security, or to isolate data fo"
+        },
+        {
+            "question_number": 57,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 48 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe Core Azure Services\nExplanation\nExplanatio",
+            "explanation": "You can move a VM and its associated resources to a different subscription by using the Azure portal.\nMoving between subscriptions can be handy if you originally created a VM in a personal subscription and\nnow want to move it to your company's subscription to continue your work. You do not need to s"
+        },
+        {
+            "question_number": 58,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "AE",
+            "content_preview": "You have an Azure environment that contains multiple Azure virtual machines.\nYou plan to implement a solution that enables the client computers on your on-premises network to\ncommunicate to the Azure virtual machines.\nYou need to recommend which Azure resources must be created for the planned solut",
+            "explanation": "To implement a solution that enables the client computers on your on-premises network to communicate to\nthe Azure virtual machines, you need to configure a VPN (Virtual Private Network) to connect the on-\npremises network to the Azure virtual network.\nThe Azure VPN device is known as a Virtual Netwo"
+        },
+        {
+            "question_number": 59,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "D",
+            "content_preview": "You attempt to create several managed Microsoft SQL Server instances in an Azure environment and\nreceive a message that you must increase your Azure subscription limits. \nWhat should you do to increase the limits?\nA. Create a service health alert \nB. Upgrade your support plan \nC. Modify an Azure po",
+            "explanation": "Many Azure resource have quote limits.  The purpose of the quota limits is to help you control your Azure\ncosts.  However, it is common to require an increase to the default quota.\nYou can request a quota limit increase by opening a support request.  In the support request, select\n\u2018Service and subsc"
+        },
+        {
+            "question_number": 60,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 50 ---\n20019535C3F31C49C9E768B2921390F7\nCorre",
+            "explanation": "Box 1: Yes\nYou can assign additional account administrators in the Azure Portal.\nBox 2: No\nYou need an Azure Active Directory account to manage a subscription, not a Microsoft account.\nAn account is created in the Azure Active Directory when you create the subscription.  Further accounts can\nbe crea"
+        },
+        {
+            "question_number": 61,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 51 ---\n20019535C3F31C49C9E768B2921390F7\nCorre",
+            "explanation": "Box 1: No\nNot all Azure regions support availability zones.\nBox 2: No\nAvailability zones can be used with many Azure services, not just VMs.\nBox 3: No\nAvailability Zones are unique physical locations within a single Azure region.\nReference:\nhttps://docs.microsoft.com/en-us/azure/availability- zones/"
+        },
+        {
+            "question_number": 62,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nYou plan to create an Azure virtual machine.\nYou need to identify which storage service must be used to store the unmanaged data disks of the virtual\nmachine.\nWhat should you identify? To answer, select the appropriate service in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps:/",
+            "explanation": "Azure containers are the backbone of the virtual disks platform for Azure IaaS. Both Azure OS and data\ndisks are implemented as virtual disks where data is durably persisted in the Azure Storage platform and\nthen delivered to the virtual machines for maximum performance. Azure Disks are persisted in"
+        },
+        {
+            "question_number": 63,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "B",
+            "content_preview": "Your company plans to move several servers to Azure.\nThe company\u2019s compliance policy states that a server named FinServer must be on a separate network\nsegment.\nYou are evaluating which Azure services can be used to meet the compliance policy requirements.\nWhich Azure solution should you recommend?",
+            "explanation": "Networks in Azure are known as virtual networks.  A virtual network can have multiple IP address spaces\nand multiple subnets.  Azure automatically routes traffic between different subnets within a virtual network.\nThe question states that FinServer must be on a separate network segment.  The only wa"
+        },
+        {
+            "question_number": 64,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "C",
+            "content_preview": "You plan to map a network drive from several computers that run Windows 10 to Azure Storage. \nYou need to create a storage solution in Azure for the planned mapped drive. \nWhat should you create?\nA. an Azure SQL database \nB. a virtual machine data disk \nC. a Files service in a storage account \nD. a",
+            "explanation": "Azure Files is Microsoft's easy-to-use cloud file system. Azure file shares can be seamlessly used in\nWindows and Windows Server.\nTo use an Azure file share with Windows, you must either mount it, which means assigning it a drive letter\nor mount point path, or access it via its UNC path.\nUnlike othe"
+        },
+        {
+            "question_number": 65,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nYou plan to implement an Azure database solution. \nYou need to implement a database solution that meets the following requirements: \nCan add data concurrently from multiple regions\nCan store JSON documents\nWhich database service should you deploy? To answer, select the appropriate service i",
+            "explanation": "Azure Cosmos DB is Microsoft's globally distributed, multi-model database service. With a click of a button,\nCosmos DB enables you to elastically and independently scale throughput and storage across any number\nof Azure regions worldwide.\nAzure Cosmos DB is a great way to store unstructured and JSON"
+        },
+        {
+            "question_number": 66,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "A",
+            "content_preview": "Your company plans to migrate all its network resources to Azure.\nYou need to start the planning process by exploring Azure.\nWhat should you create first?\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 55 ---\n20019535C3F31C49C9E768B2921390F7\nA. a subscriptio",
+            "explanation": "The first thing you create in Azure is a subscription.  You can think of an Azure subscription as an \u2018Azure\naccount\u2019.  You get billed per subscription.  \nA subscription is an agreement with Microsoft to use one or more Microsoft cloud platforms or services, for\nwhich charges accrue based on either a"
+        },
+        {
+            "question_number": 67,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT \nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 56 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": "https://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 57 ---\n20019535C3F31C49C9E768B2921390F7\nBox 1: No\nA\nzure resources deployed to a single resource group can be located in different regions. The resource\ngroup only contains metadata about the resources it contain"
+        },
+        {
+            "question_number": 68,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "Section: Describe Core Azure Services",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Core Azure Services\nExplanation\nExplanation/Reference:\nExplanation:\nAzure storage offers different access tiers: hot, cool and archive.\nhttps://www.mycleverly.com\nhttps:/",
+            "explanation": "Azure storage offers different access tiers: hot, cool and archive.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 58 ---\n20019535C3F31C49C9E768B2921390F7\nThe archive access tier has the lowest storage cost.  But it has higher data retrieval costs compared to"
+        },
+        {
+            "question_number": 69,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nYou plan to deploy a critical line-of-business application to Azure. \nThe application will run on an Azure virtual machine. \nYou need to recommend a deployment solution for the application. The solution must provide a guaranteed\navailability of 99.99 percent. \nWhat is the minimum number of",
+            "explanation": "You need a minimum of two virtual machines with each one located in a different availability zone.\nAvailability Zones is a high-availability offering that protects your applications and data from datacenter\nfailures. Availability Zones are unique physical locations within an Azure region. Each zone"
+        },
+        {
+            "question_number": 70,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "A",
+            "content_preview": "Which Azure service should you use to collect events from multiple resources into a centralized repository?\nA. Azure Event Hubs \nB. Azure Analysis Services \nC. Azure Monitor \nD. Azure Stream Analytics\nCorrect Answer: A\nSection: Describe Core Azure Services\nExplanation\nhttps://www.mycleverly.com\nhtt",
+            "explanation": ""
+        },
+        {
+            "question_number": 71,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "B",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct.\nAn Availability Zone in Azure has physically separate locations across two continents.\nInstructions: Review the underlined text. If it makes the statement correct, select \u201cNo change is needed.\u201d If\nthe statem",
+            "explanation": "Availability Zones is a high-availability offering that protects your applications and data from datacenter\nfailures. Availability Zones are unique physical locations within an Azure region.\nReferences:\nhttps://docs.microsoft.com/en-us/azure/availability- zones/az-overview"
+        },
+        {
+            "question_number": 72,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 61 ---\n20019535C3F31C49C9E76",
+            "explanation": "Box 1: Yes\nThere are different replication options available with a storage account.  The \u2018minimum\u2019 replication option is\nLocally Redundant Storage (LRS).  With LRS, data is replicated synchronously three times within the\nprimary region.\nBox 2: No\nData is not backed up automatically to another Azure"
+        },
+        {
+            "question_number": 73,
+            "section": "Describe Core Azure Services",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 62 ---\n20019535C3F31C49C9E768",
+            "explanation": "Box 1: No\nNot all Azure regions support availability zones.\nBox 2: No\nRegions that support availability zones support Linux virtual machines.\nBox 3: Yes\nAvailability Zones is a high-availability offering that protects your applications and data from datacenter\nfailures. Availability Zones are unique"
+        },
+        {
+            "question_number": 74,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "B",
+            "content_preview": "A team of developers at your company plans to deploy, and then remove, 50 virtual machines each week.\nAll the virtual machines are configured by using Azure Resource Manager templates.\nYou need to recommend which Azure service will minimize the administrative effort required to deploy and\nremove th",
+            "explanation": "DevTest Labs creates labs consisting of pre-configured bases or Azure Resource Manager templates.\nBy using DevTest Labs, you can test the latest versions of your applications by doing the following tasks:\nQuickly provision Windows and Linux environments by using reusable templates and artifacts.\nEas"
+        },
+        {
+            "question_number": 75,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT \nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 64 ---\n20019535C3F31C49C9E76",
+            "explanation": "Box 1: No\nAzure Advisor provides you with a consistent, consolidated view of recommendations for all your Azure\nresources. It integrates with Azure Security Center to bring you security recommendations. You can get\nsecurity recommendations from the Security tab on the Advisor dashboard.  Examples of"
+        },
+        {
+            "question_number": 76,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The command can be run in the Azure Cloud Shell. Although this question says you select PowerShell\nrather than Bash, the Az commands will work in PowerShell.  \nThe Azure Cloud Shell is a free interactive shell. It has common Azure tools preinstalled and configured to\nuse with your account.\nTo open t"
+        },
+        {
+            "question_number": 77,
+            "section": "",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The command can be run from PowerShell or the command prompt if you have the Azure CLI installed.\nHowever, it must be run on the Windows 10 computer, not in Azure.\nReferences:\nhttps://docs.microsoft.com/en-us/cli/azure/install-a\n zure-cli-windows?view=azure-cli-latest"
+        },
+        {
+            "question_number": 78,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The command can be run from PowerShell or the command prompt if you have the Azure CLI installed.\nHowever, it must be run on the Windows 10 computer, not in Azure.\nReferences:\nhttps://docs.microsoft.com/en-us/cli/azure/install-a\n zure-cli-windows?view=azure-cli-latest"
+        },
+        {
+            "question_number": 79,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nSeveral support engineers plan to manage Azure by using the computers shown in the following table:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 67 ---\n20019535C3F31C49C9E768B2921390F7\nYou need to identify which Azure management tools can be used f",
+            "explanation": "Previously, the Azure CLI (or x-plat CLI) was the only option for managing Azure subscriptions and\nresources from the command-line on Linux and macOS. Now with the open source and cross-platform\nrelease of PowerShell, you\u2019ll be able to manage all your Azure resources from Windows, Linux and macOS\nus"
+        },
+        {
+            "question_number": 80,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 69 ---\n20019535C3F31C49C9E768B2921390F7\nSection: Describe core solutions and management tools on Azu",
+            "explanation": "Azure Resource Manager templates provides a common platform for deploying objects to a cloud\ninfrastructure and for implementing consistency across the Azure environment.\nAzure policies are used to define rules for what can be deployed and how it should be deployed. Whilst this\ncan help in ensuring"
+        },
+        {
+            "question_number": 81,
+            "section": "Describe core solutions and management tool s on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "DRAG DROP\nMatch the Azure service to the correct description. \nInstructions: To answer, drag the appropriate Azure service from the column on the left to its description on\nthe right. Each service may be used once, more than once, or not at all.\nNOTE: Each correct selection is worth one point. \nSel",
+            "explanation": "Box 1:\nAzure Bot Services provides a digital online assistant that provides speech support.\nBots provide an experience that feels less like using a computer and more like dealing with a person - or at\nleast an intelligent robot. They can be used to shift simple, repetitive tasks, such as taking a di"
+        },
+        {
+            "question_number": 82,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "A PowerShell script is a file that contains PowerShell cmdlets and code. A PowerShell script needs to be\nrun in PowerShell.\nIn this question, the computer has the Azure PowerShell module installed. Therefore, this solution does\nmeet the goal.\nReferences:\nhttps://docs.microsoft.com/en-us/powershell/s"
+        },
+        {
+            "question_number": 83,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "Section: Describe core solutions and management tools on Azure",
+            "content_preview": "DRAG DROP\nMatch the Azure service to the correct description. \nInstructions: To answer, drag the appropriate Azure service from the column on the left to its description on\nthe right. Each service may be used once, more than once, or not at all. \nNOTE: Each correct selection is worth one point.\nSel",
+            "explanation": "Box 1:\nAzure virtual machines provide operation system virtualization.\nAzure Virtual Machines (VM) is one of several types of on-demand, scalable computing resources that\nAzure offers. Typically, you choose a VM when you need more control over the computing environment\nthan the other choices offer."
+        },
+        {
+            "question_number": 84,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "B",
+            "content_preview": "Which service provides serverless computing in Azure?\nA. Azure Virtual Machines\nB. Azure Functions\nC. Azure storage account\nD. Azure Container Instances\nCorrect Answer: B\nSection: Describe core solutions and management tools on Azure\nExplanation\nExplanation/Reference:\nExplanation:\nAzure Functions p",
+            "explanation": "Azure Functions provide a platform for serverless code.\nAzure Functions is a serverless compute service that lets you run event-triggered code without having to\nexplicitly provision or manage infrastructure.\nReferences:\nhttps://docs.microsoft.com/en-us/azure/azure-functio\n ns/"
+        },
+        {
+            "question_number": 85,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The command can be run in the Azure Cloud Shell.  \nThe Azure Cloud Shell is a free interactive shell. It has common Azure tools preinstalled and configured to\nuse with your account.\nTo open the Cloud Shell, just select Try it from the upper right corner of a code block. You can also launch\nCloud She"
+        },
+        {
+            "question_number": 86,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Your company has several business units. \nEach business unit requires 20 different Azure resources for daily operation. All the business units require\nthe same type of Azure resources. \nYou need to recommend a solution to automate the creation of the Azure resources. \nWhat should you include in the",
+            "explanation": "You can use Azure Resource Manager templates to automate the creation of the Azure resources. \nDeploying resource through templates is known as \u2018Infrastructure as code\u2019.\nTo implement infrastructure as code for your Azure solutions, use Azure Resource Manager templates. The\ntemplate is a JavaScript O"
+        },
+        {
+            "question_number": 87,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "Section: Describe core solutions and management tools on Azure",
+            "content_preview": "D\nRAG DROP\nMatch the Azure service to the correct definition. \nInstructions: To answer, drag the appropriate Azure service from the column on the left to its description on\nthe right. Each service may be used once, more than once, or not at all. \nNOTE: Each correct selection is worth one point. \nSe",
+            "explanation": "Box 1:\nAzure Functions provides the platform for serverless code.\nAzure Functions is a serverless compute service that lets you run event-triggered code without having to\nexplicitly provision or manage infrastructure.\nBox 2:\nAzure Databricks is a big analysis service for machine learning.\nAzure Data"
+        },
+        {
+            "question_number": 88,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "C",
+            "content_preview": "A team of developers at your company plans to deploy, and then remove, 50 customized virtual machines\neach week. Thirty of the virtual machines run Windows Server 2016 and 20 of the virtual machines run\nUbuntu Linux. \nYou need to recommend which Azure service will minimize the administrative effort",
+            "explanation": "DevTest Labs creates labs consisting of pre-configured bases or Azure Resource Manager templates.\nBy using DevTest Labs, you can test the latest versions of your applications by doing the following tasks:\nQuickly provision Windows and Linux environments by using reusable templates and artifacts.\nEas"
+        },
+        {
+            "question_number": 89,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "AC",
+            "content_preview": "A support engineer plans to perform several Azure management tasks by using the Azure CLI. \nYou install the CLI on a computer. \nYou need to tell the support engineer which tools to use to run the CLI. \nWhich two tools should you instruct the support engineer to use? Each correct answer presents a c",
+            "explanation": "For Windows the Azure CLI is installed via an MSI, which gives you access to the CLI through the Windows\nCommand Prompt (CMD) or PowerShell.\nReferences:\nhttps://docs.microsoft.com/en-us/cli/azure/install-a\n zure-cli-windows?view=azure-cli-latest"
+        },
+        {
+            "question_number": 90,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "Azure Cloud Shell is a browser-based shell experience to manage and develop Azure resources.\nCloud Shell offers a browser-accessible, pre-configured shell experience for managing Azure resources\nwithout the overhead of installing, versioning, and maintaining a machine yourself.\nBeing browser-based,"
+        },
+        {
+            "question_number": 91,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "PowerApps lets you quickly build business applications with little or no code.  It is not used to create Azure\nvirtual machines. Therefore, this solution does not meet the goal.\nPowerApps Portals allow organizations to create websites which can be shared with users external to their\norganization eit"
+        },
+        {
+            "question_number": 92,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The Azure portal is a web-based, unified console that provides an alternative to command-line tools. With\nthe Azure portal, you can manage your Azure subscription using a graphical user interface. You can build,\nmanage, and monitor everything from simple web apps to complex cloud deployments. Create"
+        },
+        {
+            "question_number": 93,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 78 ---\n20019535C3F31C49C9E768B2921390F7\nAzure Databricks is an Apache Spark-based analytics service.\nInstructions: Revi",
+            "explanation": "Azure Databricks is an Apache Spark-based analytics platform.  The platform consists of several\ncomponents including \u2018MLib\u2019.  Mlib is a Machine Learning library consisting of common learning algorithms\nand utilities, including classification, regression, clustering, collaborative filtering, dimensio"
+        },
+        {
+            "question_number": 94,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 79 ---\n20019535C3F31C49C9E76",
+            "explanation": "Box 1: Yes\nAzure Monitor maximizes the availability and performance of your applications and services by delivering a\ncomprehensive solution for collecting, analyzing, and acting on telemetry from your cloud and on-premises\nenvironments.\nBox 2: Yes\nAlerts in Azure Monitor proactively notify you of c"
+        },
+        {
+            "question_number": 95,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Which Azure service provides a set of version control tools to manage code?\nA. Azure Repos\nB. Azure DevTest Labs\nC. Azure Storage\nD. Azure Cosmos DB\nCorrect Answer: A\nSection: Describe core solutions and management tools on Azure\nExplanation\nExplanation/Reference:\nExplanation:\nAzure Repos is a set",
+            "explanation": "Azure Repos is a set of version control tools that you can use to manage your code.\nIncorrect Answers:\nB: Azure DevTest Labs creates labs consisting of pre-configured bases or Azure Resource Manager\ntemplates. These have all the necessary tools and software that you can use to create environments.\nh"
+        },
+        {
+            "question_number": 96,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "Section: Describe core solutions and management tools on Azure",
+            "content_preview": "HOTSPOT\nYou need to manage Azure by using Azure Cloud Shell. \nWhich Azure portal icon should you select? To answer, select the appropriate icon in the answer area. \nHot Area:\nCorrect Answer: \nSection: Describe core solutions and management tools on Azure\nExplanation\nExplanation/Reference:\nExplanati",
+            "explanation": "You can access Azure Cloud Shell in the Azure portal by clicking the icon.\nAzure Cloud Shell is an interactive, authenticated, browser-accessible shell for managing Azure resources.\nIt provides the flexibility of choosing the shell experience that best suits the way you work, either Bash or\nPowerShe"
+        },
+        {
+            "question_number": 97,
+            "section": "",
+            "correct_answer": "C",
+            "content_preview": "You have a virtual machine named VM1 that runs Windows Server 2016. VM1 is in the East US Azure\nregion. \nWhich Azure service should you use from the Azure portal to view service failure notifications that can\naffect the availability of VM1?\nA. Azure Service Fabric \nB. Azure Monitor \nC. Azure virtua",
+            "explanation": "In the Azure virtual machines page in the Azure portal, there is a named Maintenance Status.  This column\nwill display service issues that could affect your virtual machine.  A service failure is rare but host server\nmaintenance that could affect your virtual machines is more common.\nAzure periodica"
+        },
+        {
+            "question_number": 98,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "A PowerShell script is a file that contains PowerShell cmdlets and code. A PowerShell script needs to be\nrun in PowerShell.\nPowerShell can now be installed on Linux. However, the question states that the computer has Azure CLI\ntools, not PowerShell installed.  Therefore, this solution does not meet"
+        },
+        {
+            "question_number": 99,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "A PowerShell script is a file that contains PowerShell cmdlets and code. A PowerShell script needs to be\nrun in PowerShell.\nWith the Azure Cloud Shell, you can run PowerShell cmdlets and scripts in a Web browser. You log in to\nthe Azure Portal and select the Azure Cloud Shell option.  This will open"
+        },
+        {
+            "question_number": 100,
+            "section": "Describe core solutions and management tool s on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 83 ---\n20019535C3F31C49C9E76",
+            "explanation": "Box 1: Yes\nAzure Service Health consists of three components: Azure Status, Azure Service Heath and Azure\nResource Health.\nAzure service health provides a personalized view of the health of the Azure services and regions you're\nusing. This is the best place to look for service impacting communicatio"
+        },
+        {
+            "question_number": 101,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "A PowerShell script is a file that contains PowerShell cmdlets and code. A PowerShell script needs to be\nrun in PowerShell.  \nIn this question, the computer has PowerShell Core 6.0 installed. Therefore, this solution does meet the\ngoal.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/"
+        },
+        {
+            "question_number": 102,
+            "section": "Describe core solutions and management tool s on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nYou need to view a list of planned maintenance events that can affect the availability of an Azure\nsubscription. \nWhich blade should you use from the Azure portal? To answer, select the appropriate blade in the answer\narea. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/co",
+            "explanation": "On the Help and Support blade, there is a Service Health option.  If you click Service Health, a new blade\nopens.  The Service Health blade contains the Planned Maintenance link which opens a blade where you\ncan view a list of planned maintenance events that can affect the availability of an Azure s"
+        },
+        {
+            "question_number": 103,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "Section: Describe core solutions and management tools on Azure",
+            "content_preview": "DRAG DROP\nMatch the Azure service to the correct definition. \nInstructions: To answer, drag the appropriate Azure service from the column on the left to its description on\nthe right. Each service may be used once, more than once, or not at all. \nNOTE: Each correct match is worth one point. \nSelect",
+            "explanation": "Box 1: Azure DevOps.\nAzure DevOps is Microsoft\u2019s primary software development and deployment platform.\nDevOps influences the application lifecycle throughout its plan, develop, deliver and operate phases.\nBox 2: Azure Advisor.\nAdvisor is a personalized cloud consultant that helps you follow best pra"
+        },
+        {
+            "question_number": 104,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "Section: Describe core solutions and management tools on Azure",
+            "content_preview": "DRAG DROP\nMatch the Azure service to the correct description.\nInstructions: To answer, drag the appropriate Azure service from the column on the left to its description on\nthe right. Each service may be used once, more than once, or not at all.\nNOTE: Each correct match is worth one point.\nSelect an",
+            "explanation": ""
+        },
+        {
+            "question_number": 105,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nYou need to identify which blades in the Azure portal must be used to perform the following tasks:\nView security recommendations.\nMonitor the health of Azure services.\nBrowse available virtual machine images.\nWhich blade should you identify for each task? To answer, select the appropriate o",
+            "explanation": "Box 1:\nAzure Monitor is used to monitor the health of Azure services.\nAzure Monitor maximizes the availability and performance of your applications and services by delivering a\ncomprehensive solution for collecting, analyzing, and acting on telemetry from your cloud and on-premises\nenvironments. It"
+        },
+        {
+            "question_number": 106,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "With Azure Cloud Shell, you can create virtual machines using Bash or PowerShell.\nAzure Cloud Shell is an interactive, authenticated, browser-accessible shell for managing Azure resources.\nIt provides the flexibility of choosing the shell experience that best suits the way you work, either Bash or\nP"
+        },
+        {
+            "question_number": 107,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "C",
+            "content_preview": "You have an on-premises application that sends email notifications automatically based on a rule.\nYou plan to migrate the application to Azure.\nYou need to recommend a serverless computing solution for the application.\nWhat should you include in the recommendation?\nA. a web app\nB. a server image in",
+            "explanation": "Azure Logic Apps is a cloud service that helps you schedule, automate, and orchestrate tasks, business\nprocesses, and workflows when you need to integrate apps, data, systems, and services across enterprises\nor organizations. Logic Apps simplifies how you design and build scalable solutions for app"
+        },
+        {
+            "question_number": 108,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "C",
+            "content_preview": "You plan to deploy a website to Azure. The website will be accessed by users worldwide and will host large\nvideo files.\nYou need to recommend which Azure feature must be used to provide the best video playback experience.\nWhat should you recommend?\nA. an application gateway\nB. an Azure ExpressRoute",
+            "explanation": "The question states that users are located worldwide and will be downloading large video files.  The video\nplayback experience would be improved if they can download the video from servers in the same region as\nthe users.  We can achieve this by using a content deliver network.\nA content delivery ne"
+        },
+        {
+            "question_number": 109,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "AD",
+            "content_preview": "Y\nour company plans to deploy several million sensors that will upload data to Azure.\nYou need to identify which Azure resources must be created to support the planned solution.\nWhich two Azure resources should you identify? Each correct answer presents part of the solution.\nNOTE: Each correct sele",
+            "explanation": "IoT Hub (Internet of things Hub) provides data from millions of sensors.\nIoT Hub is a managed service, hosted in the cloud, that acts as a central message hub for bi-directional\ncommunication between your IoT application and the devices it manages. You can use Azure IoT Hub to\nbuild IoT solutions wi"
+        },
+        {
+            "question_number": 110,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "BC",
+            "content_preview": "You have an Azure web app.\nYou need to manage the settings of the web app from an iPhone.\nWhat are two Azure management tools that you can use? Each correct answer presents a complete\nsolution.\nNOTE: Each correct selection is worth one point.\nA. Azure CLI\nB. the Azure portal\nC. Azure Cloud Shell\nD.",
+            "explanation": "The Azure portal is the web-based portal for managing Azure.  Being web-based, you can use the Azure\nportal on an iPhone.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 96 ---\n20019535C3F31C49C9E768B2921390F7\nAzure Cloud Shell is a web-based command line for"
+        },
+        {
+            "question_number": 111,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "B",
+            "content_preview": "Your company plans to deploy an Artificial Intelligence (AI) solution in Azure. \nWhat should the company use to build, test, and deploy predictive analytics solutions?\nA. Azure Logic Apps \nB. Azure Machine Learning Designer\nC. Azure Batch \nD. Azure Cosmos DB\nCorrect Answer: B\nSection: Describe core",
+            "explanation": "Azure Machine Learning designer lets you visually connect datasets and modules on an interactive canvas\nto create machine learning models.\nReference:\nhttps://docs.microsoft.com/en-us/azure/machine-learn\n ing/concept-designer"
+        },
+        {
+            "question_number": 112,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "Section: Describe core solutions and management tools on Azure",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 97 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect",
+            "explanation": "Box 1: No\nAzure Advisor does not generate a list of virtual machines that ARE protected by Azure Backup.  Azure\nAdvisor does however, generate a list of virtual that ARE NOT protected by Azure Backup. You can view a\nlist of virtual machines that are protected by Azure Backup by viewing the Protected"
+        },
+        {
+            "question_number": 113,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "C",
+            "content_preview": "What can you use to automatically send an alert if an administrator stops an Azure virtual machine? \nA. Azure Advisor\nB. Azure Service Health\nC. Azure Monitor\nD. Azure Network Watcher\nCorrect Answer: C\nSection: Describe core solutions and management tools on Azure\nExplanation\nExplanation/Reference:",
+            "explanation": ""
+        },
+        {
+            "question_number": 114,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "Section: Describe core solutions and management tools on Azure",
+            "content_preview": "DRAG DROP\nMatch the Azure services to the correct descriptions. \nInstructions: To answer, drag the appropriate Azure service from the column on the left to its description on\nthe right. Each service may be used once, more than once, or not at all. \nNOTE: Each correct match is worth one point \nSelec",
+            "explanation": ""
+        },
+        {
+            "question_number": 115,
+            "section": "Describe core solutions and management tools on Azure",
+            "correct_answer": "ABE",
+            "content_preview": "You have an Azure environment. \nYou need to create a new Azure virtual machine from a tablet that runs the Android operating system. \nWhat are three possible solutions? Each correct answer presents a complete solution. \nNOTE: Each correct selection is worth one point. \nA. Use Bash in Azure Cloud Sh",
+            "explanation": "The Android tablet device will have a web browser (Chrome).  That\u2019s enough to connect to the Azure portal.\nThe Azure portal offers three ways to create a VM:\nUsing the graphical portal.\nUsing the Azure Cloud Shell using Bash.\nUsing the Azure Cloud Shell using PowerShell."
+        },
+        {
+            "question_number": 116,
+            "section": "Describe general security and network security features",
+            "correct_answer": "D",
+            "content_preview": "You have an Azure environment that contains 10 virtual networks and 100 virtual machines. \nYou need to limit the amount of inbound traffic to all the Azure virtual networks. \nWhat should you create?\nA. one application security group (ASG) \nB. 10 virtual network gateways \nC. 10 Azure ExpressRoute ci",
+            "explanation": "You can restrict traffic to multiple virtual networks with a single Azure firewall.\nAzure Firewall is a managed, cloud-based network security service that protects your Azure Virtual Network\nresources. It's a fully stateful firewall as a service with built-in high availability and unrestricted cloud"
+        },
+        {
+            "question_number": 117,
+            "section": "Describe general security and network security features",
+            "correct_answer": "D",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nAzure Key Vault is used to store secrets for Azure Active Directory (Azure AD) user accounts.\nInstructions: Review the underlined text. If it makes the statement correct, select \u201cNo change is needed\u201d. If\nth",
+            "explanation": "Centralizing storage of application secrets in Azure Key Vault allows you to control their distribution. Key\nVault greatly reduces the chances that secrets may be accidentally leaked. When using Key Vault,\napplication developers no longer need to store security information in their application. Not"
+        },
+        {
+            "question_number": 118,
+            "section": "Describe general security and network security features",
+            "correct_answer": "A",
+            "content_preview": "Your company plans to automate the deployment of servers to Azure. \nYour manager is concerned that you may expose administrative credentials during the deployment. \nYou need to recommend an Azure solution that encrypts the administrative credentials during the\ndeployment. \nWhat should you include i",
+            "explanation": "Azure Key Vault is a secure store for storage various types of sensitive information. In this question, we\nwould store the administrative credentials in the Key Vault.  With this solution, there is no need to store the\nadministrative credentials as plain text in the deployment scripts.\nhttps://www.m"
+        },
+        {
+            "question_number": 119,
+            "section": "Describe general security and network security features",
+            "correct_answer": "A",
+            "content_preview": "You plan to deploy several Azure virtual machines.\nYou need to control the ports that devices on the Internet can use to access the virtual machines.\nWhat should you use?\nA. a network security group (NSG)\nB. an Azure Active Directory (Azure AD) role\nC. an Azure Active Directory group\nD. an Azure ke",
+            "explanation": "A network security group works like a firewall.  You can attach a network security group to a virtual network\nand/or individual subnets within the virtual network.  You can also attach a network security group to a\nnetwork interface assigned to a virtual machine.  You can use multiple network securi"
+        },
+        {
+            "question_number": 120,
+            "section": "Describe general security and network security features",
+            "correct_answer": "Section: Describe general security and network security features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 102 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe general security and network security fea",
+            "explanation": "When you create a virtual machine, the default setting is to create a Network Security Group attached to the\nnetwork interface assigned to a virtual machine.\nA network security group works like a firewall.  You can attach a network security group to a virtual network\nand/or individual subnets within"
+        },
+        {
+            "question_number": 121,
+            "section": "Describe general security and network security features",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "A network security group works like a firewall.  You can attach a network security group to a virtual network\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 103 ---\n20019535C3F31C49C9E768B2921390F7\nand/or individual subnets within the virtual network .  You c"
+        },
+        {
+            "question_number": 122,
+            "section": "Describe general security and network security features",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "DDoS is a form of attack on a network resource.  A DDoS protection plan is used to protect against DDoS\nattacks; it does not provide connectivity to a virtual machine.\nTo ensure that a virtual machine named VM1 is accessible from the Internet over HTTP, you need to\nmodify a network security group or"
+        },
+        {
+            "question_number": 123,
+            "section": "Describe general security and network security features",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "Azure Firewall is a managed, cloud-based network security service that protects your Azure Virtual Network\nresources. It's a fully stateful firewall as a service with built-in high availability and unrestricted cloud\nscalability.\nIn this question, we need to add a rule to Azure Firewall to allow the"
+        },
+        {
+            "question_number": 124,
+            "section": "Describe general security and network security features",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "Azure Traffic Manager is a DNS-based load balancing solution.  It is not used to ensure that a virtual\nmachine named VM1 is accessible from the Internet over HTTP.\nTo ensure that a virtual machine named VM1 is accessible from the Internet over HTTP, you need to\nmodify a network security group or Azu"
+        },
+        {
+            "question_number": 125,
+            "section": "Describe general security and network security features",
+            "correct_answer": "A",
+            "content_preview": "Your company plans to deploy several web servers and several database servers to Azure. \nYou need to recommend an Azure solution to limit the types of connections from the web servers to the\ndatabase servers. \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 1",
+            "explanation": "A network security group works like a firewall.  You can attach a network security group to a virtual network\nand/or individual subnets within the virtual network.  You can also attach a network security group to a\nnetwork interface assigned to a virtual machine.  You can use multiple network securi"
+        },
+        {
+            "question_number": 126,
+            "section": "Describe general security and network security features",
+            "correct_answer": "Section: Describe general security and network security features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe general security and network security features\nExplanation\nExplanation/Reference:\nExplanation:\nYou would use the Azure Activity Log, not Access Control to view which user",
+            "explanation": "You would use the Azure Activity Log, not Access Control to view which user turned off a specific virtual\nmachine during the last 14 days.\nActivity logs are kept for 90 days. You can query for any range of dates, as long as the starting date isn't\nmore than 90 days in the past.\nhttps://www.mycleverl"
+        },
+        {
+            "question_number": 127,
+            "section": "Describe general security and network security features",
+            "correct_answer": "A",
+            "content_preview": "Which service provides network traffic filtering across multiple Azure subscriptions and virtual networks?\nA. Azure Firewall\nB. an application security group\nC. Azure DDoS protection\nD. a network security group (NSG)\nCorrect Answer: A\nSection: Describe general security and network security features",
+            "explanation": "You can restrict traffic to multiple virtual networks in multiple subscriptions with a single Azure firewall.\nAzure Firewall is a managed, cloud-based network security service that protects your Azure Virtual Network\nresources. It's a fully stateful firewall as a service with built-in high availabil"
+        },
+        {
+            "question_number": 128,
+            "section": "Describe general security and network security features",
+            "correct_answer": "C",
+            "content_preview": "Which Azure service should you use to store certificates?\nA. Azure Security Center\nB. an Azure Storage account\nC. Azure Key Vault\nD. Azure Information Protection\nCorrect Answer: C\nSection: Describe general security and network security features\nExplanation\nExplanation/Reference:\nExplanation:\nAzure",
+            "explanation": "Azure Key Vault is a secure store for storage various types of sensitive information including passwords\nand certificates.\nAzure Key Vault can be used to Securely store and tightly control access to tokens, passwords, certificates,\nAPI keys, and other secrets.\nSecrets and keys are safeguarded by Azu"
+        },
+        {
+            "question_number": 129,
+            "section": "Describe general security and network secur ity features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "H\nOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 108 ---\n20019535C3F31C49C9E76",
+            "explanation": "Box 1: No\nAzure firewall does not encrypt network traffic.  It is used to block or allow traffic based on source/\ndestination IP address, source/destination ports and protocol.\nBox 2: No\nA network security group does not encrypt network traffic.  It works in a similar way to a firewall in that it is"
+        },
+        {
+            "question_number": 130,
+            "section": "Describe general security and network security features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 109 ---\n20019535C3F31C49C9E7",
+            "explanation": "Box 1: Yes\nAzure Security Center is a unified infrastructure security management system that strengthens the security\nposture of your data centers, and provides advanced threat protection across your hybrid workloads in the\ncloud - whether they're in Azure or not - as well as on premises.\nBox 2: No"
+        },
+        {
+            "question_number": 131,
+            "section": "Describe general security and network security features",
+            "correct_answer": "D",
+            "content_preview": "You need to configure an Azure solution that meets the following requirements: \nSecures websites from attacks \nGenerates reports that contain details of attempted attacks \nWhat should you include in the solution?\nA. Azure Firewall\nB. a network security group (NSG)\nC. Azure Information Protection\nD.",
+            "explanation": "DDoS is a type of attack that tries to exhaust application resources. The goal is to affect the application\u2019s\navailability and its ability to handle legitimate requests.  DDoS attacks can be targeted at any endpoint that\nis publicly reachable through the internet.\nhttps://www.mycleverly.com\nhttps://"
+        },
+        {
+            "question_number": 132,
+            "section": "Describe general security and network security features",
+            "correct_answer": "Section: Describe general security and network security features",
+            "content_preview": "HOTSPOT \nYou plan to implement several security services for an Azure environment. You need to identify which Azure\nservices must be used to meet the following security requirements: \nMonitor threats by using sensors\nEnforce Azure Multi-Factor Authentication (MFA) based on a condition \nWhich Azure",
+            "explanation": "Box 1: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 111 ---\n20019535C3F31C49C9E768B2921390F7\nTo monitor threats by using sensors, you would use A zure Advanced Threat Protection (ATP).\nAzure Advanced Threat Protection (ATP) is a cloud-based security soluti"
+        },
+        {
+            "question_number": 133,
+            "section": "Describe general security and network security features",
+            "correct_answer": "B",
+            "content_preview": "Your Azure environment contains multiple Azure virtual machines.\nYou need to ensure that a virtual machine named VM1 is accessible from the Internet over HTTP.\nWhat are two possible solutions? Each correct answer presents a complete solution.\nNOTE: Each correct selection is worth one point.\nA. Modi",
+            "explanation": "A network security group works like a firewall.  You can attach a network security group to a virtual network\nand/or individual subnets within the virtual network.  You can also attach a network security group to a\nnetwork interface assigned to a virtual machine.  You can use multiple network securi"
+        },
+        {
+            "question_number": 134,
+            "section": "Describe general security and network security features",
+            "correct_answer": "Section: Describe general security and network security features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 112 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe general security and network security fea",
+            "explanation": "The just-in-time (JIT) virtual machine (VM) access feature in Azure Security Center allows you to lock down\ninbound traffic to your Azure Virtual Machines. This reduces exposure to attacks while providing easy\naccess when you need to connect to a VM.\nReference:\nhttps://docs.microsoft.com/en-us/azure"
+        },
+        {
+            "question_number": 135,
+            "section": "Describe general security and network security features",
+            "correct_answer": "Section: Describe general security and network security features",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 113 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": ""
+        },
+        {
+            "question_number": 136,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 114 ---\n20019535C3F31C49C9E768B2921390F7\nCorre",
+            "explanation": ""
+        },
+        {
+            "question_number": 137,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "D",
+            "content_preview": "Your company plans to migrate all on-premises data to Azure. \nYou need to identify whether Azure complies with the company\u2019s regional requirements. \nWhat should you use?\nA. the Knowledge Center \nB. Azure Marketplace   \nC. the Azure portal\nD. the Trust Center \nCorrect Answer: D\nSection: Describe ide",
+            "explanation": "Azure has more than 90 compliance certifications, including over 50 specific to global regions and\ncountries, such as the US, the European Union, Germany, Japan, the United Kingdom, India and China.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 115 ---\n20019"
+        },
+        {
+            "question_number": 138,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nSection: Describe identity, governance, privacy, and compliance features\nExplanation\nExplanation/Reference:\nExplanat",
+            "explanation": "Box 1: No\nAuthorization to access Azure resources can be provided by other identity providers by using federation.  A\ncommonly used example of this is to federate your on-premises Active Directory environment with Azure\nAD and use this federation for authentication and authorization.\nBox 2: Yes\nAs d"
+        },
+        {
+            "question_number": 139,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe identity, governance, privacy, and compliance features\nExplanation\nExplanation/Reference:\nExplanation:\nYou can configure a lock on a resource group to prevent the acciden",
+            "explanation": "You can configure a lock on a resource group to prevent the accidental deletion of the resource group.  The\nlock applies to everyone, including global administrators.  If you want to delete the resource group, the lock\nmust be removed first.\nAs an administrator, you may need to lock a subscription,"
+        },
+        {
+            "question_number": 140,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "D",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 117 ---\n20019535C3F31C49C9E768B2921390F7\nAzure Germany can be used by legal residents of Germ any only. \nInstructions:",
+            "explanation": "Azure Germany is available to eligible customers and partners globally who intend to do business in the EU/\nEFTA, including the United Kingdom.\nAzure Germany offers a separate instance of Microsoft Azure services from within German datacenters.\nThe datacenters are in two locations, Frankfurt/Main an"
+        },
+        {
+            "question_number": 141,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 118 ---\n20019535C3F31C49C9E768",
+            "explanation": "Box 1: Yes\nThe tool you would use to sync the accounts is Azure AD Connect. The Azure Active Directory Connect\nsynchronization services (Azure AD Connect sync) is a main component of Azure AD Connect. It takes care\nof all the operations that are related to synchronize identity data between your on-p"
+        },
+        {
+            "question_number": 142,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 119 ---\n20019535C3F31C49C9E768B2921390F7\nCorrec",
+            "explanation": "Box 1: No\nAzure Active Directory (Azure AD) is a cloud-based service.  It does not require domain controllers on\nvirtual machines.\nBox 2: Yes\nAzure Active Directory (Azure AD) is a centralized identity provider in the cloud. This is the primary built-in\nauthentication and authorization service to pr"
+        },
+        {
+            "question_number": 143,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "CD",
+            "content_preview": "Which two types of customers are eligible to use Azure Government to develop a cloud solution? Each\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 120 ---\n20019535C3F31C49C9E768B2921390F7\ncorrect answer presents a complete solution.\nN\nOTE: Each correct selec",
+            "explanation": "Azure Government is a cloud environment specifically built to meet compliance and security requirements\nfor US government. This mission-critical cloud delivers breakthrough innovation to U.S. government\ncustomers and their partners. Azure Government applies to government at any level \u2013 from state an"
+        },
+        {
+            "question_number": 144,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 121 ---\n20019535C3F31C49C9E7",
+            "explanation": "Box 1: No\nIt is not true that you must deploy a federation solution or sync on-premises identities to the cloud. You can\nhave a cloud-only environment and use MFA.\nBox 2: No\nPicture identification and passport numbers are not valid MFA authentication methods. Valid methods\ninclude: Password, Microso"
+        },
+        {
+            "question_number": 145,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "D",
+            "content_preview": "You need to ensure that when Azure Active Directory (Azure AD) users connect to Azure AD from the\nInternet by using an anonymous IP address, the users are prompted automatically to change their\npassword. \nWhich Azure service should you use?\nA. Azure AD Connect Health \nB. Azure AD Privileged Identit",
+            "explanation": "Azure AD Identity Protection includes two risk policies: sign-in risk policy and user risk policy. A sign-in risk\nrepresents the probability that a given authentication request isn\u2019t authorized by the identity owner.\nThere are several types of risk detection.  One of them is Anonymous IP Address. Th"
+        },
+        {
+            "question_number": 146,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "DRAG DROP\nMatch the term to the correct definition. \nInstructions: To answer, drag the appropriate term from the column on the left to its description on the right.\nEach term may be used once, more than once, or not at all. \nNOTE: Each correct match is worth one point. \nSelect and Place:\nCorrect An",
+            "explanation": "Box 1: ISO\nISO is the International Organization for Standardization.  Companies can be certified to ISO standards, for\nexample ISO 9001 or 27001 are commonly used in IT companies.\nBox 2: NIST\nThe National Institute of Standards and Technology (NIST) is a physical sciences laboratory, and a non-\nhtt"
+        },
+        {
+            "question_number": 147,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "B",
+            "content_preview": "To what should an application connect to retrieve security tokens?\nA. an Azure Storage account \nB. Azure Active Directory (Azure AD) \nC. a certificate store \nD. an Azure key vault \nCorrect Answer: B\nSection: Describe identity, governance, privacy, and compliance features\nExplanation\nExplanation/Ref",
+            "explanation": "Azure AD authenticates users and provides access tokens. An access token is a security token that is\nissued by an authorization server. It contains information about the user and the app for which the token is\nintended, which can be used to access Web APIs and other protected resources.\nInstead of c"
+        },
+        {
+            "question_number": 148,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "B",
+            "content_preview": "Your network contains an Active Directory forest. The forest contains 5,000 user accounts. \nYour company plans to migrate all network resources to Azure and to decommission the on-premises data\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 124 ---\n20019535C",
+            "explanation": "To migrate to Azure and decommission the on-premises data center, you would need to create the 5,000\nuser accounts in Azure Active Directory.  The easy way to do this is to sync all the Active Directory user\naccounts to Azure Active Directory (Azure AD).  You can even sync their passwords to further"
+        },
+        {
+            "question_number": 149,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 125 ---\n20019535C3F31C49C9E76",
+            "explanation": "Box 1: Yes\nYou can send Azure AD activity logs to Azure Monitor logs to enable rich visualizations, monitoring and\nalerting on the connected data.\nAll data collected by Azure Monitor fits into one of two fundamental types, metrics and logs (including Azure\nAD activity logs). Activity logs record whe"
+        },
+        {
+            "question_number": 150,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT \nYou create a resource group named RG1 in Azure Resource Manager. \nYou need to prevent the accidental deletion of the resources in RG1.\nWhich setting should you use? To answer, select the appropriate setting in the answer area. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.co",
+            "explanation": "Y\nou can configure a lock on a resource group to prevent the accidental deletion.\nAs an administrator, you may need to lock a subscription, resource group, or resource to prevent other\nusers in your organization from accidentally deleting or modifying critical resources. You can set the lock\nlevel t"
+        },
+        {
+            "question_number": 151,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "D",
+            "content_preview": "You have a resource group named RG1.\nYou need to prevent the creation of virtual machines only in RG1. The solution must ensure that other\nobjects can be created in RG1.\nWhat should you use?\nA. a lock\nB. an Azure role\nC. a tag\nD. an Azure policy\nCorrect Answer: D\nSection: Describe identity, governa",
+            "explanation": "Azure policies can be used to define requirements for resource properties during deployment and for\nalready existing resources. Azure Policy controls properties such as the types or locations of resources.\nAzure Policy is a service in Azure that you use to create, assign, and manage policies. These"
+        },
+        {
+            "question_number": 152,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "B",
+            "content_preview": "What can Azure Information Protection encrypt?\nA. network traffic\nB. documents and email messages\nC. an Azure Storage account\nD. an Azure SQL database\nCorrect Answer: B\nSection: Describe identity, governance, privacy, and compliance features\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/cou",
+            "explanation": "Azure Information Protection can encrypt documents and emails.\nAzure Information Protection is a cloud-based solution that helps an organization to classify and optionally,\nprotect its documents and emails by applying labels. Labels can be applied automatically by administrators\nwho define rules and"
+        },
+        {
+            "question_number": 153,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "C",
+            "content_preview": "What should you use to evaluate whether your company\u2019s Azure environment meets regulatory\nrequirements?\nA. the Knowledge Center website\nB. the Advisor blade from the Azure portal\nC. Compliance Manager from the Service Trust Portal\nD. the Solutions blade from the Azure portal\nCorrect Answer: C\nSecti",
+            "explanation": "Compliance Manager in the Service Trust Portal is a workflow-based risk assessment tool that helps you\ntrack, assign, and verify your organization's regulatory compliance activities related to Microsoft Cloud\nservices, such as Microsoft 365, Dynamics 365, and Azure.\nReference:\nhttps://docs.microsoft"
+        },
+        {
+            "question_number": 154,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 129 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe identity, governance, privacy, and compl",
+            "explanation": "Azure Information Protection is used to automatically add a watermark to Microsoft Word documents that\ncontain credit card information.\nYou use Azure Information Protection labels to apply classification to documents and emails. When you do\nthis, the classification is identifiable regardless of wher"
+        },
+        {
+            "question_number": 155,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 130 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe identity, governance, privacy, and compli",
+            "explanation": "The VNet will be marked as \u2018Non-compliant\u2019 when the policy is assigned.  However, it will not be deleted\nand will continue to function normally.\nAzure Policy is a service in Azure that you use to create, assign, and manage policies. These policies\nenforce different rules and effects over your resour"
+        },
+        {
+            "question_number": 156,
+            "section": "",
+            "correct_answer": "B",
+            "content_preview": "Your company has an Azure subscription that contains resources in several regions. \nA company policy states that administrators must only be allowed to create additional Azure resources in a\nregion in the country where their office is located. \nYou need to create the Azure resource that must be use",
+            "explanation": "Azure policies can be used to define requirements for resource properties during deployment and for\nalready existing resources. Azure Policy controls properties such as the types or locations of resources.\nAzure Policy is a service in Azure that you use to create, assign, and manage policies. These"
+        },
+        {
+            "question_number": 157,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "C",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct.\nFrom Azure Cloud Shell, you can track your company\u2019s regulatory standards and regulations, such as ISO\n27001.\nInstructions: Review the underlined text. If it makes the statement correct, select \u201cNo change is",
+            "explanation": "Microsoft Compliance Manager (Preview) is a free workflow-based risk assessment tool that lets you track,\nassign, and verify regulatory compliance activities related to Microsoft cloud services. Azure Cloud Shell, on\nthe other hand, is an interactive, authenticated, browser-accessible shell for mana"
+        },
+        {
+            "question_number": 158,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 132 ---\n20019535C3F31C49C9E768B2921390F7\nCorrec",
+            "explanation": "Azure AD join only applies to Windows 10 devices.\nReference:\nhttps://docs.microsoft.com/en-us/azure/active-direct\n ory-domain-services/manage-group-policy\nhttps://docs.microsoft.com/en-us/azure/active-directory/devices/azureadjoin-plan"
+        },
+        {
+            "question_number": 159,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 133 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe identity, governance, privacy, and compli",
+            "explanation": "The Microsoft Privacy Statement explains what personal data Microsoft processes, how Microsoft\nprocesses the data, and the purpose of processing the data\nReference:\nhttps://privacy.microsoft.com/en-us/privacystatement"
+        },
+        {
+            "question_number": 160,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 134 ---\n20019535C3F31C49C9E768B2921390F7\nSection: Describe identity, governance, privacy, and compli",
+            "explanation": "Authentication, not authorization is the process of verifying a user\u2019s credentials.\nThe difference between authentication and authorization is:\nAuthentication is proving your identity, proving that you are who you say you are. The most common\nexample of this is logging in to a system by providing cr"
+        },
+        {
+            "question_number": 161,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe identity, governance, privacy, and compliance features\nExplanation\nExplanation/Reference:\nReference:\nhttps://docs.microsoft.com/en-us/azure/governance/po licy/overview",
+            "explanation": ""
+        },
+        {
+            "question_number": 162,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "Section: Describe identity, governance, privacy, and compliance features",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area. \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 135 ---\n20019535C3F31C49C9E768B2921390F7\nHot Area:\nCorrect Answer: \nSection: Describe identity, governance, privacy, and compl",
+            "explanation": ""
+        },
+        {
+            "question_number": 163,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 136 ---\n20019535C3F31C49C9E7",
+            "explanation": ""
+        },
+        {
+            "question_number": 164,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 137 ---\n20019535C3F31C49C9E76",
+            "explanation": ""
+        },
+        {
+            "question_number": 165,
+            "section": "Describe identity, governance, privacy, and compliance features",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 138 ---\n20019535C3F31C49C9E7",
+            "explanation": ""
+        },
+        {
+            "question_number": 166,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 139 ---\n20019535C3F31C49C9E768B2921390F7\nSection: Describe Azure cost management and Service Level A",
+            "explanation": "Public Preview means that the service is in public beta and can be tried out by anyone with an Azure\nsubscription. Services in public preview are often offered at a discount price.  \nPublic previews are excluded from SLAs and in some cases, no support is offered.\nIncorrect Answers:\nServices in priva"
+        },
+        {
+            "question_number": 167,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The Basic support plan does not have any technical support for engineers.\nAccess to Support Engineers via email or phone is available in the following support plans: Premier,\nProfessional Direct and standard.\nReference:\nhttps://azure.microsoft.com/en-gb/support/plans/"
+        },
+        {
+            "question_number": 168,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The Standard, Professional Direct, and Premier support plans have technical support for engineers via\nemail and phone.\nReference:\nhttps://azure.microsoft.com/en-gb/support/plans/"
+        },
+        {
+            "question_number": 169,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nAfter you answ",
+            "explanation": "The Standard, Professional Direct, and Premier support plans have technical support for engineers via\nemail and phone.\nReference:\nhttps://azure.microsoft.com/en-gb/support/plans/"
+        },
+        {
+            "question_number": 170,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "Your company plans to request an architectural review of an Azure environment from Microsoft. \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 141 ---\n20019535C3F31C49C9E768B2921390F7\nThe company currently has a Basic support plan. \nY\nou need to recommend a n",
+            "explanation": "The Premier support plan provides customer specific architectural support such as design reviews,\nperformance tuning, configuration and implementation assistance delivered by Microsoft Azure technical\nspecialists.\nReference:\nhttps://azure.microsoft.com/en-gb/support/plans/"
+        },
+        {
+            "question_number": 171,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 142 ---\n20019535C3F31C49C9E7",
+            "explanation": "Box 1: Yes\nMost services go to private preview then public preview before being released to general availability.\nThe private preview is only available to certain Azure customers for evaluation purposes. The public\npreview is available to all Azure customers.\nBox 2: No\nAzure services in public previ"
+        },
+        {
+            "question_number": 172,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "C",
+            "content_preview": "What is required to use Azure Cost Management? \nA. a Dev/Test subscription \nB. Software Assurance \nC. an Enterprise Agreement (EA) \nD. a pay-as-you-go subscription \nCorrect Answer: C\nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:",
+            "explanation": "Azure customers with an Azure Enterprise Agreement (EA), Microsoft Customer Agreement (MCA), or\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 143 ---\n20019535C3F31C49C9E768B2921390F7\nMicrosoft Partner Agreement (MPA) can use Azure Cost  Management.\nCost mana"
+        },
+        {
+            "question_number": 173,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:\nA stopped (deallocated) VM is offline and not mounted on an Azure host",
+            "explanation": "A stopped (deallocated) VM is offline and not mounted on an Azure host server.  Starting a VM mounts the\nVM on a host server before the VM starts.  As soon as the VM is mounted, it becomes chargeable.  For this\nreason, you are unable to start a VM after a trial has expired.\nIncorrect Answers:\nYou ar"
+        },
+        {
+            "question_number": 174,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution. \nhttps://www.my",
+            "explanation": "The Basic support plan does not have any technical support for engineers.\nThe Developer support plan has only technical support for engineers via email.\nThe Standard, Professional Direct, and Premier support plans have technical support for engineers via\nemail and phone.\nReference:\nhttps://azure.mic"
+        },
+        {
+            "question_number": 175,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "Your company has 10 departments.\nThe company plans to implement an Azure environment.\nYou need to ensure that each department can use a different payment option for the Azure services it\nconsumes.\nWhat should you create for each department?\nA. a reservation\nB. a subscription\nC. a resource group\nD.",
+            "explanation": "There are different payment options in Azure including pay-as-you-go (PAYG), Enterprise Agreement (EA),\nand Microsoft Customer Agreement (MCA) accounts.\nYour Azure costs are \u2018per subscription\u2019. You are charged monthly for all resources in a subscription.\nTherefore, to use different payment options p"
+        },
+        {
+            "question_number": 176,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:\nB",
+            "explanation": "Box 1: Yes\nAn Azure free account has a spending limit. This is currently 200 USD or 150 GBP.\nBox 2: No\nAzure free account has a 5 GB blob storage limit and a 5 GB file storage limit.\nBox 3: No\nAzure free account has a limit of 10 web, mobile or API apps\nReference:\nhttps://azure.microsoft.com/en-us/f"
+        },
+        {
+            "question_number": 177,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 147 ---\n20019535C3F31C49C9E7",
+            "explanation": "Box 1: No\nMost services go to private preview then public preview before being released to general availability.  The\nprivate preview is only available to certain Azure customers for evaluation purposes.\nBox 2: Yes\nPublic Preview means that the service is in public beta and can be tried out by anyon"
+        },
+        {
+            "question_number": 178,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 148 ---\n20019535C3F31C49C9E768B2921390F7\nCorrect Answer: \nSection: Describe Azure cost management and Service Level A",
+            "explanation": "Composite SLAs involve multiple services supporting an application, each with differing levels of availability.\nFor example, consider an App Service web app that writes to Azure SQL Database. At the time of this\nwriting, these Azure services have the following SLAs:\nApp Service web apps = 99.95%\nSQL"
+        },
+        {
+            "question_number": 179,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 149 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": "Box 1: Yes\nSLA\u2019s vary based on the resource type and the location distribution of the resource.  However, the minimum\nuptime for all Azure services is 99.9 percent.\nBox 2: Yes\nThe SLA guaranteed uptime is increased (usually to 99.95 percent) when resources are deployed across\nmultiple regions.\nBox 3"
+        },
+        {
+            "question_number": 180,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "Which statement accurately describes the Modern Lifecycle Policy for Azure services?\nA. Microsoft provides mainstream support for a service for five years.\nB. Microsoft provides a minimum of 12 months\u2019 notice before ending support for a service.\nC. After a service is made generally available, Micro",
+            "explanation": "For products governed by the Modern Lifecycle Policy, Microsoft will provide a minimum of 12 months'\nnotification prior to ending support if no successor product or service is offered \u2013 excluding free services or\npreview releases.\nReference:\nhttps://support.microsoft.com/en-us/help/30881/moder\n n-li"
+        },
+        {
+            "question_number": 181,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nYou need to request that Microsoft increase a subscription quota limit for your company. \nWhich blade should you use from the Azure portal? To answer, select the appropriate blade in the answer\narea. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n-",
+            "explanation": "Request a standard quota increase from Help + support\nReference:\nhttps://docs.microsoft.com/en-us/azure/azure-portal/\n supportability/per-vm-quota-requests"
+        },
+        {
+            "question_number": 182,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "C",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct.\nYou can use Advisor recommendations in Azure to send email alerts when the cost of the current billing\nperiod for an Azure subscription exceeds a specified limit.\nInstructions: Review the underlined text. If",
+            "explanation": "Budget alerts notify you when spending, based on usage or cost, reaches or exceeds the amount defined in\nthe alert condition of the budget. Cost Management budgets are created using the Azure portal or the Azure\nConsumption API.\nReference:\nhttps://docs.microsoft.com/en-us/azure/cost-manageme\n nt-bil"
+        },
+        {
+            "question_number": 183,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 155 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": ""
+        },
+        {
+            "question_number": 184,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 156 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": "Box 1: Yes\nWith Azure ExpressRoute, all inbound data transfer is free of charge.\nBox 2: No\nInbound data traffic is free but outbound data traffic is not.\nBox 3: Yes\nReference:\nhttps://azure.microsoft.com/en-us/pricing/details/ex\n pressroute/\nhttps://azure.microsoft.com/en-us/pricing/details/bandwidt"
+        },
+        {
+            "question_number": 185,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No.\nNOTE: Each correct selection is worth one point.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 157 ---\n20019535C3F31C49C9E768B2921390F7\nCorrec",
+            "explanation": "Box 1: No\nThe price of Azure storage varies by region.  If you use the Azure storage pricing page, you can select\ndifferent regions and see how the price changes per region.\nBox 2: No\nYou are charged for read and write operations in general-purpose v2 storage accounts.  \nBox 3: No\nYou would be charg"
+        },
+        {
+            "question_number": 186,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 158 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": "Box 1: Yes\nMicrosoft guarantee at least 99.9% availability of the Azure Active Directory Premium edition services. The\nservices are considered available in the following scenarios:\nUsers are able to login to the service, login to the Access Panel, access applications on the Access\nPanel and reset pa"
+        },
+        {
+            "question_number": 187,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 159 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": "Box 1: No\nResource groups are logical containers for Azure resources. You do not pay for resource groups.\nBox 2: No\nData ingress over a VPN is data \u2018coming in\u2019 to Azure over the VPN.  You are not charged data transfer\ncosts for data ingress.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/cour"
+        },
+        {
+            "question_number": 188,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:\nIf the SLA for an Azure service is not met, you receive credits for tha",
+            "explanation": "If the SLA for an Azure service is not met, you receive credits for that service and that service only. The\ncredits are deducted from your monthly bill for that service. If you stopped using the service where the SLA\nwas not met, your account would remain in credit for that service. The credits woul"
+        },
+        {
+            "question_number": 189,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "Which task can you perform by using Azure Advisor?\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 161 ---\n20019535C3F31C49C9E768B2921390F7\nA. Integrate Active Directory and Azure Active Directory (Azure AD).\nB. Estimate the costs of an Azure solution.\nC. Con",
+            "explanation": ""
+        },
+        {
+            "question_number": 190,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:",
+            "explanation": "Box 1: No\nAzure Free Account gives you 12 months access to the most popular free services.  It also gives you a\ncredit (150 GBP or 200 USD) to use on any Azure service for up to 30 days.\nBox 2: Yes\nAll free accounts expire after 12 months.\nBox 3: No\nYou can only create one free Azure account per Mic"
+        },
+        {
+            "question_number": 191,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:",
+            "explanation": "Public Preview means that the service is in public beta and can be tried out by anyone with an Azure\nsubscription. Services in public preview are often offered at a discount price.  \nBox 1: No\nServices in private preview can be viewed in the regular Azure portal.  However, you need to be signed up\nf"
+        },
+        {
+            "question_number": 192,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "Your company has 10 offices. You plan to generate several billing reports from the Azure portal. Each\nreport will contain the Azure resource utilization of each office. \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 163 ---\n20019535C3F31C49C9E768B2921390F7",
+            "explanation": "You can use resource tags to \u2018label\u2019 Azure resources.  Tags are metadata elements attached to resources.\nTags consist of pairs of key/value strings.  In this question, we would tag each resource with a tag to identify\neach office.  For example: Location = Office1.  When all Azure resources are tagge"
+        },
+        {
+            "question_number": 193,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:",
+            "explanation": "Box 1: No\nAn Azure free account comes with a \u2018basic\u2019 support plan, not a \u2018standard\u2019 support plan.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 164 ---\n20019535C3F31C49C9E768B2921390F7\nBox 2: Yes\nY\nou can purchase the Professional Direct, Standard, and Devel"
+        },
+        {
+            "question_number": 194,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nIf Microsoft plans to end support for an Azure service that does NOT have a successor service, Microsoft\nwill provide notification at least 12 months before.\nInstructions: Review the underlined text. If it",
+            "explanation": "The Modern Lifecycle Policy covers products and services that are serviced and supported continuously. \nFor products governed by the Modern Lifecycle Policy, Microsoft will provide a minimum of 12 months'\nnotification prior to ending support if no successor product or service is offered\u2014excluding fr"
+        },
+        {
+            "question_number": 195,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT \nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 165 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": "Box 1: No\nYou need to be an administrator of the billing account that has the subscription to be able to transfer the\nsubscription.  This could be a Billing Administrator or Global Administrator.  A subscription owner can\nmanage all resources and permissions within the subscription but cannot transf"
+        },
+        {
+            "question_number": 196,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT \nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:",
+            "explanation": "Box 1: Yes\nA reservation is where you commit to pay for a resource (for example a virtual machine) for one or three\nyears.  This gives you a discounted price on the resource for the reservation period.  \nBox 2: No\nThere are other factors that influence the cost of a virtual machine such as the virtu"
+        },
+        {
+            "question_number": 197,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": "You are not charged for unused network interfaces. Therefore, deleting unused network interfaces will not\nreduce the Azure costs for the company.\nReference:\nhttps://docs.microsoft.com/en-us/azure/advisor/advis\n or-cost-recommendations#reduce-costs-by-deleting-\nor-reconfiguring-idle-virtual-network-g"
+        },
+        {
+            "question_number": 198,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": "You are charged for public IP addresses.  Therefore, deleting unused public IP addresses will reduce the\nAzure costs.\nReference:\nhttps://docs.microsoft.com/en-us/azure/advisor/advis\n or-cost-recommendations#reduce-costs-by-deleting-\nor-reconfiguring-idle-virtual-network-gateways"
+        },
+        {
+            "question_number": 199,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": ""
+        },
+        {
+            "question_number": 200,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "H\nOTSPOT\nHow should you calculate the monthly uptime percentage? To answer, select the appropriate options in the\nanswer area.\nNOTE: Each correct selection is worth one point.\nHot Area:\nCorrect Answer: \nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Ref",
+            "explanation": "\"Maximum Available Minutes\" is the total accumulated minutes during a billing month .\n\"Downtime\" is the total accumulated minutes that are part of Maximum Available Minutes where a system\nis unavailable.\n\"Monthly Uptime Percentage\" for a service is calculated as Maximum Available Minutes less Downti"
+        },
+        {
+            "question_number": 201,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "Section: Describe Azure cost management and Service Level Agreements",
+            "content_preview": "HOTSPOT\nFor each of the following statements, select Yes if the statement is true. Otherwise, select No. \nNOTE: Each correct selection is worth one point. \nHot Area:\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 170 ---\n20019535C3F31C49C9E768B2921390F7\nCorr",
+            "explanation": "Box 1: No\nResource groups are logical containers for Azure resources. You do not pay for resource groups.\nBox 2: No\nData ingress over a VPN is data \u2018coming in\u2019 to Azure over the VPN.  You are not charged data transfer\ncosts for data ingress.\nBox 3: Yes\nData egress over a VPN is data \u2018going out\u2019 of A"
+        },
+        {
+            "question_number": 202,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "C",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nA support plan solution that gives you best practice information, health status and notifications, and 24/7\naccess to billing information at the lowest possible cost is a Standard support plan.\nInstructions",
+            "explanation": "A basic support plan provides:\n24x7 access to billing and subscription support, online self-help, documentation, whitepapers, and\nsupport forums\nBest practices: Access to full set of Azure Advisor recommendations\nHealth Status and Notifications: Access to personalized Service Health Dashboard & Heal"
+        },
+        {
+            "question_number": 203,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "C",
+            "content_preview": "In which Azure support plans can you open a new support request?\nA. Premier and Professional Direct only\nB. Premier, Professional Direct, and Standard only\nC. Premier, Professional Direct, Standard, and Developer only\nD. Premier, Professional Direct, Standard, Developer, and Basic\nCorrect Answer: C",
+            "explanation": "You can open support cases in the following plans: Premier, Professional Direct, Standard, and Developer\nonly.\nYou cannot open support cases in the Basic support plan.\nReference:\nhttps://azure.microsoft.com/en-us/support/plans/"
+        },
+        {
+            "question_number": 204,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct.\nYou can create an Azure support request from support.microsoft.com.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 172 ---\n20019535C3F31C49C9E768B2921390F7\nInstructio",
+            "explanation": "You can create an Azure support request from the Help and Support blade in the Azure portal or from the\ncontext menu of an Azure resource in the Support + Troubleshooting section.\nReference:\nhttps://docs.microsoft.com/en-us/azure/azure-support\n ability/how-to-create-azure-support-request"
+        },
+        {
+            "question_number": 205,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "B",
+            "content_preview": "Note: This question is part of a series of questions that present the same scenario. Each question\nin the series contains a unique solution that might meet the stated goals. Some question sets might\nhave more than one correct solution, while others might not have a correct solution.\nAfter you answe",
+            "explanation": "You are not charged for Azure Active Directory Groups.  Therefore, deleting unused groups will not reduce\nyour Azure costs.\nReference:\nhttps://docs.microsoft.com/en-us/azure/advisor/advis or-cost-recommendations#reduce-costs-by-deleting-\nor-reconfiguring-idle-virtual-network-gateways"
+        },
+        {
+            "question_number": 206,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "This question requires that you evaluate the underlined text to determine if it is correct. \nThe Azure Standard support plan is the lowest cost option to receive 24x7 access to support engineers by\nphone.\nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 173 --",
+            "explanation": "The Basic support plan is free so is therefore the cheapest.  The Developer support plan is the cheapest\npaid-for support plan.  The order of support plans in terms of cost ranging from the cheapest to most\nexpensive is: Basic, Developer, Standard, Professional Direct, Premier.\nHowever, 24/7 access"
+        },
+        {
+            "question_number": 207,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "https://www.mycleverly.com",
+            "content_preview": "HOTSPOT\nTo complete the sentence, select the appropriate option in the answer area.\nHot Area:\nCorrect Answer: \nhttps://www.mycleverly.com\nhttps://www.mycleverly.com/course/q/search/?q=azure\n--- PAGE 174 ---\n20019535C3F31C49C9E768B2921390F7\nSection: Describe Azure cost management and Service Level A",
+            "explanation": "Preview features are made available to you on the condition that you accept additional terms which\nsupplement the regular Azure terms.  The supplemental terms state:\nPREVIEWS ARE PROVIDED \"AS-IS,\" \"WITH ALL FAULTS,\" AND \"AS AVAILABLE,\" AND ARE\nEXCLUDED FROM THE SERVICE LEVEL AGREEMENTS AND LIMITED W"
+        },
+        {
+            "question_number": 208,
+            "section": "Describe Azure cost management and Service Level Agreements",
+            "correct_answer": "A",
+            "content_preview": "What is guaranteed in an Azure Service Level Agreement (SLA) for virtual machines?\nA. uptime\nB. feature availability\nC. bandwidth\nD. performance\nCorrect Answer: A\nSection: Describe Azure cost management and Service Level Agreements\nExplanation\nExplanation/Reference:\nExplanation:\nThe SLA for virtual",
+            "explanation": "The SLA for virtual machines guarantees \u2018uptime\u2019. The amount of uptime guaranteed depends on factors\nsuch as whether the VMs are in an availability set or availability zone if there is more than one VM, the\ndistribution of the VMs if there is more than one or the disk type if it is a single VM.\nThe"
+        }
+    ]
+}

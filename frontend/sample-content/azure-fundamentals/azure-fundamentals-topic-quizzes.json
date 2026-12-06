@@ -1,0 +1,69 @@
+{
+  "questions": [
+    {
+      "topic_title": "Cloud Concepts",
+      "prompt": "A team wants to increase its computing capacity during busy periods and reduce it afterward. Which cloud benefit does this describe?",
+      "concept": "Elasticity",
+      "explanation": "Elasticity is the ability to scale resources up or down as demand changes.",
+      "answer_index": 1,
+      "options": [
+        { "text": "Data residency", "is_correct": false },
+        { "text": "Elasticity", "is_correct": true },
+        { "text": "Manual provisioning", "is_correct": false },
+        { "text": "Physical isolation", "is_correct": false }
+      ]
+    },
+    {
+      "topic_title": "Azure Architecture and Services",
+      "prompt": "Which Azure organization unit is commonly used to group resources that are managed together?",
+      "concept": "Resource groups",
+      "explanation": "A resource group is a logical container for resources that share a lifecycle or management purpose.",
+      "answer_index": 2,
+      "options": [
+        { "text": "Availability zone", "is_correct": false },
+        { "text": "Region pair", "is_correct": false },
+        { "text": "Resource group", "is_correct": true },
+        { "text": "Virtual network", "is_correct": false }
+      ]
+    },
+    {
+      "topic_title": "Azure Compute and Networking",
+      "prompt": "Which service model gives a customer the most control over the guest operating system?",
+      "concept": "Compute service models",
+      "explanation": "With infrastructure as a service, the customer manages the guest operating system and installed software.",
+      "answer_index": 0,
+      "options": [
+        { "text": "Infrastructure as a Service", "is_correct": true },
+        { "text": "Platform as a Service", "is_correct": false },
+        { "text": "Software as a Service", "is_correct": false },
+        { "text": "Function as a Service", "is_correct": false }
+      ]
+    },
+    {
+      "topic_title": "Azure Storage and Data Basics",
+      "prompt": "Which storage type is a common choice for unstructured files such as images and documents?",
+      "concept": "Object storage",
+      "explanation": "Blob or object storage is designed for unstructured data such as documents, images, and media.",
+      "answer_index": 3,
+      "options": [
+        { "text": "Relational table", "is_correct": false },
+        { "text": "Managed disk only", "is_correct": false },
+        { "text": "DNS zone", "is_correct": false },
+        { "text": "Blob storage", "is_correct": true }
+      ]
+    },
+    {
+      "topic_title": "Azure Management, Security, and Governance",
+      "prompt": "What is a key purpose of role-based access control?",
+      "concept": "Access management",
+      "explanation": "Role-based access control assigns permissions to identities at a defined scope, supporting least privilege.",
+      "answer_index": 1,
+      "options": [
+        { "text": "Replicate data between regions", "is_correct": false },
+        { "text": "Grant permissions based on assigned roles", "is_correct": true },
+        { "text": "Increase virtual machine capacity", "is_correct": false },
+        { "text": "Estimate network latency", "is_correct": false }
+      ]
+    }
+  ]
+}

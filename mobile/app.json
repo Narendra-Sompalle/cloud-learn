@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Cloudpath Learning",
+    "slug": "cloudpath-mobile",
+    "scheme": "cloudpath",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "plugins": [
+      "expo-router",
+      "expo-sharing",
+      "expo-video"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.cloudpath.learning"
+    },
+    "android": {
+      "package": "com.cloudpath.learning"
+    }
+  }
+}

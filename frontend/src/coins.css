@@ -1,0 +1,91 @@
+.coin-panel{background:var(--surface,#fff);border:1px solid var(--border,var(--color-border));border-radius:20px;padding:26px;margin:24px 0;color:var(--text,#24374d)}
+.coin-panel-heading{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px;flex-wrap:wrap}.coin-panel h2,.coin-gifts h3{display:flex;align-items:center;gap:10px;margin-top:0}.coin-panel h2 svg,.coin-metrics svg,.coin-leader-table td svg{color:#b58120;flex-shrink:0}
+.coin-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}.coin-metrics article{display:flex;flex-direction:column;align-items:flex-start;gap:10px;border:1px solid color-mix(in srgb, var(--color-border) 100%, transparent);background:linear-gradient(135deg,#fffcf3,#fff);padding:20px;border-radius:14px}.coin-metrics strong{font-size:27px;line-height:1.25}.coin-metrics small{color:var(--color-text);line-height:1.6}
+.coin-rules{background:var(--color-surface-muted);border-radius:12px;padding:17px 20px;margin:20px 0;line-height:1.7;font-size:14px}.coin-rules p{margin:8px 0}.coin-gifts{margin:24px 0;line-height:1.6}.coin-gifts article{border:1px solid color-mix(in srgb, var(--color-border) 33%, transparent);background:#fffdf5;border-radius:12px;padding:18px;margin:10px 0}.coin-gifts code{overflow-wrap:anywhere;white-space:pre-wrap}.coin-gift-instructions{white-space:pre-wrap}.coin-panel>.button{margin-right:10px;margin-bottom:10px}
+.coin-table-wrap{overflow:auto;margin:18px 0}.coin-table-wrap table{border-collapse:collapse;width:100%;text-align:left}.coin-table-wrap th,.coin-table-wrap td{padding:16px 12px;border-bottom:1px solid var(--border,var(--color-border));vertical-align:middle;line-height:1.5}.coin-table-wrap th{font-size:12px;letter-spacing:.04em;color:var(--color-text);background:var(--color-surface-muted)}.coin-table-wrap small{display:block;color:var(--color-text)}.coin-my-row{background:#fff8df}.coin-table-wrap .button{white-space:nowrap}.coin-leader-table{min-width:630px}.coin-leader-table td svg{vertical-align:middle}.coin-paging{display:flex;gap:12px;align-items:center;flex-wrap:wrap}.coin-paging label{display:flex;align-items:center;gap:10px}
+.coin-modal-backdrop{position:fixed;inset:0;background:#172a4380;display:flex;align-items:center;justify-content:center;padding:20px;z-index:220}.coin-modal{background:#fff;border-radius:20px;padding:28px;max-width:520px;width:100%;max-height:90vh;overflow:auto;box-shadow:0 18px 70px #172a4340}.coin-modal>.icon-button{float:right}.coin-modal label{display:flex;flex-direction:column;gap:10px;margin:20px 0}.coin-modal select{width:100%;min-height:46px;padding:10px}.coin-modal p{line-height:1.6}.coin-admin input,.coin-admin textarea{width:100%}.coin-admin{max-width:1200px}.coin-history table{min-width:520px}
+.coin-policy{margin:18px 0 24px}.coin-policy summary{cursor:pointer;font-weight:600;line-height:1.7}.coin-leaderboard .challenge-course-select{display:flex;flex-direction:column;gap:10px;font-size:13px;font-weight:600}.coin-leaderboard .challenge-course-select select{width:100%;min-height:48px;border:1px solid var(--border,var(--color-border));border-radius:10px;background:#fff;padding:12px 14px;color:inherit;font-size:14px}.coin-table-wrap:focus-visible{outline:3px solid color-mix(in srgb, var(--color-accent) 67%, transparent);outline-offset:3px}
+.leaderboard-heading{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}.leaderboard-tabs{display:inline-flex;max-width:100%;padding:6px;gap:5px;border-radius:18px;background:var(--color-surface-muted);margin:6px 0 2px}.leaderboard-tabs [role=tab]{border:0;border-radius:13px;padding:13px 22px;background:transparent;color:var(--color-text);font:inherit;font-size:14px;font-weight:700;cursor:pointer;white-space:nowrap}.leaderboard-tabs [aria-selected=true]{background:#fff;color:var(--text,#24374d);box-shadow:0 2px 7px #22344912}.leaderboard-tabs [role=tab]:focus-visible{outline:3px solid color-mix(in srgb, var(--color-accent) 67%, transparent);outline-offset:1px}.coin-leaderboard [role=tabpanel]{min-width:0}.coin-leaderboard [role=tabpanel]>.coin-panel{min-width:0}
+@media(max-width:560px){.leaderboard-tabs{display:flex;width:100%;gap:3px;padding:5px;border-radius:15px}.leaderboard-tabs [role=tab]{flex:1;min-width:0;padding:12px 5px;font-size:12px;white-space:normal;border-radius:11px}.leaderboard-heading{gap:6px}}
+.leaderboard-periods{display:grid;grid-template-columns:minmax(0,1fr);gap:22px;min-width:0}.leaderboard-periods>.coin-panel{margin:0;min-width:0}.leaderboard-period .coin-panel-heading h2{margin-bottom:8px}.leaderboard-period .coin-panel-heading small{font-size:12px;color:var(--color-text)}.leaderboard-position{display:flex;flex-wrap:wrap;gap:22px 60px;padding:18px 22px;border:1px solid color-mix(in srgb, var(--color-border) 100%, transparent);border-radius:13px;background:linear-gradient(120deg,#fff9e9,#fffdf8)}.leaderboard-position>div{display:grid;gap:8px}.leaderboard-position span{color:var(--color-text);font-size:12px}.leaderboard-position strong{display:flex;align-items:center;gap:8px;font-size:26px;color:#6e541e}.leaderboard-position svg{color:#b58120}.leaderboard-period .coin-paging>span{font-size:12px;color:var(--color-text)}
+.workspace-actions{margin-left:auto;display:flex;align-items:center;gap:12px}.workspace-actions .challenge-notifications{margin-left:0}.coin-balance-button{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:38px;padding:8px 13px;border-radius:12px;border:1px solid color-mix(in srgb, var(--color-border) 33%, transparent);background:#fffaf0;color:#795814;font-size:13px;white-space:nowrap}.coin-balance-button svg{color:#b58120}.coin-balance-button small{font-size:10px}.coin-wallet-backdrop{position:fixed;inset:0;background:#172a4370;z-index:200;display:flex;justify-content:center;align-items:center;padding:22px}.coin-wallet-dialog{position:relative;max-width:1000px;width:100%;max-height:90vh;overflow:auto;border-radius:20px;background:#fff;padding:25px}.coin-wallet-dialog>.coin-panel{border:0;margin:0;padding-top:42px}.coin-wallet-close{position:absolute;top:14px;right:18px}.coin-demo-badge{display:inline-block;font-size:10px;border-radius:5px;padding:2px 5px;margin-left:7px;background:var(--color-surface-muted);color:var(--color-text)}.profile-offline-card{margin:25px 0}.profile-offline-card p{color:var(--color-text);line-height:1.6}
+@media(max-width:560px){.workspace-actions{gap:7px}.coin-balance-button{gap:5px;padding:8px}.coin-balance-label{display:none}.coin-wallet-backdrop{padding:10px}.coin-wallet-dialog{padding:12px}.coin-wallet-dialog>.coin-panel{padding:40px 8px 12px}.page-workspace .breadcrumb{min-width:0;flex-wrap:wrap}}
+@media(max-width:760px){.coin-panel{padding:18px;border-radius:15px}.coin-metrics{grid-template-columns:1fr}.coin-metrics strong{font-size:24px}.coin-metrics article{padding:16px}.coin-panel-heading{align-items:flex-start}.coin-modal{padding:22px}.coin-paging label{align-items:flex-start;flex-direction:column}}
+
+/* Keep the leaderboard on the same content rail and color system as Learn. */
+.adventure-app .adv-page-leaderboard { width: 100%; max-width: 1640px; }
+.adventure-app .coin-leaderboard { width: 100%; max-width: none; margin: 0; }
+.adventure-app .coin-leaderboard .adv-page-intro { margin-bottom: 18px; }
+.adventure-app .coin-leaderboard .leaderboard-heading { margin: 0 0 18px; }
+.adventure-app .coin-leaderboard .leaderboard-tabs { border: 1px solid var(--color-border); border-radius: 12px; background: var(--color-surface-muted); }
+.adventure-app .coin-leaderboard .leaderboard-tabs [role=tab] { border-radius: 8px; }
+.adventure-app .coin-leaderboard .leaderboard-tabs [aria-selected=true] { color: var(--color-accent); }
+.adventure-app .coin-leaderboard .coin-panel { margin: 0 0 18px; border-color: var(--color-border); border-radius: 17px; background: var(--color-surface); box-shadow: 0 7px 22px -20px #15284b45; }
+.adventure-app .coin-leaderboard .coin-panel h2 svg,
+.adventure-app .coin-leaderboard .coin-metrics svg,
+.adventure-app .coin-leaderboard .coin-leader-table td svg { color: var(--color-accent); }
+.adventure-app .coin-leaderboard .leaderboard-position { border-color: #dbeafe; background: linear-gradient(115deg, #eff7ff, #f8f7ff); }
+.adventure-app .coin-leaderboard .leaderboard-position strong,
+.adventure-app .coin-leaderboard .leaderboard-position svg { color: var(--color-accent); }
+.adventure-app .coin-leaderboard .coin-leader-table th { background: var(--color-surface-muted); color: var(--color-secondary); }
+.adventure-app .coin-leaderboard .coin-leader-table td { border-color: var(--color-border); }
+.adventure-app .coin-leaderboard .coin-leader-table tbody tr:hover { background: #f8fbff; }
+.adventure-app .coin-leaderboard .coin-leader-table .coin-my-row { background: #eaf4fc; }
+.adventure-app .coin-leaderboard :is(.coin-learner-profile-link, .coin-learner-label) { color: var(--color-text); }
+.adventure-app .coin-leaderboard .coin-learner-avatar { background: var(--color-surface-muted); color: var(--color-accent); }
+@media (max-width: 760px) {
+  .adventure-app .adv-page-leaderboard { max-width: none; }
+  .adventure-app .coin-leaderboard .coin-panel { padding: 18px; }
+}
+
+/* Admin voucher workspace */
+.coin-admin{max-width:none;padding:26px 28px 30px;color:var(--color-text)}
+.coin-admin-heading{display:flex;align-items:flex-start;justify-content:space-between;gap:24px;padding:0 0 22px;border-bottom:1px solid var(--color-border)}
+.coin-admin-heading>div{min-width:0}
+.coin-admin .admin-eyebrow,.reward-section-kicker{display:block;color:#71809a;font-size:10px;font-weight:800;letter-spacing:.13em;line-height:1.4}
+.coin-admin-heading h2{margin:6px 0 5px;font-size:24px;letter-spacing:-.035em;color:#1d1b2f}
+.coin-admin-heading p{margin:0;color:#71809a;font-size:13px;line-height:1.55}
+.coin-admin .coin-admin-refresh,.coin-admin button{min-height:40px;border:1px solid var(--color-border);border-radius:10px;background:#fff;color:#24283a;padding:9px 13px;display:inline-flex;align-items:center;justify-content:center;gap:8px;font:inherit;font-size:13px;font-weight:700;white-space:nowrap;cursor:pointer;transition:background .16s,border-color .16s,transform .16s}
+.coin-admin button:hover:not(:disabled){background:#f6f8fc;border-color:#cbd8e8}
+.coin-admin button:active:not(:disabled){transform:translateY(1px)}
+.coin-admin button:disabled{opacity:.56;cursor:wait}
+.coin-admin .coin-admin-refresh{margin-top:3px}
+.coin-admin-tabs{display:flex;gap:6px;width:max-content;max-width:100%;padding:5px;margin:18px 0;background:#f0f3f9;border:1px solid #e8ebf2;border-radius:12px}
+.coin-admin .coin-admin-tabs button{border-color:transparent;background:transparent;color:#6f7d94;padding:8px 13px}
+.coin-admin .coin-admin-tabs button.active{background:#fff;color:#218ed7;border-color:#e0e7f1;box-shadow:0 2px 7px #1d35500e}
+.coin-admin .admin-error,.coin-admin .admin-success{padding:11px 14px;border-radius:10px;font-size:13px}
+.coin-admin .admin-error{background:#fff0ef;color:#a63530}.coin-admin .admin-success{background:#eaf8f0;color:#28744d}
+.reward-expiry-default{display:grid;grid-template-columns:minmax(230px,1fr) 120px auto;align-items:end;gap:15px;padding:16px 18px;margin:0 0 20px;background:#f7f9fd;border:1px solid #e5eaf3;border-radius:13px}
+.reward-expiry-copy{display:grid;gap:4px}.reward-expiry-copy b{font-size:14px}.reward-expiry-copy small{color:#73819a;font-size:12px;line-height:1.45}
+.coin-admin label{display:grid;gap:6px;color:#515f78;font-size:12px;font-weight:700}
+.coin-admin input,.coin-admin select,.coin-admin textarea{box-sizing:border-box;width:100%;min-width:0;min-height:42px;padding:9px 11px;border:1px solid #dce3ee;border-radius:9px;background:#fff;color:#1d1b2f;font:inherit;font-size:13px;outline:none}
+.coin-admin input:focus,.coin-admin select:focus,.coin-admin textarea:focus{border-color:#2e95df;box-shadow:0 0 0 3px #2e95df20}
+.reward-expiry-default>button{min-height:42px}
+.reward-voucher-form{padding:20px;border:1px solid #e2e7f0;border-radius:14px;background:#fff}
+.reward-form-heading{display:flex;justify-content:space-between;align-items:center;gap:18px;margin-bottom:17px}
+.reward-form-heading h3{display:flex;align-items:center;gap:9px;margin:5px 0;font-size:17px;letter-spacing:-.02em}
+.reward-form-heading p{margin:0;color:#73819a;font-size:12px;line-height:1.5}
+.reward-form-icon{display:grid;place-items:center;width:31px;height:31px;border-radius:9px;background:#e8f4fd;color:#218ed7}
+.reward-random-note{display:inline-flex;align-items:center;gap:7px;padding:8px 10px;border-radius:9px;background:#f3f6fb;color:#687994;font-size:11px;font-weight:700;white-space:nowrap}
+.reward-voucher-fields{display:grid;grid-template-columns:minmax(150px,.85fr) minmax(220px,1.3fr) minmax(145px,.7fr) auto;align-items:end;gap:12px}
+.reward-voucher-fields label{gap:7px}.reward-voucher-fields input{min-height:44px}
+.reward-voucher-fields .reward-optional{color:#8894a8;font-weight:500}
+.reward-voucher-fields .reward-field-hint{color:#7b879b;font-size:10px;font-weight:450;line-height:1.35}
+.coin-admin .reward-add-button,.coin-admin .admin-primary{min-height:44px;padding-inline:16px;background:#2e95df;border-color:#2e95df;color:white}
+.coin-admin .reward-add-button:hover:not(:disabled),.coin-admin .admin-primary:hover:not(:disabled){background:#1f83cc;border-color:#1f83cc;color:white}
+.reward-inventory-note{display:flex;align-items:center;gap:7px;margin-top:13px;color:#79869b;font-size:11px;line-height:1.5}
+.coin-admin .reward-filter{justify-content:space-between;padding:16px 1px 11px;color:#728099;font-size:12px}
+.coin-admin .reward-filter label{display:flex;align-items:center;gap:9px}.coin-admin .reward-filter select{width:auto;min-width:150px;min-height:36px;padding:6px 30px 6px 10px}
+.reward-empty{display:grid;justify-items:center;gap:8px;padding:32px 18px;border:1px dashed #dbe3ef;border-radius:12px;background:#fafbfd;text-align:center;color:#71809a}
+.reward-empty svg{color:#2e95df}.reward-empty b{color:#25283a;font-size:14px}.reward-empty span{font-size:12px}
+.coin-admin .coin-table-wrap{margin:8px 0 0;border:1px solid #e2e7f0;border-radius:12px;overflow:auto}
+.coin-admin .coin-table-wrap table{min-width:760px}.coin-admin .coin-table-wrap th{background:#f6f8fc;color:#697993;font-size:10px;text-transform:uppercase;letter-spacing:.08em}
+.coin-admin .coin-table-wrap th,.coin-admin .coin-table-wrap td{padding:12px 13px;border-bottom:1px solid #edf0f5;font-size:12px}
+.coin-admin .coin-table-wrap tbody tr:last-child td{border-bottom:0}.coin-admin .coin-table-wrap tbody tr:hover{background:#fbfcfe}
+.coin-admin .coin-table-wrap code{display:inline-block;max-width:240px;overflow-wrap:anywhere;padding:4px 6px;border-radius:5px;background:#f1f4f9;color:#495873;font-size:11px}
+.coin-admin .reward-status{display:inline-flex;padding:4px 8px;border-radius:999px;background:#edf1f7;color:#5d6c83;font-size:10px;font-weight:750;text-transform:capitalize}
+.coin-admin .reward-status.is-available{background:#e8f7ef;color:#278051}.coin-admin .reward-status.is-assigned{background:#e8f3fc;color:#217bb5}.coin-admin .reward-status.is-retired{background:#f2eef5;color:#776787}
+.coin-admin .reward-history-note{padding:11px 13px;margin:0 0 14px;border-radius:9px;background:#f6f8fc;color:#728099;font-size:12px}
+.reward-admin-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px;min-width:210px}.reward-admin-actions label{width:76px}.coin-admin .reward-admin-actions input{min-height:34px;padding:6px 8px}.coin-admin .reward-admin-actions button{min-height:34px;padding:6px 9px;font-size:11px}
+@media(max-width:900px){.reward-voucher-fields{grid-template-columns:repeat(2,minmax(0,1fr))}.reward-voucher-fields .reward-add-button{justify-self:start}.reward-expiry-default{grid-template-columns:minmax(0,1fr) 110px auto}}
+@media(max-width:600px){.coin-admin{padding:19px 15px 22px}.coin-admin-heading{align-items:flex-start}.coin-admin-heading h2{font-size:21px}.coin-admin .coin-admin-refresh{font-size:0;padding:9px}.coin-admin .coin-admin-refresh svg{width:17px;height:17px}.coin-admin-tabs{width:100%}.coin-admin-tabs button{flex:1}.reward-expiry-default{grid-template-columns:1fr 95px;gap:12px;padding:14px}.reward-expiry-default>button{grid-column:1/-1;justify-self:start}.reward-voucher-form{padding:15px}.reward-form-heading{align-items:flex-start}.reward-random-note{font-size:0;padding:8px}.reward-random-note svg{width:16px;height:16px}.reward-voucher-fields{grid-template-columns:1fr}.reward-voucher-fields .reward-add-button{width:100%}.coin-admin .reward-filter{align-items:flex-end}.coin-admin .reward-filter label{align-items:flex-start;flex-direction:column;gap:5px}}

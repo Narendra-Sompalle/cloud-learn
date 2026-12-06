@@ -1,0 +1,320 @@
+.certification-paths-page {
+  --cert-ink: var(--color-text, #15243c);
+  --cert-muted: var(--color-secondary, #66748a);
+  --cert-line: var(--color-border, #dce3ed);
+  --cert-accent: var(--color-accent, #1989df);
+  --cert-soft: var(--color-accent-soft, #edf6ff);
+  display: grid;
+  gap: 22px;
+  width: 100%;
+  color: var(--cert-ink);
+}
+
+.cert-path-loading,
+.cert-path-empty {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  min-height: 220px;
+  align-content: center;
+  padding: 32px;
+  border: 1px solid var(--cert-line);
+  border-radius: 22px;
+  background: var(--color-surface, #fff);
+  color: var(--cert-muted);
+  text-align: center;
+  animation: cert-card-enter .45s ease both;
+}
+
+.cert-path-loading { grid-auto-flow: column; min-height: 140px; }
+.cert-path-empty h3 { margin: 3px 0 0; color: var(--cert-ink); font-size: 20px; }
+.cert-path-empty p { max-width: 430px; margin: 0; font-size: 14px; line-height: 1.6; }
+.cert-path-empty > svg { color: var(--cert-accent); }
+.cert-path-spinner { width: 18px; height: 18px; border: 2px solid var(--cert-line); border-top-color: var(--cert-accent); border-radius: 50%; animation: cert-spin .75s linear infinite; }
+
+.certification-paths-page .provider-switch {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  overflow: visible;
+  border: 0;
+  background: transparent;
+}
+
+.certification-paths-page .provider-switch > button {
+  display: grid;
+  grid-template-columns: 44px minmax(0, 1fr) 18px;
+  align-items: center;
+  justify-items: start;
+  gap: 13px;
+  min-width: 0;
+  min-height: 76px;
+  padding: 14px 17px;
+  border: 1px solid var(--cert-line);
+  border-radius: 16px;
+  background: var(--color-surface, #fff);
+  color: var(--cert-ink);
+  font-size: 15px;
+  font-weight: 700;
+  box-shadow: 0 4px 14px #243b5108;
+  transition: transform .22s ease, border-color .22s ease, background .22s ease, box-shadow .22s ease;
+}
+
+.certification-paths-page .provider-switch > button:hover { transform: translateY(-2px); border-color: color-mix(in srgb, var(--cert-accent) 42%, var(--cert-line)); box-shadow: 0 10px 24px #243b5110; }
+.certification-paths-page .provider-switch > button.selected { border-color: var(--cert-accent); background: linear-gradient(125deg, var(--color-surface, #fff), var(--cert-soft)); box-shadow: 0 0 0 3px color-mix(in srgb, var(--cert-accent) 10%, transparent), 0 8px 22px #243b5110; }
+.certification-paths-page .provider-switch > button > svg { justify-self: end; color: var(--cert-accent); }
+.certification-paths-page .provider-mark { width: 42px; height: 42px; display: grid; place-items: center; border-radius: 13px; background: var(--color-surface-muted, #f1f4f8); }
+.certification-paths-page .provider-mark .provider-logo { width: 27px; height: 27px; }
+
+.certification-paths-page .credential-view-switch {
+  width: fit-content;
+  gap: 5px;
+  margin: -3px 0 0;
+  padding: 5px;
+  border: 1px solid var(--cert-line);
+  border-radius: 13px;
+  background: var(--color-surface-muted, #f1f4f8);
+}
+
+.certification-paths-page .credential-view-switch button { min-height: 42px; padding: 10px 15px; border-radius: 9px; color: var(--cert-muted); font-size: 13px; }
+.certification-paths-page .credential-view-switch button.active { color: var(--cert-accent); }
+
+.certification-paths-page .roadmap-area-picker {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 11px;
+  margin: 0;
+}
+
+.certification-paths-page .roadmap-area-picker > button {
+  min-height: 74px;
+  padding: 14px 16px;
+  border-radius: 15px;
+  background: var(--color-surface, #fff);
+  box-shadow: 0 3px 12px #243b5107;
+  color: var(--cert-ink);
+}
+
+.certification-paths-page .roadmap-area-picker b { font-size: 14px; }
+.certification-paths-page .roadmap-area-picker small { color: var(--cert-muted); font-size: 12px; }
+.certification-paths-page .roadmap-area-picker > button.active { border-color: var(--cert-accent); background: var(--cert-soft); color: var(--cert-accent); }
+
+.certification-paths-page .roadmap-role-heading {
+  display: grid;
+  grid-template-columns: minmax(220px, 1fr) minmax(220px, 360px) auto;
+  align-items: end;
+  gap: 16px;
+  margin: 2px 0 0;
+}
+
+.certification-paths-page .roadmap-role-heading .eyebrow { margin-bottom: 7px; color: var(--cert-accent); font-size: 11px; letter-spacing: 1.2px; }
+.certification-paths-page .roadmap-role-heading h2 { margin: 0; color: var(--cert-ink); font-size: clamp(21px, 2vw, 27px); letter-spacing: -.6px; }
+.certification-paths-page .roadmap-role-heading > span { padding-bottom: 12px; color: var(--cert-muted); font-size: 13px; white-space: nowrap; }
+.certification-paths-page .roadmap-role-heading .search-field { min-height: 44px; border-radius: 12px; }
+.certification-paths-page .roadmap-role-heading .search-field input { font-size: 14px; }
+
+.certification-paths-page .roadmap-goal-picker {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 245px), 1fr));
+  gap: 12px;
+  margin: -8px 0 0;
+  padding: 2px;
+  overflow: visible;
+}
+
+.certification-paths-page .roadmap-goal-picker > button {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr) 18px;
+  min-width: 0;
+  min-height: 72px;
+  padding: 12px 15px;
+  border-radius: 15px;
+  background: var(--color-surface, #fff);
+  box-shadow: 0 4px 13px #243b5108;
+}
+
+.certification-paths-page .roadmap-goal-picker > button:hover { transform: translateY(-2px); box-shadow: 0 10px 24px #243b5112; }
+.certification-paths-page .roadmap-goal-picker > button.active { border-color: var(--cert-accent); background: linear-gradient(125deg, var(--color-surface, #fff), var(--cert-soft)); color: var(--cert-ink); }
+.certification-paths-page .goal-picker-icon { width: 40px; height: 40px; border-radius: 12px; background: var(--color-surface-muted, #f1f4f8); }
+.certification-paths-page .goal-picker-text > b { color: var(--cert-ink); font-size: 14px; white-space: normal; }
+.certification-paths-page .goal-picker-text > small { color: var(--cert-muted); font-size: 12px; white-space: normal; }
+.certification-paths-page .goal-picker-check { color: var(--cert-accent); }
+
+.certification-paths-page .roadmap-detail {
+  padding: 22px;
+  border: 1px solid var(--cert-line);
+  border-radius: 22px;
+  background: var(--color-surface, #fff);
+  box-shadow: 0 12px 32px #243b5109;
+  animation: cert-card-enter .5s cubic-bezier(.2,.75,.25,1) both;
+}
+
+.certification-paths-page .roadmap-detail-heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(150px, 220px); align-items: center; gap: 24px; margin: 0; }
+.certification-paths-page .roadmap-detail-heading .eyebrow { margin-bottom: 7px; color: var(--cert-accent); font-size: 11px; letter-spacing: 1.2px; }
+.certification-paths-page .roadmap-detail-heading h2 { margin: 0; color: var(--cert-ink); font-size: clamp(22px, 2.2vw, 30px); letter-spacing: -.7px; line-height: 1.2; }
+.certification-paths-page .roadmap-detail-heading p { max-width: 720px; margin: 8px 0 0; color: var(--cert-muted); font-size: 14px; line-height: 1.65; }
+.certification-paths-page .roadmap-completion { display: grid; grid-template-columns: auto 1fr; align-items: baseline; gap: 5px 10px; padding: 14px; border: 1px solid var(--cert-line); border-radius: 14px; background: var(--color-surface-muted, #f6f8fb); }
+.certification-paths-page .roadmap-completion b { color: var(--cert-accent); font-size: 21px; font-variant-numeric: tabular-nums; }
+.certification-paths-page .roadmap-completion > span { color: var(--cert-muted); font-size: 12px; }
+.certification-paths-page .roadmap-completion-track { grid-column: 1 / -1; height: 7px; overflow: hidden; border-radius: 9px; background: var(--cert-line); }
+.certification-paths-page .roadmap-completion-track > span { display: block; height: 100%; border-radius: inherit; background: var(--cert-accent); transition: width .6s cubic-bezier(.2,.75,.25,1); }
+
+.certification-paths-page .roadmap-map-scene { height: clamp(350px, 38vw, 440px); margin: 22px 0 18px; border-radius: 19px; }
+.certification-paths-page .map-stop-pin { width: 52px; height: 52px; font-size: 13px; }
+.certification-paths-page .map-stop-copy { max-width: 190px; padding: 9px 12px; border: 1px solid #ffffffc4; border-radius: 12px; }
+.certification-paths-page .map-stop-copy > i { font-size: 9px; }
+.certification-paths-page .map-stop-copy > .map-step-optional-tag {
+  justify-self: center;
+  width: fit-content;
+  max-width: 100%;
+  padding: 5px 9px;
+  border: 1px solid #edc866;
+  border-radius: 999px;
+  background: #fff3cf;
+  color: #704800;
+  font-size: 9px;
+  font-weight: 850;
+  letter-spacing: .45px;
+  line-height: 1.25;
+  white-space: nowrap;
+}
+.certification-paths-page .map-stop-copy > b { font-size: 14px; }
+.certification-paths-page .map-stop-copy > small { font-size: 11px; line-height: 1.4; }
+.certification-paths-page .roadmap-map-stop:focus-visible,
+.certification-paths-page .roadmap-area-picker > button:focus-visible,
+.certification-paths-page .roadmap-goal-picker > button:focus-visible,
+.certification-paths-page .provider-switch > button:focus-visible,
+.certification-paths-page .credential-view-switch button:focus-visible { outline: 3px solid color-mix(in srgb, var(--cert-accent) 45%, transparent); outline-offset: 3px; }
+.certification-paths-page .roadmap-map-scene.many-stops { display: grid; grid-template-columns: 1fr; gap: 10px; height: auto; min-height: 0; padding: 61px 24px 24px; overflow: hidden; }
+.certification-paths-page .roadmap-map-scene.many-stops .roadmap-map-svg,
+.certification-paths-page .roadmap-map-scene.many-stops .map-cloud,
+.certification-paths-page .roadmap-map-scene.many-stops .map-hill { display: none; }
+.certification-paths-page .roadmap-map-scene.many-stops::after { content: ""; position: absolute; z-index: 0; top: 85px; bottom: 45px; left: 49px; width: 3px; border-radius: 3px; background: linear-gradient(var(--cert-accent), var(--cert-line)); opacity: .55; }
+.certification-paths-page .roadmap-map-scene.many-stops .roadmap-map-stop { position: relative; z-index: 1; inset: auto !important; display: grid; grid-template-columns: 52px minmax(0, 1fr); align-items: center; justify-items: stretch; gap: 12px; width: 100%; min-width: 0; padding: 0; transform: none; text-align: left; animation-delay: calc(var(--stop-delay, 0ms) / 2); }
+.certification-paths-page .roadmap-map-scene.many-stops .roadmap-map-stop:hover { transform: translateX(3px); }
+.certification-paths-page .roadmap-map-scene.many-stops .map-stop-pin { justify-self: center; }
+.certification-paths-page .roadmap-map-scene.many-stops .map-stop-copy { justify-items: start; width: 100%; max-width: none; padding: 12px 15px; border-color: var(--cert-line); text-align: left; }
+.certification-paths-page .roadmap-step-detail { width: min(900px, 100%); min-height: 112px; grid-template-columns: 50px minmax(0, 1fr) auto; padding: 20px 22px; border-radius: 16px; }
+.certification-paths-page .roadmap-step-detail-icon { width: 46px; height: 46px; }
+.certification-paths-page .roadmap-step-detail-copy > span { font-size: 10px; }
+.certification-paths-page .roadmap-step-detail-eyebrow { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; color: var(--cert-muted); font-size: 10px; font-weight: 800; letter-spacing: .7px; }
+.certification-paths-page .roadmap-step-detail-copy h3 { margin: 6px 0; font-size: 17px; line-height: 1.4; }
+.certification-paths-page .roadmap-step-detail-copy h3 small { font-size: 13px; }
+.certification-paths-page .roadmap-step-detail-copy p { margin-bottom: 9px; font-size: 13px; line-height: 1.6; }
+.certification-paths-page .roadmap-step-detail-copy > a,
+.certification-paths-page .roadmap-step-course-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 40px;
+  margin-top: 2px;
+  padding: 9px 13px;
+  border: 1px solid var(--cert-accent);
+  border-radius: 10px;
+  background: var(--cert-accent);
+  color: #fff;
+  font: inherit;
+  font-size: 13px;
+  font-weight: 750;
+  line-height: 1.2;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.certification-paths-page .roadmap-step-detail-copy > a:hover,
+.certification-paths-page .roadmap-step-course-link:hover { transform: translateY(-1px); box-shadow: 0 6px 16px color-mix(in srgb, var(--cert-accent) 23%, transparent); }
+.certification-paths-page .roadmap-step-detail-copy > a:focus-visible,
+.certification-paths-page .roadmap-step-course-link:focus-visible { outline: 3px solid color-mix(in srgb, var(--cert-accent) 38%, transparent); outline-offset: 3px; }
+.certification-paths-page .roadmap-status { font-size: 11px; }
+.certification-paths-page .roadmap-status.optional { border: 1px solid #edc866; background: #fff3cf; color: #704800; }
+.certification-paths-page .roadmap-step-detail-eyebrow .roadmap-step-optional-label {
+  display: inline-flex;
+  width: fit-content;
+  padding: 5px 9px;
+  border: 1px solid #edc866;
+  border-radius: 999px;
+  background: #fff3cf;
+  color: #704800;
+  font-size: 10px;
+  font-weight: 850;
+  letter-spacing: .45px;
+}
+.certification-paths-page .journey-footnote { max-width: 900px; margin: -7px auto 0; color: var(--cert-muted); font-size: 12px; line-height: 1.6; text-align: center; }
+
+.certification-paths-page .microsoft-directory { padding: 22px; border: 1px solid var(--cert-line); border-radius: 20px; background: var(--color-surface, #fff); animation: cert-card-enter .4s ease both; }
+.certification-paths-page .directory-intro { align-items: center; gap: 20px; margin-bottom: 18px; }
+.certification-paths-page .directory-intro h2 { margin: 5px 0; color: var(--cert-ink); font-size: 23px; }
+.certification-paths-page .directory-intro p { margin: 0; color: var(--cert-muted); font-size: 14px; line-height: 1.5; }
+.certification-paths-page .directory-count { color: var(--cert-muted); font-size: 13px; }
+.certification-paths-page .directory-count b { color: var(--cert-ink); font-size: 22px; }
+.certification-paths-page .directory-tools { gap: 10px; margin-bottom: 14px; }
+.certification-paths-page .directory-tools .search-field,
+.certification-paths-page .directory-tools .select-field { min-height: 44px; border-radius: 11px; font-size: 13px; }
+.certification-paths-page .directory-tools .search-field { flex: 1 1 360px; }
+.certification-paths-page .directory-areas { gap: 8px; margin: 15px 0 20px; }
+.certification-paths-page .directory-areas button { padding: 8px 13px; border-radius: 999px; font-size: 12px; }
+.certification-paths-page .credential-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 13px; }
+.certification-paths-page .credential-card { min-height: 148px; align-self: start; padding: 16px; border: 1px solid var(--cert-line); border-radius: 15px; background: var(--color-surface, #fff); animation: cert-card-enter .38s ease both; animation-delay: calc(var(--card-order, 0) * 35ms); }
+.certification-paths-page .credential-card-top { margin-bottom: 10px; }
+.certification-paths-page .exam-code { font-size: 11px; }
+.certification-paths-page .credential-card h5 { margin: 0 0 10px; color: var(--cert-ink); font-size: 15px; line-height: 1.45; }
+.certification-paths-page .credential-status { align-self: flex-start; margin: 0; padding: 5px 8px; border-radius: 999px; background: #f1f6fa; font-size: 10px; }
+.certification-paths-page .credential-card a,.certification-paths-page .credential-course-action { margin-top: 10px; font-size: 11px; }
+.certification-paths-page .credential-course-action { display: inline-flex; align-items: center; align-self: flex-start; gap: 7px; padding: 8px 10px; border: 1px solid #cfe4f3; border-radius: 8px; background: #f4faff; color: #187ab7; font: inherit; font-size: 11px; font-weight: 700; cursor: pointer; }
+.certification-paths-page .credential-course-action:hover { border-color: #8fc6e8; background: #eaf6ff; }
+.certification-paths-page .credential-course-action:focus-visible { outline: 3px solid #d9efff; outline-offset: 2px; }
+.certification-paths-page .aws-roadmaps { margin-top: 25px; }
+.certification-paths-page .aws-roadmap-grid { grid-template-columns: repeat(auto-fit, minmax(min(100%, 260px), 1fr)); gap: 12px; }
+.certification-paths-page .aws-roadmap-card { padding: 17px; border-radius: 15px; }
+.certification-paths-page .aws-roadmap-card h3 { font-size: 15px; }
+.certification-paths-page .aws-roadmap-card li { font-size: 13px; line-height: 1.5; }
+
+@keyframes cert-card-enter { from { opacity: 0; transform: translateY(12px); } to { opacity: 1; transform: translateY(0); } }
+@keyframes cert-spin { to { transform: rotate(360deg); } }
+@media (max-width: 760px) {
+  .certification-paths-page { gap: 17px; }
+  .certification-paths-page .provider-switch { gap: 8px; }
+  .certification-paths-page .provider-switch > button { grid-template-columns: 36px minmax(0, 1fr); min-height: 70px; gap: 8px; padding: 10px; font-size: 13px; }
+  .certification-paths-page .provider-mark { width: 34px; height: 34px; border-radius: 10px; }
+  .certification-paths-page .provider-mark .provider-logo { width: 23px; height: 23px; }
+  .certification-paths-page .provider-switch > button > svg { display: none; }
+  .certification-paths-page .roadmap-role-heading { grid-template-columns: minmax(0, 1fr) auto; align-items: center; }
+  .certification-paths-page .roadmap-role-heading .search-field { grid-column: 1 / -1; grid-row: 2; }
+  .certification-paths-page .roadmap-role-heading > span { grid-column: 2; grid-row: 1; padding: 0; }
+  .certification-paths-page .roadmap-goal-picker { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .certification-paths-page .roadmap-detail { padding: 16px; }
+  .certification-paths-page .roadmap-detail-heading { grid-template-columns: 1fr; gap: 14px; }
+  .certification-paths-page .roadmap-completion { grid-template-columns: auto 1fr; max-width: none; }
+  .certification-paths-page .roadmap-map-scene { height: 360px; }
+  .certification-paths-page .roadmap-step-detail { grid-template-columns: 42px minmax(0, 1fr); padding: 15px; }
+  .certification-paths-page .roadmap-step-detail-action { grid-column: 2; justify-items: start; }
+}
+@media (max-width: 520px) {
+  .certification-paths-page { gap: 14px; }
+  .certification-paths-page .provider-switch { grid-template-columns: 1fr; }
+  .certification-paths-page .provider-switch > button { min-height: 56px; grid-template-columns: 36px minmax(0, 1fr) 18px; }
+  .certification-paths-page .provider-switch > button > svg { display: block; }
+  .certification-paths-page .credential-view-switch { display: grid; grid-template-columns: 1fr 1fr; width: 100%; }
+  .certification-paths-page .credential-view-switch button { justify-content: center; white-space: normal; text-align: center; font-size: 12px; }
+  .certification-paths-page .roadmap-area-picker { grid-template-columns: 1fr; }
+  .certification-paths-page .roadmap-goal-picker { grid-template-columns: 1fr; }
+  .certification-paths-page .roadmap-role-heading { grid-template-columns: 1fr; }
+  .certification-paths-page .roadmap-role-heading .search-field,
+  .certification-paths-page .roadmap-role-heading > span { grid-column: 1; grid-row: auto; }
+  .certification-paths-page .roadmap-role-heading > span { margin-top: -8px; }
+  .certification-paths-page .roadmap-map-scene { height: 330px; margin: 16px 0; border-radius: 15px; }
+  .certification-paths-page .map-stop-pin { width: 40px; height: 40px; border-width: 3px; font-size: 11px; }
+  .certification-paths-page .map-stop-copy { max-width: 118px; padding: 6px 8px; }
+  .certification-paths-page .map-stop-copy > i { font-size: 7px; }
+.certification-paths-page .map-stop-copy > .map-step-optional-tag { padding: 3px 6px; font-size: 7px; letter-spacing: .2px; }
+  .certification-paths-page .map-stop-copy > b { font-size: 11px; }
+  .certification-paths-page .map-stop-copy > small { font-size: 9px; }
+  .certification-paths-page .roadmap-step-detail-copy h3 { font-size: 15px; }
+  .certification-paths-page .roadmap-step-detail-copy p { font-size: 12px; }
+  .certification-paths-page .microsoft-directory { padding: 16px; }
+  .certification-paths-page .directory-intro { flex-direction: column; align-items: flex-start; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .certification-paths-page *, .certification-paths-page *::before, .certification-paths-page *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; scroll-behavior: auto !important; transition-duration: .01ms !important; }
+}

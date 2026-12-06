@@ -1,0 +1,86 @@
+const fs=require('node:fs'),path=require('node:path'),os=require('node:os')
+module.exports=async ({command,evaluate,waitFor,navigate,fill,click,api,check,delay})=>{
+  const node=selector=>`[...document.querySelectorAll(${JSON.stringify(selector)})].find(n=>n.getClientRects().length&&getComputedStyle(n).visibility!=='hidden')`
+  const matrix=selector=>`getComputedStyle(${node(selector)}).transform`
+  const frameDir=fs.mkdtempSync(path.join(os.tmpdir(),'mobile-motion-frames-')),frames=[]
+  const capture=async(name,record=false)=>{
+    const clip=await evaluate(`(()=>{const r=document.querySelector('[data-testid="mobile-app-frame"]').getBoundingClientRect();return{x:r.x,y:r.y,width:r.width,height:Math.min(r.height,innerHeight),scale:1};})()`)
+    const result=await command('Page.captureScreenshot',{format:'png',clip})
+    const file=record?path.join(frameDir,`${String(frames.length).padStart(3,'0')}.png`):path.join(os.tmpdir(),`mobile-motion-${name}.png`)
+    fs.writeFileSync(file,Buffer.from(result.data,'base64'))
+    if(record)frames.push({file,time:Date.now()})
+  }
+  await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'no-preference'}]})
+  await navigate('/learn','My learning')
+  await waitFor('learning mascot',`Boolean(${node('[data-testid="floating-mascot"]')})`)
+  await delay(500)
+  const first=await evaluate(matrix('[data-testid="floating-mascot"]'));await delay(450)
+  check('learning mascot moves when its screen is visible',first!==await evaluate(matrix('[data-testid="floating-mascot"]')))
+  await capture('learn')
+  await click('Practice','tab');await waitFor('practice hub',"location.pathname==='/practice'&&document.body.innerText.includes('Build confidence')")
+  await delay(600)
+  check('hidden learning mascot stops while practice is active',await evaluate(`(()=>{const nodes=[...document.querySelectorAll('[data-testid="floating-mascot"]')].filter(n=>getComputedStyle(n).visibility==='hidden');return nodes.every(n=>['none','matrix(1, 0, 0, 1, 0, 0)'].includes(getComputedStyle(n).transform));})()`))
+  await capture('practice')
+  const target='[role="button"][aria-label="Practice Tests"]'
+  const point=await evaluate(`(()=>{const r=(${node(target)}).getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2};})()`)
+  await capture('',true)
+  await command('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...point})
+  await delay(120)
+  const pressState=await evaluate(`({path:location.pathname,transform:${matrix(target)}})`)
+  fs.writeFileSync(path.join(os.tmpdir(),'mobile-motion-press-state.json'),JSON.stringify(pressState))
+  check('real touch compresses a card without navigating before release',pressState.path==='/practice'&&pressState.transform!=='none'&&Number(pressState.transform.split('(')[1].split(',')[0])<.99)
+  await capture('',true)
+  await command('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...point})
+  for(let i=0;i<9;i++){await capture('',true);await delay(45)}
+  await waitFor('practice tests route',"location.pathname==='/practice-tests'&&document.body.innerText.includes('[Synthetic demo] Test exam')")
+  check('card release routes immediately to the existing test catalog',true)
+  await capture('practice-tests')
+  await click('Back to Practice')
+  for(let i=0;i<7;i++){await capture('',true);await delay(45)}
+  await waitFor('practice return',"location.pathname==='/practice'")
+  await delay(400);await capture('',true)
+  fs.writeFileSync(path.join(os.tmpdir(),'mobile-motion-frames.json'),JSON.stringify(frames))
+  await click('Profile','tab');await waitFor('profile overview',"document.body.innerText.includes('Your learning at a glance')")
+  await delay(500)
+  await capture('profile')
+  await click('Settings','tab');await waitFor('profile settings',"document.body.innerText.includes('Account security')")
+  await waitFor('profile tab entrance finishes',`getComputedStyle(${node('[data-testid="profile-section-motion"]')}).opacity==='1'`)
+  await fill('Weekly target minutes','250')
+  const stable=await evaluate(`(()=>{const n=${node('[data-testid="profile-section-motion"]')},s=getComputedStyle(n);return s.opacity==='1'&&s.transform==='matrix(1, 0, 0, 1, 0, 0)';})()`)
+  check('typing in settings preserves the draft without replaying the panel entrance',stable&&await evaluate(`(${node('[aria-label="Weekly target minutes"]')}).value==='250'`))
+  await capture('profile-settings')
+  await navigate('/path/aws-learning','AWS learning path');await delay(600)
+  const pulse='[data-testid^="learning-node-"]'
+  const pulses=await evaluate(`(()=>{const nodes=[...document.querySelectorAll('${pulse}')];return nodes.map(n=>getComputedStyle(n).transform);})()`)
+  await delay(400)
+  check('available roadmap lesson has a gentle highlight',await evaluate(`JSON.stringify([...document.querySelectorAll('${pulse}')].map(n=>getComputedStyle(n).transform))!==${JSON.stringify(JSON.stringify(pulses))}`))
+  await capture('path')
+  await command('Emulation.setEmulatedMedia',{features:[{name:'prefers-reduced-motion',value:'reduce'}]})
+  await delay(350)
+  check('Reduce Motion stops roadmap highlights',await evaluate(`([...document.querySelectorAll('${pulse}')]).every(n=>['none','matrix(1, 0, 0, 1, 0, 0)'].includes(getComputedStyle(n).transform))`))
+  await navigate('/practice','Build confidence');await delay(450)
+  const still=await evaluate(matrix('[data-testid="floating-mascot"]'));await delay(350)
+  check('Reduce Motion stops decorative movement on practice',still===await evaluate(matrix('[data-testid="floating-mascot"]')))
+  const stillPoint=await evaluate(`(()=>{const r=(${node(target)}).getBoundingClientRect();return{x:r.left+r.width/2,y:r.top+r.height/2};})()`)
+  await command('Input.dispatchMouseEvent',{type:'mousePressed',button:'left',clickCount:1,...stillPoint});await delay(120)
+  check('Reduce Motion keeps touch feedback stationary',await evaluate(`['none','matrix(1, 0, 0, 1, 0, 0)'].includes(${matrix(target)})`))
+  await command('Input.dispatchMouseEvent',{type:'mouseReleased',button:'left',clickCount:1,...stillPoint})
+  await waitFor('reduced motion action still works',"location.pathname==='/practice-tests'")
+  check('Reduce Motion preserves navigation and actions',true)
+  await command('Emulation.setEmulatedMedia',{features:[]})
+  const pages=[['community','/discussions','Community'],['leaderboard','/leaderboard','Leaderboard']]
+  for(const width of [320,390,1440]){
+    await command('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:true})
+    for(const [name,route,marker] of pages){
+      await navigate(route,marker);await delay(650)
+      check(`${name} animation settles within the ${width}px canvas`,await evaluate(`document.documentElement.scrollWidth<=innerWidth&&[...document.querySelectorAll('[data-testid="screen-transition"]')].filter(n=>getComputedStyle(n).visibility!=='hidden').every(n=>getComputedStyle(n).opacity==='1')`))
+      if(width===390)await capture(name)
+    }
+  }
+  await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true})
+  await api('/api/v1/auth/logout',{method:'POST'})
+  await navigate('/','Learn a skill. Build your')
+  await delay(500)
+  check('public robot artwork keeps its full layout inside the floating animation',await evaluate(`(()=>{const art=document.querySelector('[aria-label="A friendly robot helping with lessons and quizzes"] svg'),r=art?.getBoundingClientRect();return r&&r.width>150&&r.height>100;})()`))
+  await capture('public-home')
+}

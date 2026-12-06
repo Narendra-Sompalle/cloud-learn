@@ -1,0 +1,73 @@
+const fs = require('node:fs')
+const os = require('node:os')
+const path = require('node:path')
+
+module.exports = async ({command,evaluate,waitFor,navigate,fill,click,api,check,delay,login}) => {
+  const visible = selector => `[...document.querySelectorAll(${JSON.stringify(selector)})].find(n=>n.getClientRects().length&&getComputedStyle(n).visibility!=='hidden')`
+  const node = id => visible(`[data-testid="${id}"]`)
+  const shot = async name => {const image=await command('Page.captureScreenshot',{format:'png'});fs.writeFileSync(path.join(os.tmpdir(),`mobile-lesson-${name}.png`),Buffer.from(image.data,'base64'))}
+  const me=await api('/api/v1/auth/me'), learner=`/api/v1/learners/${me.data.learner_id}`
+  const clip=await evaluate(`new Promise((resolve,reject)=>{const canvas=document.createElement('canvas');canvas.width=320;canvas.height=180;const context=canvas.getContext('2d'),stream=canvas.captureStream(12),chunks=[];const recorder=new MediaRecorder(stream,{mimeType:'video/webm;codecs=vp8'});let frame=0;const paint=()=>{context.fillStyle=frame++%2?'#25446b':'#2e95df';context.fillRect(0,0,320,180);context.fillStyle='white';context.font='22px sans-serif';context.fillText('Cloud Learning',75,90)};paint();const timer=setInterval(paint,80);recorder.ondataavailable=e=>chunks.push(e.data);recorder.onerror=e=>{clearInterval(timer);reject(Error('Test video recorder failed'))};recorder.onstop=()=>{clearInterval(timer);stream.getTracks().forEach(t=>t.stop());const reader=new FileReader();reader.onload=()=>resolve(reader.result);reader.readAsDataURL(new Blob(chunks,{type:'video/webm'}))};recorder.start();setTimeout(()=>recorder.stop(),1200)})`)
+  check('isolated backend receives a locally recorded playable lesson clip',(await api('/api/v1/__mobile_integration__/lesson-video',{method:'POST',body:JSON.stringify({uri:clip})})).data.video_ready===true)
+  await navigate('/lesson/aws-learning/practice-topic-0','Cloud computing gives you computing resources')
+  await waitFor('reading progress saved',"document.body.innerText.includes('PROGRESS SYNCED')")
+  check('full published article is readable without step navigation',await evaluate("document.body.innerText.includes('One continuous article reaches this final reading section')&&!document.body.innerText.includes('Step 1 of')&&!document.body.innerText.includes('The idea')"))
+  check('native article preserves headings, table and code',await evaluate("document.body.innerText.includes('Compare your options')&&document.body.innerText.includes('Manage your guest operating system')&&document.body.innerText.includes('const service =')"))
+  check('reading only records learning, never mastery',(await api(`${learner}/progress`)).data.topic_status['aws-learning:practice-topic-0']==='learning')
+  check('quiz is available directly and main tabs are hidden',await evaluate("Boolean(document.querySelector('[aria-label=\"Take topic quiz\"]'))&&!document.querySelector('[role=\"tablist\"]')"))
+  for(const width of [320,390,768]) {
+    await command('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:true});await delay(300)
+    check(`reading article fits ${width}px without page overflow`,await evaluate(`document.documentElement.scrollWidth<=innerWidth&&${node('lesson-reading-scroll')}.scrollWidth<=${node('lesson-reading-scroll')}.clientWidth+2`))
+    check(`bot floats above the quiz at ${width}px`,await evaluate(`${node('study-bot-launcher')}.getBoundingClientRect().bottom<=${visible('[aria-label="Take topic quiz"]')}.getBoundingClientRect().top`))
+    if(width===390) await shot('reader-390')
+  }
+  await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true})
+  await delay(300)
+  if(await evaluate("Boolean(document.querySelector('[aria-label=\"Unsave lesson\"]'))")) {await click('Unsave lesson');await waitFor('bookmark reset',"Boolean(document.querySelector('[aria-label=\"Save lesson\"]'))")}
+  await click('Save lesson');await waitFor('saved bookmark',"Boolean(document.querySelector('[aria-label=\"Unsave lesson\"]'))")
+  check('bookmark persists through the existing learner API',(await api(`${learner}/saved-topics`)).data.some(row=>row.topic_id==='practice-topic-0'))
+  await evaluate(`(()=>{const s=${node('lesson-reading-scroll')};s.scrollTop=s.scrollHeight})()`);await delay(250)
+  await waitFor('reading progress reaches the end',"document.querySelector('[aria-label=\"Reading progress\"]').getAttribute('aria-valuenow')==='100'")
+  check('scrolling the article advances reading progress',true)
+  await evaluate("document.querySelector('[aria-label=\"Play Cloud lesson clip\"]').scrollIntoView({block:'center'})")
+  await delay(150)
+  const play=await evaluate("(()=>{const r=document.querySelector('[aria-label=\"Play Cloud lesson clip\"]').getBoundingClientRect();return {x:r.x+r.width/2,y:r.y+r.height/2}})()")
+  await command('Input.dispatchMouseEvent',{type:'mousePressed',...play,button:'left',clickCount:1});await command('Input.dispatchMouseEvent',{type:'mouseReleased',...play,button:'left',clickCount:1})
+  await waitFor('video actually plays',"Boolean([...document.querySelectorAll('video')].find(v=>v.currentTime>0&&v.videoWidth>0&&!v.paused))")
+  check('embedded lesson video decodes and plays inside the article',true)
+  await shot('video-390')
+  const before=(await api(`${learner}/ai-usage`)).data.total_tokens_remaining
+  await click('Show a real-world example')
+  await waitFor('bot streamed answer',"document.body.innerText.includes('Integration tutor answer:')&&!document.querySelector('[aria-label=\"Stop response\"]')")
+  check('study help opens the topic-specific example in the bot',await evaluate("document.body.innerText.includes('Give me one clear real-world example of “Practice topic 0”')"))
+  check('opening the study bot pauses lesson video',await evaluate("[...document.querySelectorAll('video')].every(v=>v.paused)"))
+  check('bot usage is charged by the existing backend',(await api(`${learner}/ai-usage`)).data.total_tokens_remaining<before)
+  await shot('bot-390')
+  for(const width of [320,390,768]) {
+    await command('Emulation.setDeviceMetricsOverride',{width,height:844,deviceScaleFactor:1,mobile:true});await delay(250)
+    check(`chat sheet and composer fit ${width}px`,await evaluate(`(()=>{const p=${node('study-bot-sheet')}.getBoundingClientRect(),c=${visible('[aria-label="Ask about this lesson"]')}.getBoundingClientRect();return p.left>=0&&p.right<=innerWidth&&p.top>=0&&p.bottom<=innerHeight&&c.left>=p.left&&c.right<=p.right&&c.bottom<=p.bottom})()`))
+  }
+  await command('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true})
+  await fill('Ask about this lesson','How do I choose a cloud service?')
+  const tokens=(await api(`${learner}/ai-usage`)).data.total_tokens_remaining
+  await click('Minimize study bot');await waitFor('bot minimized',`Boolean(${node('study-bot-launcher')})`)
+  check('minimizing returns to the same reading position',await evaluate(`${node('lesson-reading-scroll')}.scrollTop>100`))
+  await click('Open study bot');await waitFor('draft restored',"document.querySelector('[aria-label=\"Ask about this lesson\"]')?.value==='How do I choose a cloud service?'")
+  await delay(300)
+  check('reopening keeps conversation and does not regenerate',(await api(`${learner}/ai-usage`)).data.total_tokens_remaining===tokens&&await evaluate("document.body.innerText.includes('Integration tutor answer:')"))
+  await waitFor('send ready',"document.querySelector('[aria-label=\"Send message\"]')?.getAttribute('aria-disabled')!=='true'")
+  await click('Send message');await waitFor('follow-up answer',"[...document.querySelectorAll('[data-testid=\"study-bot-messages\"]')].find(n=>n.getClientRects().length)?.innerText.split('Integration tutor answer:').length===3&&!document.querySelector('[aria-label=\"Stop response\"]')")
+  check('custom question streams a follow-up answer',(await api(`${learner}/ai-usage`)).data.total_tokens_remaining<tokens)
+  await waitFor('billing prompt ready',"[...document.querySelectorAll('[role=button]')].some(n=>n.textContent==='How billing works'&&n.getAttribute('aria-disabled')!=='true')")
+  await click('How billing works');await waitFor('billing answer',"document.body.innerText.includes('Explain how billing works for “Practice topic 0”')&&!document.querySelector('[aria-label=\"Stop response\"]')")
+  check('bot includes the same billing quick prompt as web',true)
+  await command('Input.dispatchKeyEvent',{type:'keyDown',key:'Escape',code:'Escape'});await command('Input.dispatchKeyEvent',{type:'keyUp',key:'Escape',code:'Escape'})
+  await waitFor('escape minimizes modal',`Boolean(${node('study-bot-launcher')})`)
+  check('system dismissal returns to lesson reading',true)
+  await click('Take topic quiz');await waitFor('topic quiz route',"location.pathname==='/quiz/aws-learning/practice-topic-0'&&document.body.innerText.includes('Correct integration answer')")
+  check('continuous reader still opens the real topic quiz',true)
+  await api('/api/v1/auth/logout',{method:'POST'});await login('b');await waitFor('account B signed in',"!document.querySelector('[aria-label=\"Password\"]')")
+  await navigate('/lesson/aws-learning/practice-topic-0','Cloud computing gives you computing resources')
+  await click('Open study bot');await waitFor('fresh account bot answer',"document.body.innerText.includes('Integration tutor answer:')&&!document.querySelector('[aria-label=\"Stop response\"]')")
+  check('another account has no previous conversation or draft',await evaluate("!document.body.innerText.includes('How do I choose a cloud service?')&&!document.body.innerText.includes('Give me one clear real-world example')&&document.querySelector('[aria-label=\"Ask about this lesson\"]').value===''"))
+}
