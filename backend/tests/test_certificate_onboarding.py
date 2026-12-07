@@ -1,25 +1,31 @@
+import asyncio
 import json
 import uuid
+from base64 import b64decode
+from io import BytesIO
 from pathlib import Path
 
 import pytest
-from fastapi import HTTPException
+from fastapi import HTTPException, UploadFile
 from sqlalchemy import event, func, select
 from sqlalchemy.exc import IntegrityError
 from starlette.requests import Request
+from starlette.datastructures import Headers
 
 from app import models as m
 from app.main import app
 from app.services.certificate_onboarding import onboard_certificate, parse_metadata
 from app.services.auth import get_current_auth_session, require_admin
 from app.api.dependencies import topic_detail
-from app.api.routes.catalog import learning_catalog
+from app.api.routes.assets import course_image, upload_asset
+from app.api.routes.catalog import learning_catalog, public_learning_catalog
 from app.api.routes.content import update_topic_content_status
 from app.core.config import settings
 from app.services.lesson_html import sanitize_lesson_html
 
 
 PDF_BYTES = (Path(__file__).parent / "fixtures" / "cloud-concepts.pdf").read_bytes()
+PNG_BYTES = b64decode("iVBORw0KGgoAAAANSUhEUgAAAAEAAAABCAYAAAAfFcSJAAAACklEQVR4nGNgAAAAAgABSK+kcQAAAABJRU5ErkJggg==")
 
 
 def _seed(db):
@@ -116,6 +122,55 @@ def _html_payload(seed):
         "duration_minutes": 15,
     }]
     return payload
+
+
+def test_onboarded_cover_is_served_from_the_database(db_factory, monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "storage_local_dir", str(tmp_path))
+    with db_factory() as db:
+        payload = _html_payload(_seed(db))
+        payload.update(cover_image_file_part="cover_image", cover_image_mime_type="image/png")
+        result = onboard_certificate(
+            db, parse_metadata(json.dumps(payload)),
+            {"html_0": b"<h1>HTML Foundations</h1>", "cover_image": PNG_BYTES},
+            method="POST", idempotency_key="onboard-persistent-cover",
+        )
+        asset_id = db.scalar(select(m.CertificationAsset.id).where(
+            m.CertificationAsset.certification_path_id == result.path_id,
+        ))
+
+    with db_factory() as db:
+        image_url = f"/api/v1/course-assets/{asset_id}"
+        path = next(item for item in learning_catalog(None, db)["paths"] if item["id"] == result.path_id)
+        assert path["assets"][0]["public_url"] == image_url
+        public_path = next(item for item in public_learning_catalog(db)["items"] if item["id"] == result.path_id)
+        assert public_path["image_url"] == image_url
+        response = course_image(asset_id, db)
+        assert response.body == PNG_BYTES
+        assert response.media_type == "image/png"
+        assert not list(tmp_path.iterdir())
+
+
+def test_upload_course_cover_replaces_missing_legacy_image(db_factory, monkeypatch, tmp_path):
+    monkeypatch.setattr(settings, "storage_local_dir", str(tmp_path))
+    monkeypatch.setattr(settings, "storage_public_base_url", "/media")
+    with db_factory() as db:
+        seed = _seed(db)
+        path_id = seed["path"].id
+        legacy = m.CertificationAsset(certification_path_id=path_id, asset_type="cover", storage_provider="local",
+                                     storage_key="missing.png", mime_type="image/png", alt_text="Old logo", is_primary=True)
+        db.add(legacy)
+        db.commit()
+        legacy_id = legacy.id
+        assert learning_catalog(None, db)["paths"][0]["assets"][0]["public_url"] == "/media/missing.png"
+
+        file = UploadFile(BytesIO(PNG_BYTES), filename="course.png", headers=Headers({"Content-Type": "image/png"}))
+        uploaded = asyncio.run(upload_asset(path_id, "cover", "New logo", file, db, None))
+
+    with db_factory() as db:
+        assert db.get(m.CertificationAsset, legacy_id) is None
+        assert db.get(m.Topic, "cloud-concepts") is not None
+        assert learning_catalog(None, db)["paths"][0]["assets"][0]["public_url"] == uploaded["public_url"]
+        assert course_image(uuid.UUID(uploaded["id"]), db).body == PNG_BYTES
 
 
 def test_successful_onboarding_persists_each_content_type_and_keeps_pdf_as_text(db_factory):

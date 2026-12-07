@@ -355,6 +355,7 @@ class CertificationAsset(Base):
     storage_provider: Mapped[str] = mapped_column(String(40), nullable=False)
     storage_key: Mapped[str] = mapped_column(Text, nullable=False)
     public_url: Mapped[str | None] = mapped_column(Text)
+    content: Mapped[bytes | None] = mapped_column(LargeBinary, deferred=True)
     mime_type: Mapped[str] = mapped_column(Text, nullable=False)
     alt_text: Mapped[str] = mapped_column(Text, nullable=False)
     is_primary: Mapped[bool] = mapped_column(Boolean, default=False)

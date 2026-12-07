@@ -14,7 +14,7 @@ from sqlalchemy.orm import Session
 
 from app import models as m
 from app.core.config import settings
-from app.infrastructure.storage import get_storage
+from app.services.course_assets import remove_replaced_course_files, save_course_image
 from app.schemas.onboarding import (
     CertificateOnboardMetadata,
     CertificateOnboardResponse,
@@ -503,8 +503,7 @@ def onboard_certificate(
                 "metadata.learning_topics": "Combine the lesson into one HTML file per topic"
             })
 
-    uploaded_asset_keys: list[str] = []
-    replaced_cover_assets: list[m.CertificationAsset] = []
+    replaced_cover_files: list[str] = []
     try:
         if category is None:
             category = m.CredentialCategory(provider_id=cert.provider_id, area=cert.area, level=cert.level, position=0)
@@ -1028,29 +1027,10 @@ def onboard_certificate(
 
             cover_bytes = files.get(metadata.cover_image_file_part) if metadata.cover_image_file_part else None
             if cover_bytes:
-                replaced_cover_assets = db.scalars(select(m.CertificationAsset).where(
-                    m.CertificationAsset.certification_path_id == course_path.id,
-                    m.CertificationAsset.asset_type == "cover",
-                )).all()
-                image_extension = {"image/png": ".png", "image/jpeg": ".jpg", "image/webp": ".webp"}[metadata.cover_image_mime_type]
-                storage_key = f"certifications/{course_path.id}/cover/{uuid.uuid4().hex}{image_extension}"
-                public_url = get_storage().put(storage_key, cover_bytes, metadata.cover_image_mime_type)
-                uploaded_asset_keys.append(storage_key)
-                db.query(m.CertificationAsset).filter(
-                    m.CertificationAsset.certification_path_id == course_path.id
-                ).update({"is_primary": False})
-                db.add(m.CertificationAsset(
-                    certification_path_id=course_path.id,
-                    asset_type="cover",
-                    storage_provider=settings.storage_provider,
-                    storage_key=storage_key,
-                    public_url=public_url,
-                    mime_type=metadata.cover_image_mime_type,
-                    alt_text=(metadata.cover_image_alt or f"{cert.name} learning path cover").strip(),
-                    is_primary=True,
-                ))
-                for old_asset in replaced_cover_assets:
-                    db.delete(old_asset)
+                _, replaced_cover_files = save_course_image(
+                    db, course_path.id, "cover", cover_bytes, metadata.cover_image_mime_type,
+                    (metadata.cover_image_alt or f"{cert.name} learning path cover").strip(),
+                )
 
         response = CertificateOnboardResponse(
             certificate_id=current_credential.id,
@@ -1069,28 +1049,10 @@ def onboard_certificate(
             response_json=response.model_dump(mode="json"),
         ))
         db.commit()
-        for old_asset in replaced_cover_assets:
-            try:
-                get_storage().delete(old_asset.storage_key)
-            except Exception:
-                # A stale object can be cleaned up later; keep the committed replacement available.
-                pass
+        remove_replaced_course_files(replaced_cover_files)
         return response
-    except HTTPException:
-        db.rollback()
-        for storage_key in uploaded_asset_keys:
-            try:
-                get_storage().delete(storage_key)
-            except Exception:
-                pass
-        raise
     except IntegrityError as exc:
         db.rollback()
-        for storage_key in uploaded_asset_keys:
-            try:
-                get_storage().delete(storage_key)
-            except Exception:
-                pass
         original = getattr(exc, "orig", None)
         diagnostic = getattr(original, "diag", None)
         constraint_name = getattr(diagnostic, "constraint_name", None)
@@ -1100,11 +1062,6 @@ def onboard_certificate(
         _error(409, "onboarding_conflict", "Onboarding conflicts with existing data; no changes were saved", details)
     except Exception:
         db.rollback()
-        for storage_key in uploaded_asset_keys:
-            try:
-                get_storage().delete(storage_key)
-            except Exception:
-                pass
         raise
 
 

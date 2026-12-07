@@ -8,7 +8,7 @@ from app import models as m
 from app.database.session import get_db
 from app.api.routes.quiz_challenges import current_learner
 from app.api.dependencies import page, topic_detail
-from app.infrastructure.storage import local_object_url
+from app.services.course_assets import asset_url
 from app.services.roadmap_links import roadmap_step_credential_id
 from app.schemas.responses import (
     CredentialDirectoryResponse,
@@ -21,12 +21,6 @@ from app.schemas.responses import (
 )
 
 router = APIRouter()
-
-
-def _asset_url(asset: m.CertificationAsset) -> str | None:
-    if asset.storage_provider == "local":
-        return local_object_url(asset.storage_key)
-    return asset.public_url
 
 
 def _expired_credential_condition(as_of):
@@ -104,7 +98,7 @@ def learning_catalog(actor=Depends(current_learner), db: Session = Depends(get_d
             {
                 "id": str(asset.id),
                 "asset_type": asset.asset_type,
-                "public_url": _asset_url(asset),
+                "public_url": asset_url(asset),
                 "alt_text": asset.alt_text,
                 "is_primary": asset.is_primary,
                 "mime_type": asset.mime_type,
@@ -152,7 +146,7 @@ def public_learning_catalog(db: Session = Depends(get_db)):
     return {'items': [{'id': path.id, 'provider': provider, 'name': path.name,
         'level': path.level, 'hours': path.estimated_hours, 'description': path.description,
         'topic_count': count,
-        'image_url': _asset_url(cover_by_path[path.id]) if path.id in cover_by_path else None,
+        'image_url': asset_url(cover_by_path[path.id]) if path.id in cover_by_path else None,
         'image_alt': cover_by_path[path.id].alt_text if path.id in cover_by_path else path.name,
         'credentials': credentials_by_path.get(path.id, [])}
         for path, provider, count in paths]}

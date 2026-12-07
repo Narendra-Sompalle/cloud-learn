@@ -1163,7 +1163,7 @@ async def _onboard_request_files(request: Request, metadata: CertificateOnboardM
         upload_limit = settings.max_logo_bytes if cover_image else settings.max_certificate_onboarding_bytes
         data = await value.read(upload_limit + 1)
         total += len(data)
-        if len(data) > upload_limit or total > upload_limit:
+        if len(data) > upload_limit or total > settings.max_certificate_onboarding_bytes:
             field = f"metadata.learning_topics.{html_index}.file_part" if html_index is not None else f"metadata.pdf_sources.{pdf_index}.file_part" if pdf_index is not None else f"files.{name}"
             raise HTTPException(413, detail={"code": "request_too_large", "message": "Uploaded content files exceed the configured request size", "details": {field: "Reduce the file size"}})
         if cover_image and not validate_image(data, metadata.cover_image_mime_type or ""):

@@ -101,6 +101,7 @@ def db_factory():
         m.CertificationPath.__table__,
         m.Topic.__table__,
         m.TopicTerm.__table__,
+        m.TopicMedia.__table__,
         m.DocumentationLink.__table__,
         m.PathTopic.__table__,
         m.CertificationAsset.__table__,

@@ -20,9 +20,15 @@ async def request_limit(request: Request, call_next):
         request.url.path.startswith("/api/v1/content/certificates/")
         and request.url.path.endswith("/onboard")
     )
+    is_course_image_upload = (
+        request.method == "POST"
+        and request.url.path.startswith("/api/v1/content/paths/")
+        and request.url.path.endswith("/assets")
+    )
     limit = (
         settings.max_certificate_zip_bytes if is_zip_inspection
         else settings.max_certificate_onboarding_bytes if is_certificate_submission
+        else settings.max_logo_bytes + 64 * 1024 if is_course_image_upload
         else settings.max_request_bytes
     )
     if content_length and int(content_length) > limit:
