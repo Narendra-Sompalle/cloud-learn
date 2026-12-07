@@ -1,17 +1,22 @@
+import json
+import re
 from datetime import datetime, timedelta, timezone
 from unittest.mock import patch
 from uuid import uuid4
 
+import httpx
 import pytest
 from fastapi import BackgroundTasks, HTTPException
 from fastapi import Response
 from fastapi.responses import JSONResponse
+from pydantic import SecretStr
 from starlette.requests import Request
 from sqlalchemy import select
 
 from app import models as m
 from app.api.dependencies import require_owned_learner_request
 from app.api.routes.auth import login, logout, me, register, verify_signup
+from app.core.config import settings
 from app.schemas.auth import CredentialsRequest, EmailSignupResponse, RegisterRequest, TERMS_VERSION, VerifyEmailSignupRequest
 from app.services.auth import get_current_auth_session, verify_password
 from app.api.middleware import protect_cookie_writes
@@ -107,6 +112,51 @@ def test_register_rejects_duplicate_email_and_login_is_generic(db_factory):
                   _request(), Response(), db)
         assert unknown_email.value.status_code == 401
         assert wrong_password.value.detail == unknown_email.value.detail
+
+
+@pytest.mark.parametrize("provider_status", [201, 429])
+def test_brevo_delivers_signup_code_before_account_creation(db_factory, monkeypatch, provider_status):
+    monkeypatch.setattr(settings, "brevo_api_key", SecretStr("test-api-key"))
+    monkeypatch.setattr(settings, "brevo_from_email", "sender@example.com")
+    form = RegisterRequest(email="learner@example.com", password="long test password",
+                           display_name="Test Learner", accepted_terms=True, terms_version=TERMS_VERSION)
+    codes = []
+
+    def handle_email(request):
+        assert request.method == "POST"
+        assert str(request.url) == "https://api.brevo.com/v3/smtp/email"
+        assert request.headers["api-key"] == "test-api-key"
+        payload = json.loads(request.content)
+        assert payload["sender"] == {"name": "Cloud Learning", "email": "sender@example.com"}
+        assert payload["to"] == [{"email": form.email}]
+        assert payload["subject"] == "Confirm your Cloud Learning email address"
+        code = re.search(r"Your verification code is (\d{6})", payload["htmlContent"])
+        assert code is not None
+        codes.append(code.group(1))
+        return httpx.Response(provider_status)
+
+    with httpx.Client(transport=httpx.MockTransport(handle_email)) as client, db_factory() as db:
+        monkeypatch.setattr(httpx, "post", client.post)
+        response = Response()
+        if provider_status == 429:
+            with pytest.raises(HTTPException) as error:
+                register(form, _request(), response, db)
+            assert error.value.status_code == 503
+        else:
+            register(form, _request(), response, db)
+        assert len(codes) == 1
+        assert db.scalar(select(m.CloudpathUser.id).where(m.CloudpathUser.email == form.email)) is None
+
+        if provider_status == 201:
+            cookie = response.headers["set-cookie"].split(";", 1)[0].encode()
+            account = verify_signup(
+                VerifyEmailSignupRequest(email=form.email, code=codes[0]),
+                _request("/api/v1/auth/signup/verify", headers=[(b"cookie", cookie)]),
+                Response(), BackgroundTasks(), db,
+            )
+            assert account.user.email == form.email
+        else:
+            assert "set-cookie" not in response.headers
 
 
 def test_expired_cookie_session_is_rejected(db_factory):

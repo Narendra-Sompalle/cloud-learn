@@ -56,6 +56,8 @@ class Settings(BaseSettings):
     smtp_username: str | None = None
     smtp_app_password: SecretStr | None = None
     smtp_from_email: str | None = None
+    brevo_api_key: SecretStr | None = None
+    brevo_from_email: str | None = None
     google_oauth_client_id: str | None = None
     google_oauth_client_secret: str | None = None
     facebook_oauth_client_id: str | None = None

@@ -25,6 +25,8 @@ sqlite3.register_adapter(uuid.UUID, str)
 @pytest.fixture(autouse=True)
 def disable_live_email(monkeypatch):
     monkeypatch.setattr(settings, "smtp_host", None)
+    monkeypatch.setattr(settings, "brevo_api_key", None)
+    monkeypatch.setattr(settings, "brevo_from_email", None)
 
 
 def record_test_subscription_payment(db, subscription):

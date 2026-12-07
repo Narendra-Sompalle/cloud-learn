@@ -2,5 +2,6 @@
 /.backups/
 /backend/.env.*
 !/backend/.env.example
+!/backend/.env.render.example
 /frontend/.env.local
 /frontend/.env.*.local

@@ -53,7 +53,7 @@ def _send_code(email: str, display_name: str, code: str) -> EmailSignupResponse:
              "within 10 minutes to finish creating your account.",
         footer="If you didn't request this code, you can ignore this email.",
     ):
-        raise HTTPException(503, "We couldn't send the verification email. Check the address and try again shortly.")
+        raise HTTPException(503, "We couldn't send the verification email. Try again shortly.")
     return EmailSignupResponse(
         email=email,
         expires_in_seconds=CODE_TTL_SECONDS,

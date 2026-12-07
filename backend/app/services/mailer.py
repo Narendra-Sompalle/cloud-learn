@@ -1,4 +1,4 @@
-"""Send branded transactional emails over STARTTLS."""
+"""Send branded transactional emails through Brevo HTTPS or SMTP with STARTTLS."""
 
 import smtplib
 import ssl
@@ -7,6 +7,7 @@ from email.headerregistry import Address
 from email.message import EmailMessage
 from html import escape
 
+import httpx
 import structlog
 
 from app.core.config import settings
@@ -76,6 +77,24 @@ def _message(
     return message
 
 
+def _send_brevo(message: EmailMessage, sender: Address, recipient: Address, api_key: str) -> bool:
+    response = httpx.post(
+        "https://api.brevo.com/v3/smtp/email",
+        headers={"api-key": api_key},
+        json={
+            "sender": {"name": sender.display_name, "email": sender.addr_spec},
+            "to": [{"email": recipient.addr_spec}],
+            "subject": str(message["Subject"]),
+            "htmlContent": message.get_body(preferencelist=("html",)).get_content(),
+        },
+        timeout=10,
+    )
+    if not response.is_success:
+        log.warning("email_delivery_failed", provider="brevo", status_code=response.status_code)
+        return False
+    return True
+
+
 def send_branded_email(
     email: str,
     display_name: str | None,
@@ -86,25 +105,37 @@ def send_branded_email(
     action_label: str | None = None,
     action_url: str | None = None,
 ) -> bool:
-    """Return whether the SMTP server accepted the message."""
+    """Return whether the configured provider accepted the message."""
+    brevo_key = settings.brevo_api_key.get_secret_value().strip() if settings.brevo_api_key else ""
+    brevo_sender = (settings.brevo_from_email or "").strip()
+    use_brevo = bool(brevo_key or brevo_sender)
     host = (settings.smtp_host or "").strip()
     username = (settings.smtp_username or "").strip()
     app_password = settings.smtp_app_password
     password = app_password.get_secret_value() if app_password else ""
-    from_email = (settings.smtp_from_email or username).strip()
-    if not all((host, username, password, from_email)):
-        return False
+    if use_brevo:
+        if not brevo_key or not brevo_sender:
+            log.warning("email_delivery_not_configured", provider="brevo")
+            return False
+        from_email = brevo_sender
+    else:
+        from_email = (settings.smtp_from_email or username).strip()
+        if not all((host, username, password, from_email)):
+            return False
 
     try:
         sender = Address(display_name="Cloud Learning", addr_spec=from_email)
         recipient = Address(addr_spec=email)
         message = _message(sender, recipient, display_name, subject=subject, body=body,
                            action_label=action_label, action_url=action_url, footer=footer)
+        if use_brevo:
+            return _send_brevo(message, sender, recipient, brevo_key)
         with smtplib.SMTP(host, settings.smtp_port, timeout=10) as smtp:
             smtp.starttls(context=ssl.create_default_context())
             smtp.login(username, password)
             smtp.send_message(message, from_addr=sender.addr_spec, to_addrs=[recipient.addr_spec])
-    except (OSError, ValueError, MessageError) as exc:
-        log.warning("email_delivery_failed", error_type=type(exc).__name__)
+    except (httpx.RequestError, OSError, ValueError, MessageError) as exc:
+        log.warning("email_delivery_failed", provider="brevo" if use_brevo else "smtp",
+                    error_type=type(exc).__name__)
         return False
     return True
